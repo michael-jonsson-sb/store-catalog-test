@@ -8,6 +8,9 @@
   "stackable": false,
   "categoryPath": "/Overkill",
   "status": "ACTIVE",
+  "tags": [
+    "CrimeBondItems"
+  ],
   "maxCountPerUser": 0,
   "localizations": {
     "en-US": {
@@ -27,5 +30,5 @@
     ]
   },
   "createdAt": "2026-12-22T11:27:10.832Z",
-  "updatedAt": "2026-12-22T11:27:10.832Z"
+  "updatedAt": "2026-12-22T11:31:09.347Z"
 }
