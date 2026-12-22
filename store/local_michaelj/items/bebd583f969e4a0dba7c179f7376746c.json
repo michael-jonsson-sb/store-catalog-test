@@ -1,0 +1,38 @@
+{
+  "itemId": "bebd583f969e4a0dba7c179f7376746c",
+  "sku": "pd3_steam_wpn_smg_atlantis_vendor",
+  "name": "Steam SMG Atlantis Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam SMG Atlantis Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-01T12:06:59.734Z",
+  "updatedAt": "2026-11-06T14:08:56.758Z"
+}

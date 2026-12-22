@@ -1,0 +1,39 @@
+{
+  "itemId": "f527ec2f2ceb4560a206311d2fc160b3",
+  "sku": "pd3_epic_sticker_Potatisgris_01",
+  "name": "Epic DLCPP0002 sticker Potatisgris 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLCPP0002 sticker Potatisgris 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:25:21.482Z",
+  "updatedAt": "2026-11-23T10:34:17.032Z"
+}

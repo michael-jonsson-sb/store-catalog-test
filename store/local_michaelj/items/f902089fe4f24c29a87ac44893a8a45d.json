@@ -1,0 +1,38 @@
+{
+  "itemId": "f902089fe4f24c29a87ac44893a8a45d",
+  "sku": "pd3_epic_wpn_shotgun_pocket_vendor",
+  "name": "Epic Shotgun Pocket Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Shotgun Pocket Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-14T14:23:48.756Z",
+  "updatedAt": "2026-09-01T13:37:49.31Z"
+}

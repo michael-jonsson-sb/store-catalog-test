@@ -1,0 +1,39 @@
+{
+  "itemId": "b21d68ea6ba94dc38032697233b6aa41",
+  "sku": "pd3_preplanning_jewelrystore_3",
+  "name": "Escape Chopper Jewelry Store Preplanning asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PreplanningAsset",
+    "Inexhaustible",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Chopper Jewelry Store Preplanning asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-21T13:16:29.873Z",
+  "updatedAt": "2026-10-06T12:53:52.954Z"
+}

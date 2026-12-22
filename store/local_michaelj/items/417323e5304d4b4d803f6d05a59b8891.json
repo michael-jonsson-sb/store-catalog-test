@@ -1,0 +1,41 @@
+{
+  "itemId": "417323e5304d4b4d803f6d05a59b8891",
+  "sku": "pd3_epic_cosmetic_sticker_maverick",
+  "name": "Epic Sticker Maverick",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Sticker Maverick"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 240000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 240000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-13T13:14:31.897Z",
+  "updatedAt": "2026-11-19T12:56:43.679Z"
+}

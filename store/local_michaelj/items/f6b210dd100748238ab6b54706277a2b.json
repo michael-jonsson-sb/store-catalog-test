@@ -1,0 +1,37 @@
+{
+  "itemId": "f6b210dd100748238ab6b54706277a2b",
+  "sku": "pd3_attachment_price_low",
+  "name": "Attachment Price Low",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPartAttachments",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Attachment Price Low"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-27T10:57:38.118Z",
+  "updatedAt": "2024-09-25T12:20:14.893Z"
+}

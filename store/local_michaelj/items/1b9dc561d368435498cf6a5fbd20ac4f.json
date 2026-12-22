@@ -1,0 +1,37 @@
+{
+  "itemId": "1b9dc561d368435498cf6a5fbd20ac4f",
+  "sku": "cosmetic_dlc_02_sticker_01",
+  "name": "DLC02  sticker 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "DLC02  sticker 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-02-16T17:12:37.791Z",
+  "updatedAt": "2026-11-23T10:34:16.942Z"
+}

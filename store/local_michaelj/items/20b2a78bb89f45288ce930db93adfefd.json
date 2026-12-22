@@ -1,0 +1,47 @@
+{
+  "itemId": "20b2a78bb89f45288ce930db93adfefd",
+  "sku": "PD3_steam_collectors_edition_masks",
+  "name": "Collectors Edition Masks Steam",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Premium",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "a4bceb2be47a4608a8fee6a167e7653f"
+  ],
+  "itemQty": {
+    "a4bceb2be47a4608a8fee6a167e7653f": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Collectors Edition Masks Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-09-19T12:24:37.839Z",
+        "discountPurchaseAt": "2023-09-19T12:24:37.839Z"
+      }
+    ]
+  },
+  "createdAt": "2023-09-19T12:24:37.678Z",
+  "updatedAt": "2024-12-17T15:21:52.034Z"
+}

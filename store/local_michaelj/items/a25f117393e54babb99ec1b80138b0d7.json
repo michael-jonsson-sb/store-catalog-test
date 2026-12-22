@@ -1,0 +1,38 @@
+{
+  "itemId": "a25f117393e54babb99ec1b80138b0d7",
+  "sku": "pd3_playstation_wpn_smg_atk7_vendor",
+  "name": "Playstation SMG ATK7 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation SMG ATK7 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-02-14T12:06:47.932Z",
+  "updatedAt": "2026-11-19T15:03:57.43Z"
+}

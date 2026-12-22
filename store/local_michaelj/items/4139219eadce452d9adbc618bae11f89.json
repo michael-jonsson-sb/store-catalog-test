@@ -1,0 +1,37 @@
+{
+  "itemId": "4139219eadce452d9adbc618bae11f89",
+  "sku": "pd3_mod_yates_barrel_ranged",
+  "name": "MOD Yates Barrel Ranged",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Yates Barrel Ranged"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-09T15:14:53.279Z",
+  "updatedAt": "2026-08-20T10:32:34.975Z"
+}

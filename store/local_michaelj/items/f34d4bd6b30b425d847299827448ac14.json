@@ -1,0 +1,41 @@
+{
+  "itemId": "f34d4bd6b30b425d847299827448ac14",
+  "sku": "pd3_xbox_wpn_dual_atlantis",
+  "name": "XBox Dual Atlantis",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Compensation",
+    "XBox",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Dual Atlantis"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-13T15:22:02.142Z",
+  "updatedAt": "2026-11-13T15:54:19.234Z"
+}

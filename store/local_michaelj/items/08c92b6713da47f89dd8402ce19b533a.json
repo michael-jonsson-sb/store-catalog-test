@@ -1,0 +1,42 @@
+{
+  "itemId": "08c92b6713da47f89dd8402ce19b533a",
+  "sku": "pd3_xbox_mod_barrelext_ridgecyl",
+  "name": "XBox MOD BarrelExt Ridgecyl",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD BarrelExt Ridgecyl"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-06-27T14:49:05.137Z",
+  "updatedAt": "2026-09-04T13:26:24.31Z"
+}

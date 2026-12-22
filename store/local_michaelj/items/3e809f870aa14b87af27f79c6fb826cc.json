@@ -1,0 +1,37 @@
+{
+  "itemId": "3e809f870aa14b87af27f79c6fb826cc",
+  "sku": "pd3_cosmetics_mould_dlc04_free_01",
+  "name": "DLC04 Mask Mould free 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "DLC04 Mask Mould free 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 350000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 350000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-08-23T11:41:35.211Z",
+  "updatedAt": "2026-11-19T15:04:00.175Z"
+}

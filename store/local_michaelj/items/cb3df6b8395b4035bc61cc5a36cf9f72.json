@@ -1,0 +1,44 @@
+{
+  "itemId": "cb3df6b8395b4035bc61cc5a36cf9f72",
+  "sku": "pd3_xbox_wpn_assaultrifle_pilum",
+  "name": "XBox AssaultRifle Pilum",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox AssaultRifle Pilum"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1160000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1160000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-07-24T15:37:16.687Z",
+  "updatedAt": "2026-11-04T13:53:16.985Z"
+}

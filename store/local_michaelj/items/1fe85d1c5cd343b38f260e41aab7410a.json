@@ -1,0 +1,41 @@
+{
+  "itemId": "1fe85d1c5cd343b38f260e41aab7410a",
+  "sku": "pd3_steam_wpn_assaultrifle_rg5_vendor",
+  "name": "Steam AssaultRifle RG5 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam AssaultRifle RG5 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrl": "https://store.steampowered.com/app/2450694/PAYDAY_3_Boys_in_Blue_Weapon_Pack/"
+  },
+  "createdAt": "2024-02-14T12:40:25.211Z",
+  "updatedAt": "2026-11-19T15:03:56.554Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "b910221d77b2469da98b21e3e78a10a3",
+  "sku": "pd3_playstation_cosmetic_mask_premium7",
+  "name": "Playstation Premium Mask 7",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Premium Mask 7"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-10-24T11:52:52.548Z",
+  "updatedAt": "2026-11-23T10:34:14.417Z"
+}

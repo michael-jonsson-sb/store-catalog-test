@@ -1,0 +1,38 @@
+{
+  "itemId": "700185c90198472da9a34ce6a7fd8d48",
+  "sku": "pd3_cosmetic_weapon_sticker_flag_007",
+  "name": "Weapon Sticker Flag 007",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Sticker Flag 007"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 30000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 30000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-04-30T09:39:58.222Z",
+  "updatedAt": "2026-11-18T10:09:36.75Z"
+}

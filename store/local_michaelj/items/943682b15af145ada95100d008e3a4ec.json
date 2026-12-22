@@ -1,0 +1,41 @@
+{
+  "itemId": "943682b15af145ada95100d008e3a4ec",
+  "sku": "pd3_epic_cosmetics_pattern_operator_01",
+  "name": "Epic Operator Mask Pattern 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Operator Mask Pattern 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 240000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 240000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-09T10:51:21.973Z",
+  "updatedAt": "2026-11-19T15:04:02.712Z"
+}

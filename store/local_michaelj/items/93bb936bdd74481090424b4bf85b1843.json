@@ -1,0 +1,37 @@
+{
+  "itemId": "93bb936bdd74481090424b4bf85b1843",
+  "sku": "pd3_mod_r880_foregrip_biofit",
+  "name": "MOD R880 Foregrip Biofit",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Foregrip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD R880 Foregrip Biofit"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T09:21:55.144Z",
+  "updatedAt": "2026-09-04T13:26:25.237Z"
+}

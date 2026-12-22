@@ -1,0 +1,38 @@
+{
+  "itemId": "4386d637e5334653a9d70049869a4083",
+  "sku": "pd3_xbox_cosmetics_mask_dlc04_03",
+  "name": "XBox Tailor Pack 04 Mask 03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Tailor Pack 04 Mask 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T14:04:09.847Z",
+  "updatedAt": "2026-11-23T10:34:15.287Z"
+}

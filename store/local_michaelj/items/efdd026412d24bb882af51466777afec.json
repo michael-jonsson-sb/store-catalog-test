@@ -1,0 +1,55 @@
+{
+  "itemId": "efdd026412d24bb882af51466777afec",
+  "sku": "pd3_playstation_dlc01_edition_compensation_bundle",
+  "name": "DLC01 Compensation Bundle PlayStation",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "02a387feb8e247f9b43563425cd7b433",
+    "df2cc3175cc84339bde32b871bf42321",
+    "06119d788c8a486d89ab43676e26c053",
+    "349388b4e42a44be89730e7fb9b3b516",
+    "7ec957893a36427190551896cac9e6a2"
+  ],
+  "itemQty": {
+    "02a387feb8e247f9b43563425cd7b433": 1,
+    "06119d788c8a486d89ab43676e26c053": 1,
+    "349388b4e42a44be89730e7fb9b3b516": 1,
+    "7ec957893a36427190551896cac9e6a2": 1,
+    "df2cc3175cc84339bde32b871bf42321": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC01 Compensation Bundle PlayStation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T11:29:05.249Z",
+        "discountPurchaseAt": "2024-06-10T11:29:05.249Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T11:29:04.783Z",
+  "updatedAt": "2026-06-02T08:17:08.737Z"
+}

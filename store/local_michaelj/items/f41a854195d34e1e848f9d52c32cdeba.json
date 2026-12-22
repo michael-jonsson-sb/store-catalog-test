@@ -1,0 +1,40 @@
+{
+  "itemId": "f41a854195d34e1e848f9d52c32cdeba",
+  "sku": "pd3_epic_cosmetics_suit_gunslinger",
+  "name": "Epic Suit Gunslinger",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Suit Gunslinger"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 390000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 390000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T20:46:01.475Z",
+  "updatedAt": "2026-09-30T19:34:08.556Z"
+}

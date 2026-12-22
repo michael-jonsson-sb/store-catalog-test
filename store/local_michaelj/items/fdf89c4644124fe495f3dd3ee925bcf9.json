@@ -1,0 +1,37 @@
+{
+  "itemId": "fdf89c4644124fe495f3dd3ee925bcf9",
+  "sku": "pd3_cosmetics_mould_dlc04_03",
+  "name": "DLC04 Mask Mould 03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "DLC04 Mask Mould 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 350000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 350000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-26T16:02:08.774Z",
+  "updatedAt": "2026-11-23T10:34:15.74Z"
+}

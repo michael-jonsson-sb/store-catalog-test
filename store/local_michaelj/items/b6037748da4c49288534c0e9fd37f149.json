@@ -1,0 +1,38 @@
+{
+  "itemId": "b6037748da4c49288534c0e9fd37f149",
+  "sku": "pd3_skill_perk_armor_station",
+  "name": "Skill Perk Armor Station",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Skills/Perk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlayerSkill",
+    "Challenge"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Skill Perk Armor Station"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-28T12:34:41.157Z",
+  "updatedAt": "2026-11-25T14:06:58.322Z"
+}

@@ -1,0 +1,42 @@
+{
+  "itemId": "547aaabe3d0748eebaf60c2509b2e900",
+  "sku": "pd3_playstation_heist_data_center",
+  "name": "Heist Data Center PlayStation",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "ReportsTelemetry",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Data Center PlayStation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-02T12:34:51.822Z",
+        "discountPurchaseAt": "2023-11-02T12:34:51.822Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-02T12:34:51.411Z",
+  "updatedAt": "2026-05-07T09:22:28.222Z"
+}

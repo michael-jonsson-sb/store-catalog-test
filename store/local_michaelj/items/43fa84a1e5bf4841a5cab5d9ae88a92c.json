@@ -1,0 +1,37 @@
+{
+  "itemId": "43fa84a1e5bf4841a5cab5d9ae88a92c",
+  "sku": "pd3_mod_yates_barrelext_suppressor",
+  "name": "MOD Yates BarrelExt Suppressor",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Yates BarrelExt Suppressor"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-09T15:13:04.48Z",
+  "updatedAt": "2026-08-20T10:32:35Z"
+}

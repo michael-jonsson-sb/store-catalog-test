@@ -1,0 +1,39 @@
+{
+  "itemId": "d68050cfe0a448dfbdef37399935effb",
+  "sku": "pd3_steam_cosmetics_pattern_Construction_01_vendor",
+  "name": "Steam Construction Maniac Pattern 01 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Construction Maniac Pattern 01 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2026-08-25T12:07:04.679Z",
+  "updatedAt": "2026-09-17T09:04:59.616Z"
+}

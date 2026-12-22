@@ -1,0 +1,42 @@
+{
+  "itemId": "f16d79f212b24b119bfe1eeef1017a3b",
+  "sku": "pd3_mask_pattern_Prison_01",
+  "name": "Twitch drops Mask pattern Prison 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "Inexhaustible",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Twitch drops Mask pattern Prison 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2024-05-24T12:23:53.77Z",
+  "updatedAt": "2026-11-27T09:44:49.359Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "6300eb2247ce4a64b9e9de80062905ab",
+  "sku": "pd3_playstation_cosmetic_mask_pattern_lemuerte_vendor",
+  "name": "Playstation Mask Pattern Le Muerte Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Mask Pattern Le Muerte Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:21:25.107Z",
+  "updatedAt": "2026-10-01T11:19:16.365Z"
+}

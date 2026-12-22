@@ -1,0 +1,37 @@
+{
+  "itemId": "9acb1b0b1ad1405785ee2684725e3d06",
+  "sku": "pd3_armor_suitonly",
+  "name": "Suit Only",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Armor",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit Only"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-02T10:16:11.011Z",
+  "updatedAt": "2025-02-12T13:22:33.732Z"
+}

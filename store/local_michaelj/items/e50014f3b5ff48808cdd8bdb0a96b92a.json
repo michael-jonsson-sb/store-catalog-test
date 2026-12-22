@@ -1,0 +1,37 @@
+{
+  "itemId": "e50014f3b5ff48808cdd8bdb0a96b92a",
+  "sku": "pd3_cosmetic_mask_pattern18",
+  "name": "Mask Pattern Internal 04",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Pattern Internal 04"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-03-08T16:35:39.045Z",
+  "updatedAt": "2026-09-17T09:04:59.931Z"
+}

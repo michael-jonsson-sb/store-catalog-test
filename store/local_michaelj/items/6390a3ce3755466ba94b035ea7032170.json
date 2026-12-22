@@ -1,0 +1,37 @@
+{
+  "itemId": "6390a3ce3755466ba94b035ea7032170",
+  "sku": "pd3_mod_grip_biofit_low",
+  "name": "MOD Grip Biofit Low",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Grip Biofit Low"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T13:57:57.709Z",
+  "updatedAt": "2026-08-20T10:32:36.907Z"
+}

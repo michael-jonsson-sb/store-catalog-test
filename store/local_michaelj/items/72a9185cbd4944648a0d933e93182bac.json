@@ -1,0 +1,36 @@
+{
+  "itemId": "72a9185cbd4944648a0d933e93182bac",
+  "sku": "pd3_cosmetic_tailorpack_01_suit_04",
+  "name": "Tailor pack 01 suit 04",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PremiumSuit",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Tailor pack 01 suit 04"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-13T21:31:16.867Z",
+        "discountPurchaseAt": "2023-11-13T21:31:16.867Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-13T21:31:14.25Z",
+  "updatedAt": "2024-09-25T12:20:18.753Z"
+}

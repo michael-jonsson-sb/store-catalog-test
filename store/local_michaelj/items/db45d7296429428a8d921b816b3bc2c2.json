@@ -1,0 +1,44 @@
+{
+  "itemId": "db45d7296429428a8d921b816b3bc2c2",
+  "sku": "pd3_steam_wpn_assaultrifle_pilum",
+  "name": "Steam AssaultRifle Pilum",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam AssaultRifle Pilum"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1160000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1160000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-07-24T15:37:17.18Z",
+  "updatedAt": "2026-11-04T13:53:16.96Z"
+}

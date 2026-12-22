@@ -1,0 +1,37 @@
+{
+  "itemId": "fd2dbbaf391e4faebe77bf15e5ce89e3",
+  "sku": "pd3_mod_chs3_mag_compact",
+  "name": "MOD CHS3 Mag Compact",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Mag",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD CHS3 Mag Compact"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-06-24T13:36:33.553Z",
+  "updatedAt": "2026-08-20T10:32:35.764Z"
+}

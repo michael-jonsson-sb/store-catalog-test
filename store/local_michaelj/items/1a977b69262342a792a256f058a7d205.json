@@ -1,0 +1,41 @@
+{
+  "itemId": "1a977b69262342a792a256f058a7d205",
+  "sku": "pd3_epic_character_fool_01",
+  "name": "Epic Character Fool  01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Character",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "epic",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Character Fool  01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-30T14:27:58.68Z",
+        "discountPurchaseAt": "2024-10-30T14:27:58.68Z"
+      }
+    ]
+  },
+  "createdAt": "2024-10-30T14:27:58.613Z",
+  "updatedAt": "2026-09-10T06:05:21.404Z"
+}

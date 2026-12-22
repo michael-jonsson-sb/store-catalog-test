@@ -1,0 +1,38 @@
+{
+  "itemId": "2eb1d8fa8d644380bcd88ed6d7a6a302",
+  "sku": "pd3_skill_perk_trade_broker",
+  "name": "Skill Perk Trade Broker",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Skills/Perk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlayerSkill",
+    "Challenge"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Skill Perk Trade Broker"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-28T12:35:41.999Z",
+  "updatedAt": "2026-11-25T14:06:59.793Z"
+}

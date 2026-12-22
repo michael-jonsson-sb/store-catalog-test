@@ -1,0 +1,40 @@
+{
+  "itemId": "02d03677a9f44520bcf8dfa516da214c",
+  "sku": "pd3_xbox_cosmetics_suit_nomad",
+  "name": "XBox Suit Nomad",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Suit Nomad"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 370000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 370000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-30T08:30:20.516Z",
+  "updatedAt": "2026-11-04T13:01:06.753Z"
+}

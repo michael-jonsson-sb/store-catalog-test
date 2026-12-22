@@ -1,0 +1,87 @@
+{
+  "itemId": "9b795bd8817c48a8ba26e32f74da724a",
+  "sku": "pd3_playstation_dlc02_complete_pack",
+  "name": "DLC02 Complete Pack PlayStation",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "d3a0fcbcd0ec4617af8b76d119616c95",
+    "27fb49f8c8154d72a9f451a239d93e50",
+    "45a566cb797a449e97b300159eea4816",
+    "35da03875faa4bd7981799ac857ea06b",
+    "a36a515476c54a69943a8e281575b6c3",
+    "9c143e31a17845688ea95a35451fc962",
+    "edfdfed44da44ff0ac88a899964be176",
+    "634ec2de51014125828e372ec474a4fc",
+    "38e3d6a92af84309b1d794010bd18326",
+    "e1242bd1bb0c4e90b680d1f1528f811a",
+    "f4f841653415469c85bb481ece45b39f",
+    "dcb1fecc1fd044b3bc87e40ea615a1bd",
+    "c542533cf9cb4892b9ee8dd984a1e427",
+    "e7e284474aee49ccb3fac3567dbeb67c",
+    "a25f117393e54babb99ec1b80138b0d7",
+    "fc902c5b0a0547a08650e2f487d3105a",
+    "3ce1d64e9e0d4086a3045bcb80484e9b",
+    "817d2b8d65f6463e8593bdf585e3ebe3"
+  ],
+  "itemQty": {
+    "27fb49f8c8154d72a9f451a239d93e50": 1,
+    "35da03875faa4bd7981799ac857ea06b": 1,
+    "38e3d6a92af84309b1d794010bd18326": 1,
+    "3ce1d64e9e0d4086a3045bcb80484e9b": 1,
+    "45a566cb797a449e97b300159eea4816": 1,
+    "634ec2de51014125828e372ec474a4fc": 1,
+    "817d2b8d65f6463e8593bdf585e3ebe3": 1,
+    "9c143e31a17845688ea95a35451fc962": 1,
+    "a25f117393e54babb99ec1b80138b0d7": 1,
+    "a36a515476c54a69943a8e281575b6c3": 1,
+    "c542533cf9cb4892b9ee8dd984a1e427": 1,
+    "d3a0fcbcd0ec4617af8b76d119616c95": 1,
+    "dcb1fecc1fd044b3bc87e40ea615a1bd": 1,
+    "e1242bd1bb0c4e90b680d1f1528f811a": 1,
+    "e7e284474aee49ccb3fac3567dbeb67c": 1,
+    "edfdfed44da44ff0ac88a899964be176": 1,
+    "f4f841653415469c85bb481ece45b39f": 1,
+    "fc902c5b0a0547a08650e2f487d3105a": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC02 Complete Pack PlayStation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-01-20T12:00:07.633Z",
+        "discountPurchaseAt": "2026-01-20T12:00:07.633Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PD3CHAPTER2BUNDL",
+    "FirstPartyProductId-EU": "PD3CHAPTER2BUNDL",
+    "FirstPartyProductId-JP": "PD3CHAPTER2BUNDL",
+    "FirstPartyProductId-US": "PD3CHAPTER2BUNDL"
+  },
+  "createdAt": "2026-01-20T12:00:07.685Z",
+  "updatedAt": "2026-08-06T14:46:48.611Z"
+}

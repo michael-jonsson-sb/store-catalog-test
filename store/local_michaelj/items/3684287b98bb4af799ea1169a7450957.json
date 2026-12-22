@@ -1,0 +1,41 @@
+{
+  "itemId": "3684287b98bb4af799ea1169a7450957",
+  "sku": "pd3_playstation_cosmetics_weaponskin_arges_gatling",
+  "name": "Playstation Western WeaponSkin Arges Gatling",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSkin",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Western WeaponSkin Arges Gatling"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 970000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 970000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-28T12:02:26.683Z",
+  "updatedAt": "2026-09-30T19:34:09.419Z"
+}

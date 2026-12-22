@@ -1,0 +1,38 @@
+{
+  "itemId": "f6583cabf16f4b7594b71e933160b7f5",
+  "sku": "pd3_epic_cosmetic_mask_gunslinger_vendor",
+  "name": "Epic Mask Gunslinger Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Mask Gunslinger Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-22T10:09:37.995Z",
+  "updatedAt": "2026-10-01T11:19:15.52Z"
+}

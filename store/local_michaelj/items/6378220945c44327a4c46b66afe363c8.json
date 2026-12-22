@@ -1,0 +1,36 @@
+{
+  "itemId": "6378220945c44327a4c46b66afe363c8",
+  "sku": "pd3_heist_dema",
+  "name": "Heist DEMA",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist DEMA"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-08-10T09:27:16.195Z",
+        "discountPurchaseAt": "2026-08-10T09:27:16.195Z"
+      }
+    ]
+  },
+  "createdAt": "2026-08-10T09:27:16.961Z",
+  "updatedAt": "2026-08-10T09:34:12.44Z"
+}

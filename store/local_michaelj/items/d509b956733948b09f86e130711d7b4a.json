@@ -1,0 +1,38 @@
+{
+  "itemId": "d509b956733948b09f86e130711d7b4a",
+  "sku": "pd3_playstation_cosmetics_gloves_futuresoldier_vendor",
+  "name": "Playstation Gloves FutureSoldier Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Gloves FutureSoldier Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-14T08:44:19.585Z",
+  "updatedAt": "2026-11-02T15:36:36.88Z"
+}

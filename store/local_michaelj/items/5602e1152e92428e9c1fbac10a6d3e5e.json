@@ -1,0 +1,38 @@
+{
+  "itemId": "5602e1152e92428e9c1fbac10a6d3e5e",
+  "sku": "pd3_epic_skill_perk_relay_node_vendor",
+  "name": "Epic Skill Perk Relay Node Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Skill Perk Relay Node Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-16T09:44:45.949Z",
+  "updatedAt": "2026-11-16T09:45:11.062Z"
+}

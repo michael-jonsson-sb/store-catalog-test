@@ -1,0 +1,38 @@
+{
+  "itemId": "e05d81149dba4099a01e221d31ded820",
+  "sku": "pd3_playstation_cosmetic_tailorpack_01_mask_03",
+  "name": "Playstation Tailor pack 01 mask 03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Tailor pack 01 mask 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-15T12:41:16.128Z",
+  "updatedAt": "2026-11-23T10:34:15.449Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "f554e3e84adf4730a9d9fefcfc32dfab",
+  "sku": "pd3_mod_s40_barrelext_none",
+  "name": "MOD S40 BarrelExt None",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD S40 BarrelExt None"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-05-24T09:21:57.145Z",
+  "updatedAt": "2026-11-23T10:34:14.198Z"
+}

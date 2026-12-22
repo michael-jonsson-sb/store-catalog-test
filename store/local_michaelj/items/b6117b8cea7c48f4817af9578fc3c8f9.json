@@ -1,0 +1,38 @@
+{
+  "itemId": "b6117b8cea7c48f4817af9578fc3c8f9",
+  "sku": "pd3_epic_cosmetics_sticker_Construction_04_vendor",
+  "name": "Epic Construction Sticker 04 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Construction Sticker 04 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-14T08:45:38.925Z",
+  "updatedAt": "2026-11-18T10:09:36.472Z"
+}

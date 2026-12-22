@@ -1,0 +1,38 @@
+{
+  "itemId": "76072e256d3240f4b81bd8242f09ad4e",
+  "sku": "pd3_preplanning_shiya_3",
+  "name": "3 shiya preplanning asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "3 shiya preplanning asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-03-17T09:48:47.246Z"
+      }
+    ]
+  },
+  "createdAt": "2025-03-17T09:48:53.693Z",
+  "updatedAt": "2026-10-20T08:11:39.516Z"
+}

@@ -1,0 +1,35 @@
+{
+  "itemId": "138a42184a8348b188048c2fd88cef63",
+  "sku": "pd3_cosmetic_weapon_material7",
+  "name": "DEPRECATED Weapon Material 7",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/WeaponMaterial",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Material 7"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 35000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 35000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-25T08:41:21.16Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-25T08:41:20.849Z",
+  "updatedAt": "2024-09-25T12:20:09.131Z"
+}

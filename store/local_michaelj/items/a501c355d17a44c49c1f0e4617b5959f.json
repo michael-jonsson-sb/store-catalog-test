@@ -1,0 +1,43 @@
+{
+  "itemId": "a501c355d17a44c49c1f0e4617b5959f",
+  "sku": "pd3_steam_cosmetic_mask_gunslinger",
+  "name": "Steam Mask Gunslinger",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Mask Gunslinger"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 530000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 530000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 20
+  },
+  "createdAt": "2026-09-22T10:09:36.753Z",
+  "updatedAt": "2026-10-01T08:42:14.149Z"
+}

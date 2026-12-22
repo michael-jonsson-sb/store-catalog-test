@@ -1,0 +1,37 @@
+{
+  "itemId": "85e32b8d523c4e8aa2d4964930516a2f",
+  "sku": "pd3_mod_pc9_mag_compact",
+  "name": "MOD PC9 Mag Compact",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Mag",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD PC9 Mag Compact"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T13:06:43Z",
+  "updatedAt": "2026-08-20T10:32:34.574Z"
+}

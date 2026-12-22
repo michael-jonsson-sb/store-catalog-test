@@ -1,0 +1,38 @@
+{
+  "itemId": "c27a95831c5c4701b36291fb68c50c4d",
+  "sku": "pd3_mod_thepunch_perk_byzantine",
+  "name": "MOD ThePunch Perk Byzantine",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk/ThePunch",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD ThePunch Perk Byzantine"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-12T08:51:57.709Z",
+  "updatedAt": "2026-08-27T09:14:14.751Z"
+}

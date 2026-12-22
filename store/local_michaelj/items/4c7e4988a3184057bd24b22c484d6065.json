@@ -1,0 +1,35 @@
+{
+  "itemId": "4c7e4988a3184057bd24b22c484d6065",
+  "sku": "pd3_coin_gold",
+  "name": "Gold",
+  "itemType": "COINS",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Coin",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "targetCurrencyCode": "GOLD",
+  "localizations": {
+    "en-US": {
+      "title": "Gold"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-02-25T14:22:36.977Z",
+  "updatedAt": "2024-09-25T12:20:05.737Z"
+}

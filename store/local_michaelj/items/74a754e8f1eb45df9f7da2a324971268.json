@@ -1,0 +1,38 @@
+{
+  "itemId": "74a754e8f1eb45df9f7da2a324971268",
+  "sku": "pd3_mod_barrelext_jawchoke",
+  "name": "MOD BarrelExt JawChoke",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD BarrelExt JawChoke"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-16T15:06:17.572Z",
+  "updatedAt": "2026-09-04T13:26:22.384Z"
+}

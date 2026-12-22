@@ -1,0 +1,38 @@
+{
+  "itemId": "33463ee41d3c4805b475d6ea841c094a",
+  "sku": "pd3_epic_cosmetic_mask_premium_silveredition",
+  "name": "Epic Premium Mask - Silver Edition",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Premium Mask - Silver Edition"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T13:25:24.476Z",
+  "updatedAt": "2026-11-23T10:34:14.587Z"
+}

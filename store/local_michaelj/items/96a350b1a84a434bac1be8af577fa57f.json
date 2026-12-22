@@ -1,0 +1,65 @@
+{
+  "itemId": "96a350b1a84a434bac1be8af577fa57f",
+  "sku": "pd3_steam_dlc02_weapon_pack",
+  "name": "Steam DLC02 Weapon pack ",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "1fe85d1c5cd343b38f260e41aab7410a",
+    "edaf05344ac04181bf5e5c949867af8e",
+    "c7246e4be2be4d2e8218295ed302f7e2",
+    "8153db344e91488488f7cebe612db9b4",
+    "c0225433c44b428bb4627474a02f3570",
+    "bf56ec30c5694d9fbd1be19c732f3fbe",
+    "1c1040da48144c9f907a32b0969fc417",
+    "ec982a00fdb34ad2b708f92f8c37f062"
+  ],
+  "itemQty": {
+    "1c1040da48144c9f907a32b0969fc417": 1,
+    "1fe85d1c5cd343b38f260e41aab7410a": 1,
+    "8153db344e91488488f7cebe612db9b4": 1,
+    "bf56ec30c5694d9fbd1be19c732f3fbe": 1,
+    "c0225433c44b428bb4627474a02f3570": 1,
+    "c7246e4be2be4d2e8218295ed302f7e2": 1,
+    "ec982a00fdb34ad2b708f92f8c37f062": 1,
+    "edaf05344ac04181bf5e5c949867af8e": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLC02 Weapon pack "
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-02-14T15:44:18.587Z",
+        "discountPurchaseAt": "2024-02-14T15:44:18.587Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "2450694"
+  },
+  "createdAt": "2024-02-14T15:44:19.663Z",
+  "updatedAt": "2026-08-27T15:03:12.301Z"
+}

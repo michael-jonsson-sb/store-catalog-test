@@ -1,0 +1,38 @@
+{
+  "itemId": "a40f1a2665104229a3111325674cd9c2",
+  "sku": "pd3_skill_perk_chain_reaction",
+  "name": "Skill Perk Chain Reaction",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Skills/Perk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlayerSkill",
+    "Challenge"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Skill Perk Chain Reaction"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-28T12:34:49.941Z",
+  "updatedAt": "2026-11-25T14:06:58.489Z"
+}

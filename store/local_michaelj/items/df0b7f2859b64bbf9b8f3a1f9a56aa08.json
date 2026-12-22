@@ -1,0 +1,37 @@
+{
+  "itemId": "df0b7f2859b64bbf9b8f3a1f9a56aa08",
+  "sku": "pd3_mod_bison_grip_hardwood",
+  "name": "MOD Bison Grip Hardwood",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Bison Grip Hardwood"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T12:02:49.658Z",
+  "updatedAt": "2026-08-20T10:32:34.346Z"
+}

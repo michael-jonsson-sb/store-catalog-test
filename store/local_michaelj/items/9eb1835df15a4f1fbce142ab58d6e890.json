@@ -1,0 +1,37 @@
+{
+  "itemId": "9eb1835df15a4f1fbce142ab58d6e890",
+  "sku": "pd3_sakerasr",
+  "name": "SakerASR",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "SakerASR"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "MODCU",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-05-31T13:16:46.482Z",
+  "updatedAt": "2024-09-25T12:20:04.534Z"
+}

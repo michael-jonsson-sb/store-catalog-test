@@ -1,0 +1,38 @@
+{
+  "itemId": "276d5660adb444acae64a4076b33f5c4",
+  "sku": "pd3_playstation_mod_barrelext_ridgecyl_vendor",
+  "name": "Playstation MOD BarrelExt Ridgecyl Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation MOD BarrelExt Ridgecyl Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T09:32:20.84Z",
+  "updatedAt": "2026-09-10T06:05:23.261Z"
+}

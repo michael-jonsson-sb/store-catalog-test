@@ -1,0 +1,38 @@
+{
+  "itemId": "214c1de7b45649ab82bb00a0bb0f0948",
+  "sku": "pd3_preplanning_pusher_1",
+  "name": "Pusher Preplanning Snowy",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PreplanningAsset",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Pusher Preplanning Snowy"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-24T08:52:52.595Z",
+  "updatedAt": "2026-11-24T08:55:15.121Z"
+}

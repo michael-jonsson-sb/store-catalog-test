@@ -1,0 +1,38 @@
+{
+  "itemId": "3e82a3b7cb634ebd8c3169a5c60fa4bc",
+  "sku": "pd3_xbox_cosmetic_mask_pattern_spartan_vendor",
+  "name": "XBox Mask Pattern Spartan Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Mask Pattern Spartan Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-05T09:03:25.435Z",
+  "updatedAt": "2026-11-02T15:36:36.452Z"
+}

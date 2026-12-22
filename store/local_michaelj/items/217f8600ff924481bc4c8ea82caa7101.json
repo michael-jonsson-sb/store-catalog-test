@@ -1,0 +1,38 @@
+{
+  "itemId": "217f8600ff924481bc4c8ea82caa7101",
+  "sku": "pd3_steam_cosmetics_mask_nomad_vendor",
+  "name": "Steam Mask Nomad Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Mask Nomad Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-30T08:29:24.33Z",
+  "updatedAt": "2026-11-02T15:36:35.203Z"
+}

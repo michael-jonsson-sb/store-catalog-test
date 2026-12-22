@@ -1,0 +1,41 @@
+{
+  "itemId": "1c6cdf48f93a4cc2b891c94b846221ba",
+  "sku": "pd3_xbox_wpn_pistol_pd5",
+  "name": "XBox Pistol PD5",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Pistol PD5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2024-06-27T11:06:37.752Z",
+  "updatedAt": "2026-11-19T15:03:57.095Z"
+}

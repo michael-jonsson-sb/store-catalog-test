@@ -1,0 +1,37 @@
+{
+  "itemId": "b22be4b46c944716b888e52b80f9258c",
+  "sku": "pd3_skill_perk_bounty_hunter",
+  "name": "Skill Perk Bounty Hunter",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Skills/Perk",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlayerSkill"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Skill Perk Bounty Hunter"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-28T12:34:45.186Z",
+  "updatedAt": "2026-11-23T13:42:04.691Z"
+}

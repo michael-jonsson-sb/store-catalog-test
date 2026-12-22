@@ -1,0 +1,38 @@
+{
+  "itemId": "fb259d53f6e04848a03a59697e246b70",
+  "sku": "pd3_xbox_cosmetic_mask_pattern_azucar_vendor",
+  "name": "XBox Mask Pattern Azucar Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Mask Pattern Azucar Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:21:19.6Z",
+  "updatedAt": "2026-10-01T11:19:16.068Z"
+}

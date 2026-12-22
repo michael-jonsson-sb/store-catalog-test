@@ -1,0 +1,40 @@
+{
+  "itemId": "8ad3699d9a2c48978350d5b793ea4d1b",
+  "sku": "pd3_epic_cosmetics_mask_nomad",
+  "name": "Epic Mask Nomad",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Mask Nomad"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 420000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 420000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-30T08:29:21.969Z",
+  "updatedAt": "2026-11-04T13:01:08.157Z"
+}

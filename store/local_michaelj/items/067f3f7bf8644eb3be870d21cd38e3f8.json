@@ -1,0 +1,37 @@
+{
+  "itemId": "067f3f7bf8644eb3be870d21cd38e3f8",
+  "sku": "pd3_test_mask_vfx_1",
+  "name": "Test Mask VFX 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Obsolete",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Test Mask VFX 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-07T12:18:05.173Z",
+  "updatedAt": "2024-09-25T12:20:09.517Z"
+}

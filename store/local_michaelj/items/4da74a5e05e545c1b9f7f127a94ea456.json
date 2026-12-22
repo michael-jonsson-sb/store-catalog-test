@@ -1,0 +1,38 @@
+{
+  "itemId": "4da74a5e05e545c1b9f7f127a94ea456",
+  "sku": "pd3_playstation_emotes_shush",
+  "name": "Playstation Emote Shush",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Emote Shush"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-05-07T14:30:44.237Z",
+  "updatedAt": "2026-11-19T15:04:06.45Z"
+}

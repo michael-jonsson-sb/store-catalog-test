@@ -1,0 +1,41 @@
+{
+  "itemId": "cdb670c34e2144088e74b5fa5bb98989",
+  "sku": "pd3_wpn_marksman_fik22",
+  "name": "Marksman FIK22",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "DLC1Category",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Marksman FIK22"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 22,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 22,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-10-26T10:27:09.153Z",
+        "discountPurchaseAt": "2023-10-26T10:27:09.153Z"
+      }
+    ]
+  },
+  "createdAt": "2023-10-26T10:27:09.543Z",
+  "updatedAt": "2024-09-25T12:20:16.949Z"
+}

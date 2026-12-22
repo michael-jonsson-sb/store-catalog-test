@@ -1,0 +1,37 @@
+{
+  "itemId": "3dbd2beaf3b7488aa96bdb6a7464a943",
+  "sku": "pd3_wpd_r870_barrel_medium",
+  "name": "WPD R870 Barrel Medium",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "WPD R870 Barrel Medium"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-04-11T09:25:26.936Z",
+  "updatedAt": "2024-09-25T12:20:01.458Z"
+}

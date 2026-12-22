@@ -1,0 +1,40 @@
+{
+  "itemId": "f63b64b4438a4053a6543ae6fdc103c5",
+  "sku": "pd3_steam_cosmetic_gloves_dotd",
+  "name": "Steam Gloves Dotd",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Gloves Dotd"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 350000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 350000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T20:49:51.43Z",
+  "updatedAt": "2026-09-30T19:34:08.519Z"
+}

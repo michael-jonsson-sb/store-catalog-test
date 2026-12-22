@@ -1,0 +1,40 @@
+{
+  "itemId": "803cd24719014ae7bb488218a58dfeef",
+  "sku": "pd3_steam_throwable_tomahawk",
+  "name": "Steam Tomahawk",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Throwables",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Tomahawk"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 920000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 920000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:09:05.942Z",
+  "updatedAt": "2026-09-30T19:34:09.7Z"
+}

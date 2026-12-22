@@ -1,0 +1,51 @@
+{
+  "itemId": "f0622a77a5c34639b1c533f6544318b4",
+  "sku": "pd3_xbox_dlc01_heist_pack",
+  "name": "XBox DLC01 Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "d773dcdc16e348e3b3e3eca201adcc99"
+  ],
+  "itemQty": {
+    "d773dcdc16e348e3b3e3eca201adcc99": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "pd3_xbox_dlc01_heist_pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-10T13:47:47.832Z",
+        "discountPurchaseAt": "2023-11-10T13:47:47.832Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9P78D85HQ597"
+  },
+  "createdAt": "2023-11-10T13:47:42.965Z",
+  "updatedAt": "2025-11-12T08:58:04.189Z"
+}

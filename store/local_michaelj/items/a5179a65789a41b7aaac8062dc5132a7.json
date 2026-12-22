@@ -1,0 +1,38 @@
+{
+  "itemId": "a5179a65789a41b7aaac8062dc5132a7",
+  "sku": "pd3_xbox_mod_sight_alphawolfscope_vendor",
+  "name": "XBox MOD Sight Alpha Wolf Scope Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD Sight Alpha Wolf Scope Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-14T13:53:32.663Z",
+  "updatedAt": "2026-11-02T15:36:36.558Z"
+}

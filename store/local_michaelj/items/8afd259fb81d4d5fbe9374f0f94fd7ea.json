@@ -1,0 +1,38 @@
+{
+  "itemId": "8afd259fb81d4d5fbe9374f0f94fd7ea",
+  "sku": "pd3_mod_m606_perk_yellow",
+  "name": "MOD M606 Perk Yellow",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk/M606",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD M606 Perk Yellow"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-12T08:58:51.491Z",
+  "updatedAt": "2026-08-27T09:14:14.86Z"
+}

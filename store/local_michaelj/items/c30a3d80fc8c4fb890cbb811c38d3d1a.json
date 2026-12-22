@@ -1,0 +1,41 @@
+{
+  "itemId": "c30a3d80fc8c4fb890cbb811c38d3d1a",
+  "sku": "pd3_xbox_cosmetics_spraycan_captor_01",
+  "name": "XBox Captor Spray Paint Can 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Captor Spray Paint Can 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 290000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 290000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-09T10:50:39.922Z",
+  "updatedAt": "2026-11-09T10:55:37.55Z"
+}

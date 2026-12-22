@@ -1,0 +1,38 @@
+{
+  "itemId": "66a2e20372704adbbcd442066b8ed59f",
+  "sku": "pd3_skill_perk_armor_breaker",
+  "name": "Skill Perk Armor Breaker",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Skills/Perk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlayerSkill",
+    "Challenge"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Skill Perk Armor Breaker"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-28T12:34:39.879Z",
+  "updatedAt": "2026-11-25T14:06:58.298Z"
+}

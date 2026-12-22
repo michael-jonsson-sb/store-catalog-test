@@ -1,0 +1,39 @@
+{
+  "itemId": "d4869f6e588445178a1898e816c11ad8",
+  "sku": "pd3_preplanning_bust_1",
+  "name": "1 BUST Preplanning Asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "1 BUST Preplanning Asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-12-18T15:58:50.717Z",
+        "discountPurchaseAt": "2024-12-18T15:58:50.717Z"
+      }
+    ]
+  },
+  "createdAt": "2024-12-18T15:58:51.099Z",
+  "updatedAt": "2026-10-06T12:53:52.18Z"
+}

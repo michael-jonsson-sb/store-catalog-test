@@ -1,0 +1,37 @@
+{
+  "itemId": "ef2d653c92824c1990033b88ebd444fd",
+  "sku": "pd3_mod_barrelext_cylindriccomp_low",
+  "name": "MOD BarrelExt CylindricComp Low",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD BarrelExt CylindricComp Low"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T13:15:58.816Z",
+  "updatedAt": "2026-08-20T10:32:36.588Z"
+}

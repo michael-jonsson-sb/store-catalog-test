@@ -1,0 +1,38 @@
+{
+  "itemId": "ec89f45e1525406186418a8f7c5dac9d",
+  "sku": "pd3_epic_cosmetic_tailorpack_01_gloves_02",
+  "name": "Epic Tailor pack 01 gloves 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Tailor pack 01 gloves 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-15T13:16:00.239Z",
+  "updatedAt": "2026-11-23T10:34:16.606Z"
+}

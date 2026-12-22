@@ -1,0 +1,38 @@
+{
+  "itemId": "cf3a14f3e06640ef87ed97c343b99d00",
+  "sku": "pd3_weaponcharm_test_3",
+  "name": "WeaponCharm Test 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor",
+    "FeaturedPageVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "WeaponCharm Test 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 150,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 150,
+        "currencyCode": "CRED",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T13:32:12.468Z",
+  "updatedAt": "2024-09-25T12:20:01.796Z"
+}

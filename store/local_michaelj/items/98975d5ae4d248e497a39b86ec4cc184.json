@@ -1,0 +1,36 @@
+{
+  "itemId": "98975d5ae4d248e497a39b86ec4cc184",
+  "sku": "pd3_heist_cargo_dock",
+  "name": "Heist Cargo Dock",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Cargo Dock"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-02T12:21:04.982Z",
+        "discountPurchaseAt": "2023-11-02T12:21:04.982Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-02T12:21:04.606Z",
+  "updatedAt": "2024-09-25T12:20:17.559Z"
+}

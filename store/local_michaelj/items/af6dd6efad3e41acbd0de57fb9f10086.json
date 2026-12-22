@@ -1,0 +1,37 @@
+{
+  "itemId": "af6dd6efad3e41acbd0de57fb9f10086",
+  "sku": "pd3_mod_barrelext_hybridmb_low",
+  "name": "MOD BarrelExt HybridMB Low",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD BarrelExt HybridMB Low"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T13:11:21.086Z",
+  "updatedAt": "2026-08-20T10:32:36.563Z"
+}

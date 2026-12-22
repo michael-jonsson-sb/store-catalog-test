@@ -1,0 +1,43 @@
+{
+  "itemId": "3bd817c1fbe24f69846b8bf45dc4d704",
+  "sku": "pd3_steam_wpn_preset_p5",
+  "name": "Steam Premium Preset 5",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Premium Preset 5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-11-02T13:53:07.121Z",
+  "updatedAt": "2026-11-19T15:03:58.698Z"
+}

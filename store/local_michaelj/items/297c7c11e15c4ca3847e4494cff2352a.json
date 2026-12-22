@@ -1,0 +1,38 @@
+{
+  "itemId": "297c7c11e15c4ca3847e4494cff2352a",
+  "sku": "pd3_xbox_cosmetic_accessory_gloves_goldedition",
+  "name": "XBox Gloves - Gold Edition",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Gloves - Gold Edition"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T13:27:50.192Z",
+  "updatedAt": "2026-11-23T10:34:16.754Z"
+}

@@ -1,0 +1,36 @@
+{
+  "itemId": "386ce05a190c4343888f5951a6819ad2",
+  "sku": "pd3_cosmetics_mask_heist-bonus_06",
+  "name": "heist-bonus  Mask 06",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "heist-bonus  Mask 06"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 6969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 6969,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-06-25T10:07:46.497Z",
+        "discountPurchaseAt": "2026-06-25T10:07:46.497Z"
+      }
+    ]
+  },
+  "createdAt": "2026-06-25T10:07:39.659Z",
+  "updatedAt": "2026-08-20T13:37:05.234Z"
+}

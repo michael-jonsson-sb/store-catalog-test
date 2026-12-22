@@ -1,0 +1,41 @@
+{
+  "itemId": "88c7abd5853f408eaa474af4ce4359ce",
+  "sku": "pd3_steam_wpn_shotgun_pocket",
+  "name": "Steam Shotgun Pocket",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Shotgun Pocket"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-06-17T14:24:36.996Z",
+  "updatedAt": "2026-10-01T11:38:46.836Z"
+}

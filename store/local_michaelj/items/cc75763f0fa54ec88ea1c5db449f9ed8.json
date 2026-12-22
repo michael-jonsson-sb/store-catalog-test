@@ -1,0 +1,37 @@
+{
+  "itemId": "cc75763f0fa54ec88ea1c5db449f9ed8",
+  "sku": "pd3_shotgun_870_long_barrell",
+  "name": "Shotgun_870_long_barrell",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Shotgun_870_long_barrell"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 150,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 150,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2021-12-14T08:23:57.336Z",
+  "updatedAt": "2024-09-25T12:20:01.412Z"
+}

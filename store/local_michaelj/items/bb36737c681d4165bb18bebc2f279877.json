@@ -1,0 +1,44 @@
+{
+  "itemId": "bb36737c681d4165bb18bebc2f279877",
+  "sku": "pd3_playstation_cosmetics_sticker_Construction_04",
+  "name": "Playstation Construction Sticker 04",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Construction Sticker 04"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 15
+  },
+  "createdAt": "2026-08-14T08:45:37.331Z",
+  "updatedAt": "2026-11-18T10:09:36.372Z"
+}

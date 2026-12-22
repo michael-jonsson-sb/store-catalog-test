@@ -1,0 +1,39 @@
+{
+  "itemId": "951b3ebe825046d5a514f89071bbd960",
+  "sku": "pd3_steam_cosmetics_charm_pp03_01",
+  "name": "Steam Player Pack 03 Weapon Charm 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Player Pack 03 Weapon Charm 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-08-28T09:19:25.068Z",
+  "updatedAt": "2026-11-23T10:34:17.371Z"
+}

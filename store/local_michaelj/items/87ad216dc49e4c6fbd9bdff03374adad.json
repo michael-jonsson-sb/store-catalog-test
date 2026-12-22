@@ -1,0 +1,37 @@
+{
+  "itemId": "87ad216dc49e4c6fbd9bdff03374adad",
+  "sku": "pd3_test_preplanning_asset_2",
+  "name": "Test preplanning asset 2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PreplanningAsset"
+  ],
+  "maxCountPerUser": 50,
+  "localizations": {
+    "en-US": {
+      "title": "Test preplanning asset 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 2000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 2000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2021-10-14T06:42:59.68Z",
+  "updatedAt": "2024-09-25T12:20:01.046Z"
+}

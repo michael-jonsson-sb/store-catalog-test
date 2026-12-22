@@ -1,0 +1,38 @@
+{
+  "itemId": "98ee9f83eb1545b099a5db72e691aa2d",
+  "sku": "pd3_playstation_cosmetic_emote_quickdraw_vendor",
+  "name": "Playstation Emote Quickdraw Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Emote Quickdraw Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:18:36.349Z",
+  "updatedAt": "2026-10-01T11:19:16.343Z"
+}

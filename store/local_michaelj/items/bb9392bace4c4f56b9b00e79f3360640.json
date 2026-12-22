@@ -1,0 +1,37 @@
+{
+  "itemId": "bb9392bace4c4f56b9b00e79f3360640",
+  "sku": "pd3_preplanning_bust_3_consumer",
+  "name": "3 BUST Preplanning Asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "3 BUST Preplanning Asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 9,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 9,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:03:58.916Z",
+  "updatedAt": "2026-11-25T14:02:23.832Z"
+}

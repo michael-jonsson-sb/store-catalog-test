@@ -1,0 +1,37 @@
+{
+  "itemId": "8718f9f7796048eda2cd7b56005f8c76",
+  "sku": "pd3_negotiation_time_increase_preplanning_asset_consumer",
+  "name": "Negotiation Time Increase preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Negotiation Time Increase preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 5,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 5,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:25.593Z",
+  "updatedAt": "2026-10-15T14:09:51.857Z"
+}

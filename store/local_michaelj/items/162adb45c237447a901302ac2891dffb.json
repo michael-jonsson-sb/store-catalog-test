@@ -1,0 +1,40 @@
+{
+  "itemId": "162adb45c237447a901302ac2891dffb",
+  "sku": "pd3_xbox_throwable_springgrenade_vendor",
+  "name": "XBox SpringGrenade - Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox SpringGrenade - Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-21T14:15:21.121Z",
+        "discountPurchaseAt": "2026-04-21T14:15:21.121Z"
+      }
+    ]
+  },
+  "createdAt": "2026-04-21T14:15:21.492Z",
+  "updatedAt": "2026-09-10T06:05:24.705Z"
+}

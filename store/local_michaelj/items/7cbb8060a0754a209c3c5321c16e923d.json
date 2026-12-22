@@ -1,0 +1,37 @@
+{
+  "itemId": "7cbb8060a0754a209c3c5321c16e923d",
+  "sku": "pd3_mask_mould_test_uncommon",
+  "name": "Mask Mould Test Uncommon",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Mould Test Uncommon"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T10:13:55.773Z",
+  "updatedAt": "2024-09-25T12:20:01.612Z"
+}

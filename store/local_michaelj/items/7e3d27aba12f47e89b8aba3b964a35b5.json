@@ -1,0 +1,38 @@
+{
+  "itemId": "7e3d27aba12f47e89b8aba3b964a35b5",
+  "sku": "pd3_cosmetic_weapon_sticker7",
+  "name": "Weapon Sticker 7",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Sticker 7"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-25T10:12:36.054Z",
+  "updatedAt": "2026-11-18T10:09:36.641Z"
+}

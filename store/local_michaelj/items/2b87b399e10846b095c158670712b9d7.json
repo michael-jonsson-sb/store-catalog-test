@@ -1,0 +1,41 @@
+{
+  "itemId": "2b87b399e10846b095c158670712b9d7",
+  "sku": "pd3_steam_cosmetics_sticker_Construction_01",
+  "name": "Steam Construction Sticker 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Construction Sticker 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-14T08:45:28.061Z",
+  "updatedAt": "2026-11-18T10:09:36.06Z"
+}

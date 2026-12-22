@@ -1,0 +1,38 @@
+{
+  "itemId": "79a9831c3c7c484c8a35b459a8d6f562",
+  "sku": "pd3_cosmetics_twitch_drops_10_mask_pattern_01",
+  "name": "Twitch Drops 10 Mask Pattern 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Twitch Drops 10 Mask Pattern 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-02-27T10:35:01.652Z",
+  "updatedAt": "2026-11-27T09:44:48.907Z"
+}

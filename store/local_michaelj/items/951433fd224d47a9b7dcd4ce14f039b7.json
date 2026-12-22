@@ -1,0 +1,41 @@
+{
+  "itemId": "951433fd224d47a9b7dcd4ce14f039b7",
+  "sku": "pd3_epic_cosmetics_gloves_Construction_01_vendor",
+  "name": "Epic Construction Gloves 01 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Construction Gloves 01 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 50
+  },
+  "createdAt": "2026-08-25T11:31:39.246Z",
+  "updatedAt": "2026-09-01T13:37:49.401Z"
+}

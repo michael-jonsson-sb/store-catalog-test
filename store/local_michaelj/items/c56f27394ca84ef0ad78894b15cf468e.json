@@ -1,0 +1,57 @@
+{
+  "itemId": "c56f27394ca84ef0ad78894b15cf468e",
+  "sku": "pd3_steam_crimebond_desperado",
+  "name": "Steam Crimebond Desperado",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "323126bd70d44718879bde535245284c",
+    "9bcedc2fb95046dc82658f2ba1a3ba96",
+    "7b63366706d24a3384de34cb7a2d9986",
+    "14fed995ceae46dca51a9eb4b5c1a6a2",
+    "76c9e578eacf49e0bac1342c657c92e4",
+    "d903add8cd124b4998dbe5470e30a85f",
+    "0e5823b5714e47068cf1550f341a3ed5",
+    "538a294939e6454786a7f4e8eec849e1",
+    "f993ca5bf5294cfc847be1f49225e2df"
+  ],
+  "itemQty": {
+    "0e5823b5714e47068cf1550f341a3ed5": 1,
+    "14fed995ceae46dca51a9eb4b5c1a6a2": 1,
+    "323126bd70d44718879bde535245284c": 1,
+    "538a294939e6454786a7f4e8eec849e1": 1,
+    "76c9e578eacf49e0bac1342c657c92e4": 1,
+    "7b63366706d24a3384de34cb7a2d9986": 1,
+    "9bcedc2fb95046dc82658f2ba1a3ba96": 1,
+    "d903add8cd124b4998dbe5470e30a85f": 1,
+    "f993ca5bf5294cfc847be1f49225e2df": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Crimebond Desperado"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-14T09:08:00.168Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-14T09:09:37.974Z",
+  "updatedAt": "2026-10-01T08:20:33.7Z"
+}

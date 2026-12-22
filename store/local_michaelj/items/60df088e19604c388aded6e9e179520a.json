@@ -1,0 +1,42 @@
+{
+  "itemId": "60df088e19604c388aded6e9e179520a",
+  "sku": "pd3_steam_mod_thepunch_perk_fuchsia",
+  "name": "Steam MOD ThePunch Perk Fuchsia",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk/ThePunch",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD ThePunch Perk Fuchsia"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-27T12:21:20.227Z",
+  "updatedAt": "2026-09-04T13:10:59.566Z"
+}

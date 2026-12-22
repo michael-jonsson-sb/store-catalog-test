@@ -1,0 +1,38 @@
+{
+  "itemId": "7a2c7550c6a84c72b57d5868c56ebb0d",
+  "sku": "pd3_steam_cosmetics_suit_Corazon_vendor",
+  "name": "Steam Suit Corazon Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Suit Corazon Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T09:36:04.365Z",
+  "updatedAt": "2026-11-16T09:07:47.696Z"
+}

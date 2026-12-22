@@ -1,0 +1,37 @@
+{
+  "itemId": "7f92fe475f02438bb8a791b1c49b37d6",
+  "sku": "pd3_wpn_preset_p8",
+  "name": "Premium Preset 8",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Preset 8"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 5000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 5000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-17T14:40:39.912Z",
+  "updatedAt": "2026-11-23T10:34:13.923Z"
+}

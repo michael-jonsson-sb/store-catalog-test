@@ -1,0 +1,40 @@
+{
+  "itemId": "b88c0137c83a48f9849f07adad67ed8f",
+  "sku": "pd3_steam_cosmetics_mask_nomad",
+  "name": "Steam Mask Nomad",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Mask Nomad"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 420000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 420000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-30T08:29:22.307Z",
+  "updatedAt": "2026-11-04T13:01:08.174Z"
+}

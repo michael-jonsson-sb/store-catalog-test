@@ -1,0 +1,51 @@
+{
+  "itemId": "95429682b7ca479bad94c16ba2b0f53a",
+  "sku": "pd3_steam_dlcbust_heist_pack",
+  "name": "Steam DLCBust Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Secondrow",
+    "PlatformOnly",
+    "steam",
+    "MarketDealVendor"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "cb5e8f640741451fb40588f803738d55"
+  ],
+  "itemQty": {
+    "cb5e8f640741451fb40588f803738d55": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLCBust Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-01-28T13:48:30.841Z",
+        "discountPurchaseAt": "2025-01-28T13:48:30.841Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "3679630"
+  },
+  "createdAt": "2025-01-28T13:48:30.685Z",
+  "updatedAt": "2025-12-09T11:57:58.136Z"
+}

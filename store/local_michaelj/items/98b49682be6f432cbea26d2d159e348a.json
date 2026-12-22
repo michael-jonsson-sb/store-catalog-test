@@ -1,0 +1,39 @@
+{
+  "itemId": "98b49682be6f432cbea26d2d159e348a",
+  "sku": "pd3_playstation_cosmetic_weapon_charm_pd2promo3",
+  "name": "Playstation PD2 Promo Charm 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "Compensation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation PD2 Promo Charm 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T05:28:50.385Z",
+  "updatedAt": "2026-11-19T15:04:07.047Z"
+}

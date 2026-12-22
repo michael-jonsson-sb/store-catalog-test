@@ -1,0 +1,37 @@
+{
+  "itemId": "90a3b77758ff459892bf7f2b2d201340",
+  "sku": "pd3_mod_s403_grip_ribbed",
+  "name": "MOD S403 Grip Ribbed",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD S403 Grip Ribbed"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T10:17:41.59Z",
+  "updatedAt": "2026-09-04T13:26:25.33Z"
+}

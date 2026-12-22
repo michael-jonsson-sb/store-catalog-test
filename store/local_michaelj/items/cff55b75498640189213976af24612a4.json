@@ -1,0 +1,42 @@
+{
+  "itemId": "cff55b75498640189213976af24612a4",
+  "sku": "pd3_cosmetics_twitch_drops_07_weapon_sticker_01",
+  "name": "Twitch Drops 07 Weapon Sticker 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "Inexhaustible",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Twitch Drops 07 Weapon Sticker 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2024-12-10T13:27:47.584Z",
+  "updatedAt": "2026-11-18T10:09:37.116Z"
+}

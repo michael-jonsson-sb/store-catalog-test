@@ -1,0 +1,40 @@
+{
+  "itemId": "0cf37001838c41048b62c7f86accff5d",
+  "sku": "pd3_playstation_cosmetic_charm_compass",
+  "name": "Playstation Charm Compass",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Charm Compass"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 320000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 320000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:16:53.929Z",
+  "updatedAt": "2026-09-30T19:34:09.23Z"
+}

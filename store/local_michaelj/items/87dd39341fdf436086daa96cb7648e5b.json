@@ -1,0 +1,43 @@
+{
+  "itemId": "87dd39341fdf436086daa96cb7648e5b",
+  "sku": "pd3_epic_wpn_preset_p5",
+  "name": "Epic Premium Preset 5",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Premium Preset 5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-11-02T13:53:06.857Z",
+  "updatedAt": "2026-11-19T15:03:58.708Z"
+}

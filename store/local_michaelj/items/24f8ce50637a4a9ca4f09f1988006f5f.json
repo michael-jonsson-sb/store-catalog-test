@@ -1,0 +1,37 @@
+{
+  "itemId": "24f8ce50637a4a9ca4f09f1988006f5f",
+  "sku": "pd3_cosmetic_spraycan_paint32",
+  "name": "Spray Paint Can 32",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/SprayPaint",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Spray Paint Can 32"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-24T14:28:49.561Z",
+  "updatedAt": "2026-11-19T15:04:03.381Z"
+}

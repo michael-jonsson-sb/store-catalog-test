@@ -1,0 +1,38 @@
+{
+  "itemId": "8043ce4a57664daf99614e8dab4483dc",
+  "sku": "pd3_mod_thepunch_perk_sapphire",
+  "name": "MOD ThePunch Perk Sapphire",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk/ThePunch",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD ThePunch Perk Sapphire"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-12T08:50:27.02Z",
+  "updatedAt": "2026-08-27T09:14:14.726Z"
+}

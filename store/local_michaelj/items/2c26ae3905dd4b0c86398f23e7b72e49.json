@@ -1,0 +1,43 @@
+{
+  "itemId": "2c26ae3905dd4b0c86398f23e7b72e49",
+  "sku": "pd3_xbox_wpn_ovk_saw",
+  "name": "XBox OVK SAW",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Overkill",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox OVK SAW"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 2400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 2400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 85
+  },
+  "createdAt": "2026-06-18T12:31:02.514Z",
+  "updatedAt": "2026-10-01T08:34:00.198Z"
+}

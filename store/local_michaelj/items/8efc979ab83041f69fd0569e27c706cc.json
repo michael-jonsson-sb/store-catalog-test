@@ -1,0 +1,42 @@
+{
+  "itemId": "8efc979ab83041f69fd0569e27c706cc",
+  "sku": "pd3_cosmetics_weapon_sticker_sandcastle_01",
+  "name": "Twitch Drops Weapon Sticker SandCastle  01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "Inexhaustible",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Twitch Drops Weapon Sticker SandCastle  01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2024-07-09T08:18:52.471Z",
+  "updatedAt": "2026-11-23T10:34:16.87Z"
+}

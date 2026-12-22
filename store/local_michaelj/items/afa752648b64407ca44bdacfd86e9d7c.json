@@ -1,0 +1,38 @@
+{
+  "itemId": "afa752648b64407ca44bdacfd86e9d7c",
+  "sku": "pd3_steam_mod_sight_squareclaim_vendor",
+  "name": "Steam MOD Sight SquareClaim Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD Sight SquareClaim Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-20T10:28:56.253Z",
+  "updatedAt": "2026-09-10T06:05:20.255Z"
+}

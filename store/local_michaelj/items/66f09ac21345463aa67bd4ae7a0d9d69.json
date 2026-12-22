@@ -1,0 +1,41 @@
+{
+  "itemId": "66f09ac21345463aa67bd4ae7a0d9d69",
+  "sku": "pd3_xbox_wpn_shotgun_m7p",
+  "name": "XBox Shotgun M7P",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Shotgun M7P"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2024-06-25T14:57:20.711Z",
+  "updatedAt": "2026-11-19T15:03:57.663Z"
+}

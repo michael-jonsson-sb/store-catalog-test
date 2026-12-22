@@ -1,0 +1,49 @@
+{
+  "itemId": "83b30c1a1c1d48e483b6a1b5e465e4bd",
+  "sku": "pd3_playstation_silver_edition_compensation_bundle",
+  "name": "Silver Edition Compensation Bundle PlayStation",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "d4443ee3d7df4f9882dab76b55efcaeb",
+    "0d264f3395664611ad9650cc6dcc371e"
+  ],
+  "itemQty": {
+    "0d264f3395664611ad9650cc6dcc371e": 1,
+    "d4443ee3d7df4f9882dab76b55efcaeb": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Silver Edition Compensation Bundle PlayStation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T11:22:17.239Z",
+        "discountPurchaseAt": "2024-06-10T11:22:17.239Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T11:22:16.789Z",
+  "updatedAt": "2026-06-02T08:17:08.787Z"
+}

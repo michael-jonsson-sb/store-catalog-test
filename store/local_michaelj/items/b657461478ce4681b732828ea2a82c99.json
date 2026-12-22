@@ -1,0 +1,38 @@
+{
+  "itemId": "b657461478ce4681b732828ea2a82c99",
+  "sku": "pd3_epic_mod_barrelext_crated_vendor",
+  "name": "Epic MOD BarrelExt Crated Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic MOD BarrelExt Crated Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T11:26:48.995Z",
+  "updatedAt": "2026-09-10T06:05:21.613Z"
+}

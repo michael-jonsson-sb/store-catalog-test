@@ -1,0 +1,41 @@
+{
+  "itemId": "fd1ecda41e204a6bab0768287bc1e188",
+  "sku": "pd3_weapon_charm_Bacon_01",
+  "name": "Twitch drops weapon charm Bacon 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Twitch drops weapon charm Bacon 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2024-05-24T12:21:08.006Z",
+  "updatedAt": "2026-11-19T15:26:32.568Z"
+}

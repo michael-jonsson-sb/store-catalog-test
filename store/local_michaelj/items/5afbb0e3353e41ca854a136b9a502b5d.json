@@ -1,0 +1,37 @@
+{
+  "itemId": "5afbb0e3353e41ca854a136b9a502b5d",
+  "sku": "pd3_wpn_preset_p3",
+  "name": "Premium Preset 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Preset 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 7500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 7500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-17T14:18:38.677Z",
+  "updatedAt": "2026-11-23T10:34:13.9Z"
+}

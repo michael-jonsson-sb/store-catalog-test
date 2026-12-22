@@ -1,0 +1,37 @@
+{
+  "itemId": "abb598a11b4e4b05b87503c6438a9c24",
+  "sku": "pd3_mod_gv50_grip_coarseergo",
+  "name": "MOD GV50 Grip CoarseErgo",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD GV50 Grip CoarseErgo"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T13:24:24.716Z",
+  "updatedAt": "2026-08-20T10:32:36.234Z"
+}

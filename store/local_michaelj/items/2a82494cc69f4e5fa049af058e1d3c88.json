@@ -1,0 +1,40 @@
+{
+  "itemId": "2a82494cc69f4e5fa049af058e1d3c88",
+  "sku": "pd3_epic_mould_Pig_01",
+  "name": "Epic DLCPP0002 mould Pig 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLCPP0002 mould Pig 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-15T08:23:39.183Z",
+        "discountPurchaseAt": "2024-05-15T08:23:39.183Z"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:23:35.524Z",
+  "updatedAt": "2026-05-12T12:45:28.931Z"
+}

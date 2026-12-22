@@ -1,0 +1,37 @@
+{
+  "itemId": "b87b76297fea41aabef2dc347d92ed10",
+  "sku": "pd3_mod_julius_foregrip_albert",
+  "name": "MOD Julius Foregrip Albert",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Foregrip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Julius Foregrip Albert"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-08-15T08:23:43.805Z",
+  "updatedAt": "2026-11-23T10:34:14.06Z"
+}

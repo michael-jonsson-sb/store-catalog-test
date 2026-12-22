@@ -1,0 +1,37 @@
+{
+  "itemId": "6b9eebd30c2249e59adff5526e8622e9",
+  "sku": "pd3_zipline_bag_deprecated_preplanning_asset_2",
+  "name": "Zipline bag deprecated Preplanning asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Deprecated Zipline UNI Preplanning asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-06-01T13:18:20.559Z",
+  "updatedAt": "2026-10-06T12:53:53.149Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "eb0683b3544942379183c7cca3dbe3ca",
+  "sku": "pd3_mod_barrelext_ridged_high",
+  "name": "MOD BarrelExt Ridged High",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD BarrelExt Ridged High"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T14:31:02.664Z",
+  "updatedAt": "2026-08-20T10:32:37.161Z"
+}

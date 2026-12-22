@@ -1,0 +1,40 @@
+{
+  "itemId": "dd8173d8c097417d90250f8a800b748d",
+  "sku": "pd3_cosmetic_suit_premiumsuit5",
+  "name": "Premium Suit 5",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "RenownVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Suit 5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2023-02-07T16:55:22.916Z",
+  "updatedAt": "2026-10-23T12:58:50.059Z"
+}

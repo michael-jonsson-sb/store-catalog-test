@@ -1,0 +1,36 @@
+{
+  "itemId": "ee8cfa9e2809455c8f4ecfc9adad98e4",
+  "sku": "pd3_heist_one",
+  "name": "Heist One",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist One"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-25T15:04:48.09Z",
+        "discountPurchaseAt": "2024-10-25T15:04:48.09Z"
+      }
+    ]
+  },
+  "createdAt": "2024-10-25T15:04:46.721Z",
+  "updatedAt": "2024-10-31T12:34:10.478Z"
+}

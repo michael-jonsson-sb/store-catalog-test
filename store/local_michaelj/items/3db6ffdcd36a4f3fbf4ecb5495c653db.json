@@ -1,0 +1,37 @@
+{
+  "itemId": "3db6ffdcd36a4f3fbf4ecb5495c653db",
+  "sku": "pd3_weaponwearandtear_test_3",
+  "name": "WeaponWearAndTear Test 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "WeaponWearAndTear Test 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 40,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 40,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T14:00:18.434Z",
+  "updatedAt": "2024-09-25T12:20:02.034Z"
+}

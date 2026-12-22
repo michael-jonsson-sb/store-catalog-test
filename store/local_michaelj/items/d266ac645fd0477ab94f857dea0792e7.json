@@ -1,0 +1,37 @@
+{
+  "itemId": "d266ac645fd0477ab94f857dea0792e7",
+  "sku": "pd3_wpn_preset_empress",
+  "name": "Empress Preset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Empress Preset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-05-30T07:42:41.008Z",
+  "updatedAt": "2026-11-19T15:03:56.267Z"
+}

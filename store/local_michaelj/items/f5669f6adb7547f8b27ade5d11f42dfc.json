@@ -1,0 +1,38 @@
+{
+  "itemId": "f5669f6adb7547f8b27ade5d11f42dfc",
+  "sku": "pd3_xbox_cosmetics_pattern_Construction_02_vendor",
+  "name": "XBox Construction SawedOff Pattern 02 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Construction SawedOff Pattern 02 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-25T12:07:08.743Z",
+  "updatedAt": "2026-09-17T09:04:59.686Z"
+}

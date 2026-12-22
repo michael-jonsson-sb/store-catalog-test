@@ -1,0 +1,38 @@
+{
+  "itemId": "2c9edc96314245839e93ed4bd46934aa",
+  "sku": "pd3_mod_verticalgrip_flatsidestab",
+  "name": "MOD VerticalGrip FlatSideSTAB",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/VerticalGrip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD VerticalGrip FlatSideSTAB"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-07T09:41:03.301Z",
+  "updatedAt": "2026-08-20T10:32:37.59Z"
+}

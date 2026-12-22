@@ -1,0 +1,38 @@
+{
+  "itemId": "afd0310cb2d64cbbaed18487b7463e15",
+  "sku": "pd3_epic_mod_verticalgrip_riggerhandstop_vendor",
+  "name": "Epic MOD VerticalGrip RiggerHandStop Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic MOD VerticalGrip RiggerHandStop Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T07:56:13.937Z",
+  "updatedAt": "2026-09-10T06:05:21.999Z"
+}

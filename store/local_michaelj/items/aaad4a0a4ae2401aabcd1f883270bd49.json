@@ -1,0 +1,38 @@
+{
+  "itemId": "aaad4a0a4ae2401aabcd1f883270bd49",
+  "sku": "pd3_xbox_mod_thepunch_perk_vanta_vendor",
+  "name": "XBox MOD ThePunch Perk Vanta Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD ThePunch Perk Vanta Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-27T12:21:26.815Z",
+  "updatedAt": "2026-09-10T06:05:25.122Z"
+}

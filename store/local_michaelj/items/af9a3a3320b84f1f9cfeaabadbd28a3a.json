@@ -1,0 +1,76 @@
+{
+  "itemId": "af9a3a3320b84f1f9cfeaabadbd28a3a",
+  "sku": "pd3_playstation_dlc04_tailor_pack",
+  "name": "Playstation DLC04 Tailor pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "MarketDealVendor",
+    "Playstation",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "edc7b645de2446a0981eb9f4f81ec604",
+    "93be056b2e4544ec8e90afcfc1a6683b",
+    "37b79b1e686a47aca8517b2f62b3fd5e",
+    "b61668a08d994ab3a35f951f4bedda52",
+    "6f844e7394fe43eba6cdce43c619e733",
+    "ff2b140d73294504b6abd611f27ae501",
+    "41afdfebe33a47b7963da3015c6a12bc",
+    "83385b7526714586b2fa9fd7f9a160c5",
+    "891a0dd5d95b49eab71908cf18968a5b",
+    "548e977ae1df4d9eb25709c4108a0562",
+    "d66e3ae762ed4fcf820f642207741c6b",
+    "28a174b8ecbb44ae971f2a365aea075b"
+  ],
+  "itemQty": {
+    "28a174b8ecbb44ae971f2a365aea075b": 1,
+    "37b79b1e686a47aca8517b2f62b3fd5e": 1,
+    "41afdfebe33a47b7963da3015c6a12bc": 1,
+    "548e977ae1df4d9eb25709c4108a0562": 1,
+    "6f844e7394fe43eba6cdce43c619e733": 1,
+    "83385b7526714586b2fa9fd7f9a160c5": 1,
+    "891a0dd5d95b49eab71908cf18968a5b": 1,
+    "93be056b2e4544ec8e90afcfc1a6683b": 1,
+    "b61668a08d994ab3a35f951f4bedda52": 1,
+    "d66e3ae762ed4fcf820f642207741c6b": 1,
+    "edc7b645de2446a0981eb9f4f81ec604": 1,
+    "ff2b140d73294504b6abd611f27ae501": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Playstation DLC04 Tailor pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 123,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 123,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-07T19:29:32.092Z",
+        "discountPurchaseAt": "2024-08-07T19:29:32.092Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PD3TAILORCHAP4AS",
+    "FirstPartyProductId-EU": "PD3TAILORCHAP4EU",
+    "FirstPartyProductId-JP": "PD3TAILORCHAP4JP",
+    "FirstPartyProductId-US": "PD3TAILORCHAP4US"
+  },
+  "createdAt": "2024-08-07T19:29:32.147Z",
+  "updatedAt": "2025-11-12T08:58:03.683Z"
+}

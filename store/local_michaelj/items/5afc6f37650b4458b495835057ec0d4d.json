@@ -1,0 +1,37 @@
+{
+  "itemId": "5afc6f37650b4458b495835057ec0d4d",
+  "sku": "pd3_cosmetics_mask_pdstore_09",
+  "name": "PD Store Mommy Dearest Mask 09",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD Store Mommy Dearest Mask 09"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 4000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 4000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-08-12T12:02:17.873Z",
+  "updatedAt": "2026-11-19T15:03:59.784Z"
+}

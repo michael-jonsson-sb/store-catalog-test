@@ -1,0 +1,44 @@
+{
+  "itemId": "7ed095ccaf914fc1a47b7a52c4994267",
+  "sku": "pd3_steam_cosmetic_mask_pattern_lemuerte",
+  "name": "Steam Mask Pattern Le Muerte",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Mask Pattern Le Muerte"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 260000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 260000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-09-21T21:21:24.751Z",
+  "updatedAt": "2026-10-01T08:42:14.297Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "eb684853e04e4eec8dbe042c62d85cc2",
+  "sku": "pd3_xbox_cosmetic_gloves_captor_vendor",
+  "name": "XBox Gloves Captor Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Gloves Captor Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T04:23:03.168Z",
+  "updatedAt": "2026-11-12T09:36:50.873Z"
+}

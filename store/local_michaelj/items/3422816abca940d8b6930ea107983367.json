@@ -1,0 +1,42 @@
+{
+  "itemId": "3422816abca940d8b6930ea107983367",
+  "sku": "pd3_playstation_mod_thepunch_perk_fuchsia",
+  "name": "Playstation MOD ThePunch Perk Fuchsia",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk/ThePunch",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation MOD ThePunch Perk Fuchsia"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-27T12:21:19.106Z",
+  "updatedAt": "2026-09-04T13:10:59.529Z"
+}

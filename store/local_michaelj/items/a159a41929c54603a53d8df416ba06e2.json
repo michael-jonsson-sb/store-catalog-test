@@ -1,0 +1,40 @@
+{
+  "itemId": "a159a41929c54603a53d8df416ba06e2",
+  "sku": "pd3_playstation_cosmetics_suit_gunslinger",
+  "name": "Playstation Suit Gunslinger",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Suit Gunslinger"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 390000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 390000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T20:46:00.462Z",
+  "updatedAt": "2026-09-30T19:34:08.532Z"
+}

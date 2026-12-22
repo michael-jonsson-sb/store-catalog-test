@@ -1,0 +1,105 @@
+{
+  "itemId": "0385d7c345164affba8a291c50158f14",
+  "sku": "pd3_playstation_ghostrecon_crimebond_nitro_bundle",
+  "name": "GhostRecon Crimebond Nitro Playstation",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "5f9182d7a03b43bf99725be42c033cca",
+    "068864aca5214ed4bb5e6a0771a88007",
+    "6885d414870349b78cafcdc8f1a21727",
+    "f281178d25054e92a738a2e5d1609c86",
+    "7edb5840b54240c79fda3e6d1e2f9b04",
+    "d8213af4801244de953cf525de4230c2",
+    "94f22d5d4cc4476b96c596c1c04c68ba",
+    "3f309e82bb57410c87960502447c759a",
+    "f0544f9298a94a86ace276aa2aa08fcb",
+    "0428f99d5e4c47a69dd75a43e05b58dc",
+    "a88f0fae50774f128f2ad599efade8f6",
+    "2277c5dd67e94361b70d3d28e7a5c055",
+    "a04ee165ab7b48a99d8d826f3e6150b5",
+    "4a0d28462edb4916a53c3f54beb098a6",
+    "45e32716882e4023aafe83f3476bb91f",
+    "d509b956733948b09f86e130711d7b4a",
+    "ec6535c9b3c6459c9a0dfba34524565b",
+    "5569d0a28239450f96b33c4474a12aef",
+    "8b3314629a6548cdb513aa17e9828f68",
+    "38f9acf58d0c486e9b2febb84eefa5cc",
+    "89c9622a5bde44d5bacec354edbf82b9",
+    "de14f7e8a3424f29a3bd05adbf1decab",
+    "5a668a707d644f20b2803d65dcb02261",
+    "8171f450a3bd47dd9da26b6416eff714",
+    "7a2b17f006274b3a86b6c3bb7cc51f77",
+    "e68547736b9d4a73b08f8db292b06a43",
+    "37507aa7a909486b9b07948c81142b8e",
+    "cac41c5f31934244bd8b1d0f696af210"
+  ],
+  "itemQty": {
+    "0428f99d5e4c47a69dd75a43e05b58dc": 1,
+    "068864aca5214ed4bb5e6a0771a88007": 1,
+    "2277c5dd67e94361b70d3d28e7a5c055": 1,
+    "37507aa7a909486b9b07948c81142b8e": 1,
+    "38f9acf58d0c486e9b2febb84eefa5cc": 1,
+    "3f309e82bb57410c87960502447c759a": 1,
+    "45e32716882e4023aafe83f3476bb91f": 1,
+    "4a0d28462edb4916a53c3f54beb098a6": 1,
+    "5569d0a28239450f96b33c4474a12aef": 1,
+    "5a668a707d644f20b2803d65dcb02261": 1,
+    "5f9182d7a03b43bf99725be42c033cca": 1,
+    "6885d414870349b78cafcdc8f1a21727": 1,
+    "7a2b17f006274b3a86b6c3bb7cc51f77": 1,
+    "7edb5840b54240c79fda3e6d1e2f9b04": 1,
+    "8171f450a3bd47dd9da26b6416eff714": 1,
+    "89c9622a5bde44d5bacec354edbf82b9": 1,
+    "8b3314629a6548cdb513aa17e9828f68": 1,
+    "94f22d5d4cc4476b96c596c1c04c68ba": 1,
+    "a04ee165ab7b48a99d8d826f3e6150b5": 1,
+    "a88f0fae50774f128f2ad599efade8f6": 1,
+    "cac41c5f31934244bd8b1d0f696af210": 1,
+    "d509b956733948b09f86e130711d7b4a": 1,
+    "d8213af4801244de953cf525de4230c2": 1,
+    "de14f7e8a3424f29a3bd05adbf1decab": 1,
+    "e68547736b9d4a73b08f8db292b06a43": 1,
+    "ec6535c9b3c6459c9a0dfba34524565b": 1,
+    "f0544f9298a94a86ace276aa2aa08fcb": 1,
+    "f281178d25054e92a738a2e5d1609c86": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "GhostRecon Crimebond Nitro Playstation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 696969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 696969,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:16:00.696Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PAYDAY3CRIME03AS",
+    "FirstPartyProductId-EU": "PAYDAY3CRIME03EU",
+    "FirstPartyProductId-JP": "PAYDAY3CRIME03JP",
+    "FirstPartyProductId-US": "PAYDAY3CRIME03NA"
+  },
+  "createdAt": "2026-11-02T15:16:50.248Z",
+  "updatedAt": "2026-11-04T12:54:13.775Z"
+}

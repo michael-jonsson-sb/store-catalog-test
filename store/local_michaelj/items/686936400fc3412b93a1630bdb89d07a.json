@@ -1,0 +1,42 @@
+{
+  "itemId": "686936400fc3412b93a1630bdb89d07a",
+  "sku": "pd3_steam_mod_sight_lightholographic",
+  "name": "Steam MOD Sight LightHolographic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD Sight LightHolographic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 300000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 300000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-07T09:27:06.164Z",
+  "updatedAt": "2026-09-04T13:26:23.393Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "7059338db37b46fdb3ba5b0b39ca88a4",
+  "sku": "pd3_wpn_assaultrifle_nwb9",
+  "name": "AssaultRifle NWB9",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "AssaultRifle NWB9"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 565000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 565000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-10-21T11:43:46.117Z",
+  "updatedAt": "2026-11-19T15:03:55.979Z"
+}

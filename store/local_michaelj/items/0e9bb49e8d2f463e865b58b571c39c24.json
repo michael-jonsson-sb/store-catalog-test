@@ -1,0 +1,39 @@
+{
+  "itemId": "0e9bb49e8d2f463e865b58b571c39c24",
+  "sku": "pd3_steam_mod_grip_revenant_vendor",
+  "name": "Steam MOD Grip Revenant Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "Steam"
+  ],
+  "maxCountPerUser": 0,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD Grip Revenant Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T12:12:50.962Z",
+  "updatedAt": "2026-08-27T11:08:20.177Z"
+}

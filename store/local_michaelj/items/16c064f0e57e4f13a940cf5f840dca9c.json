@@ -1,0 +1,57 @@
+{
+  "itemId": "16c064f0e57e4f13a940cf5f840dca9c",
+  "sku": "pd3_xbox_crimebond_gunslinger",
+  "name": "XBox Crimebond Gunslinger",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "8c569ee46a4f4bfa94ee84c9d18f0d78",
+    "044c86545b9848ed8c12ab6698721fb1",
+    "bac151458d2742adb5e12f666b31d59b",
+    "93e64106ac1942328d3bfe5d96318ce1",
+    "24882b7062284dcfba7cb2ed0c2905b1",
+    "2ab42d122086448dbc199d25610707e1",
+    "17216345b1154ea3ac6ec9d9fa26362c",
+    "21545439c23c4d9d8237b5b89c8461ee",
+    "21b7afa6ba91434794d42065296e590d"
+  ],
+  "itemQty": {
+    "044c86545b9848ed8c12ab6698721fb1": 1,
+    "17216345b1154ea3ac6ec9d9fa26362c": 1,
+    "21545439c23c4d9d8237b5b89c8461ee": 1,
+    "21b7afa6ba91434794d42065296e590d": 1,
+    "24882b7062284dcfba7cb2ed0c2905b1": 1,
+    "2ab42d122086448dbc199d25610707e1": 1,
+    "8c569ee46a4f4bfa94ee84c9d18f0d78": 1,
+    "93e64106ac1942328d3bfe5d96318ce1": 1,
+    "bac151458d2742adb5e12f666b31d59b": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox Crimebond Gunslinger"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T08:51:00.733Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-01T08:52:10.516Z",
+  "updatedAt": "2026-10-07T07:51:58.321Z"
+}

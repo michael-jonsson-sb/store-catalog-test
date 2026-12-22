@@ -1,0 +1,38 @@
+{
+  "itemId": "0e5823b5714e47068cf1550f341a3ed5",
+  "sku": "pd3_steam_mod_perk_trickshot_vendor",
+  "name": "Steam MOD Perk Trickshot Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD Perk Trickshot Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-30T09:37:42.78Z",
+  "updatedAt": "2026-10-01T09:42:27.889Z"
+}

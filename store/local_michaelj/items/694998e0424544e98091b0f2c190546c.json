@@ -1,0 +1,81 @@
+{
+  "itemId": "694998e0424544e98091b0f2c190546c",
+  "sku": "pd3_risks_test_bundle",
+  "name": "Risks Test Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "06c141883a23468ab3c93ec66a6afe57",
+    "c0d8d6dab76f4a418668d4592a2d9bde",
+    "0128c236a01344feb2986386b6fe0397",
+    "a969cedc8586412b8c02b5f7d5f6bfc3",
+    "201065e5bcc94ae5ae4cdb962cd0c802",
+    "2b7568cc5d724f14b4a838bb02dc32cb",
+    "4f1c4d77947c4278915aec66660667b1",
+    "d588e272cbf743dab9dc96c8cb4ded40",
+    "5a1dbf51ad054336a5ebb90b7f909ea9",
+    "36b83afb4b544117a804b17f1bc0a580",
+    "ac5a19ac169649d88868834b39c79d3a",
+    "dc4e87d17ec3452aa65db40681682926",
+    "bd6d6d016a314950aa269e796564bcea",
+    "fbd780f5c8e240ee81199fd8e772d11d",
+    "70536c39dd6b4a8fb4dbbe0b901549a4",
+    "1363ecda86004a9fb44dbfdade68b316",
+    "a949667960a544e8b6ea46076be87a2b",
+    "f6763c0d85c94602908abddd3b7b9a11",
+    "ff67b1940d4449c68662f628f32be36c",
+    "d1501565c6c14802a8c522399db820bb"
+  ],
+  "itemQty": {
+    "0128c236a01344feb2986386b6fe0397": 1,
+    "06c141883a23468ab3c93ec66a6afe57": 1,
+    "1363ecda86004a9fb44dbfdade68b316": 1,
+    "201065e5bcc94ae5ae4cdb962cd0c802": 1,
+    "2b7568cc5d724f14b4a838bb02dc32cb": 1,
+    "36b83afb4b544117a804b17f1bc0a580": 1,
+    "4f1c4d77947c4278915aec66660667b1": 1,
+    "5a1dbf51ad054336a5ebb90b7f909ea9": 1,
+    "70536c39dd6b4a8fb4dbbe0b901549a4": 1,
+    "a949667960a544e8b6ea46076be87a2b": 1,
+    "a969cedc8586412b8c02b5f7d5f6bfc3": 1,
+    "ac5a19ac169649d88868834b39c79d3a": 1,
+    "bd6d6d016a314950aa269e796564bcea": 1,
+    "c0d8d6dab76f4a418668d4592a2d9bde": 1,
+    "d1501565c6c14802a8c522399db820bb": 1,
+    "d588e272cbf743dab9dc96c8cb4ded40": 1,
+    "dc4e87d17ec3452aa65db40681682926": 1,
+    "f6763c0d85c94602908abddd3b7b9a11": 1,
+    "fbd780f5c8e240ee81199fd8e772d11d": 1,
+    "ff67b1940d4449c68662f628f32be36c": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Risks Test Bundle",
+      "description": "Internal test bundle: grants all Risk items (all tiers)."
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-11-12T08:16:18.91Z",
+        "discountPurchaseAt": "2026-11-12T08:16:18.91Z"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T08:16:17.33Z",
+  "updatedAt": "2026-11-12T08:18:25.946Z"
+}

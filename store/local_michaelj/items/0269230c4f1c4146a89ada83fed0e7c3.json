@@ -1,0 +1,42 @@
+{
+  "itemId": "0269230c4f1c4146a89ada83fed0e7c3",
+  "sku": "pd3_xbox_mod_sight_riktpunkt",
+  "name": "XBox MOD Sight Riktpunkt",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD Sight Riktpunkt"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 300000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 300000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-20T10:28:27.183Z",
+  "updatedAt": "2026-09-04T13:26:23.117Z"
+}

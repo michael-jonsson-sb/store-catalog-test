@@ -1,0 +1,37 @@
+{
+  "itemId": "377eb669a0b8430f87499cd9ffb47875",
+  "sku": "pd3_mod_m7p_barrel_ranged",
+  "name": "MOD M7P Barrel Ranged",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD M7P Barrel Ranged"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-06-25T15:10:23.938Z",
+  "updatedAt": "2026-08-20T10:32:35.806Z"
+}

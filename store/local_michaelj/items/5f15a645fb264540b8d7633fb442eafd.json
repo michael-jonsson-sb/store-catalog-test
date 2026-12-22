@@ -1,0 +1,37 @@
+{
+  "itemId": "5f15a645fb264540b8d7633fb442eafd",
+  "sku": "pd3_mod_pflk_ammo_us",
+  "name": "PFLK MOD Ammo US",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PFLK MOD Ammo US"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-04-10T08:46:31.421Z",
+  "updatedAt": "2026-11-23T10:34:14.286Z"
+}

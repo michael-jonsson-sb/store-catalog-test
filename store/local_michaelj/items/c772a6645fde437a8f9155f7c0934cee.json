@@ -1,0 +1,40 @@
+{
+  "itemId": "c772a6645fde437a8f9155f7c0934cee",
+  "sku": "pd3_coin_goldlarge7",
+  "name": "Gold Price Large 7",
+  "itemType": "COINS",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 10,
+  "stackable": true,
+  "categoryPath": "/Coin",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PriceProgression7",
+    "GoldExchangeVendor"
+  ],
+  "maxCountPerUser": -1,
+  "targetCurrencyCode": "GOLD",
+  "localizations": {
+    "en-US": {
+      "title": "Gold Price Large 7"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 2700000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 2700000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-12-20T14:03:26.979Z"
+      }
+    ]
+  },
+  "createdAt": "2022-12-20T14:03:26.989Z",
+  "updatedAt": "2026-11-27T07:57:50.346Z"
+}

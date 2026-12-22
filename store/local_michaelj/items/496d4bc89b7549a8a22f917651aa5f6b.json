@@ -1,0 +1,59 @@
+{
+  "itemId": "496d4bc89b7549a8a22f917651aa5f6b",
+  "sku": "pd3_xbox_crimebond_punk",
+  "name": "XBox Crimebond Punk",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "420f6d31ec6d4ae7ad154883b0c529e1",
+    "ff14da69378f4f4182bf0b616e26b05b",
+    "36e414bf4610483897b7e4a2c3c5f2e5",
+    "aa742eb17e114a6bb54d1cadfd707df7",
+    "a103b1bb49e84c30ba8369a911e96baa",
+    "ef6b34ddeac44cbc946f715e7cfc4574",
+    "1055edf39a694cc28cd919254d8009fc",
+    "07991d5d23564b5291da15af5d9092c4",
+    "22406b31f451429e8081975336a1c3fb",
+    "feb9b92d44b9411f8238fa9a84d8bf03"
+  ],
+  "itemQty": {
+    "07991d5d23564b5291da15af5d9092c4": 1,
+    "1055edf39a694cc28cd919254d8009fc": 1,
+    "22406b31f451429e8081975336a1c3fb": 1,
+    "36e414bf4610483897b7e4a2c3c5f2e5": 1,
+    "420f6d31ec6d4ae7ad154883b0c529e1": 1,
+    "a103b1bb49e84c30ba8369a911e96baa": 1,
+    "aa742eb17e114a6bb54d1cadfd707df7": 1,
+    "ef6b34ddeac44cbc946f715e7cfc4574": 1,
+    "feb9b92d44b9411f8238fa9a84d8bf03": 1,
+    "ff14da69378f4f4182bf0b616e26b05b": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox Crimebond Punk"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-01T13:43:00.611Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-01T13:43:59.45Z",
+  "updatedAt": "2026-09-29T14:17:38.613Z"
+}

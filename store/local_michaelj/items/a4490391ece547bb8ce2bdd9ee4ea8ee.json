@@ -1,0 +1,39 @@
+{
+  "itemId": "a4490391ece547bb8ce2bdd9ee4ea8ee",
+  "sku": "pd3_steam_wpn_shotgun_m7p_vendor",
+  "name": "Steam Shotgun M7P Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Shotgun M7P Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2024-06-25T14:59:57.942Z",
+  "updatedAt": "2026-11-19T15:03:57.74Z"
+}

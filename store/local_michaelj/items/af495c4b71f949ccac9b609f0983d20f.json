@@ -1,0 +1,37 @@
+{
+  "itemId": "af495c4b71f949ccac9b609f0983d20f",
+  "sku": "pd3_mod_fsa12_mag_quick",
+  "name": "MOD FSA12 Mag Quick",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Mag",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD FSA12 Mag Quick"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-08T17:40:36.789Z",
+  "updatedAt": "2026-08-20T10:32:35.309Z"
+}

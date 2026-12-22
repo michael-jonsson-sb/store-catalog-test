@@ -1,0 +1,41 @@
+{
+  "itemId": "0b8f2e7d0acd4ac889133b0715bccd97",
+  "sku": "pd3_playstation_wpn_marksman_fik22",
+  "name": "Playstation Marksman FIK22",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "PlayStation",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Marksman FIK22"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-06T16:23:49.188Z",
+  "updatedAt": "2026-11-23T10:34:13.421Z"
+}

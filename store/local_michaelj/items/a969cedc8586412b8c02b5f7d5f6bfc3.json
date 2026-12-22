@@ -1,0 +1,36 @@
+{
+  "itemId": "a969cedc8586412b8c02b5f7d5f6bfc3",
+  "sku": "pd3_risk_scrawny",
+  "name": "RISK Scrawny Tier 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Scrawny Tier 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-15T16:55:03.703Z",
+        "discountPurchaseAt": "2026-10-15T16:55:03.703Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T16:55:04.524Z",
+  "updatedAt": "2026-11-12T08:18:25.644Z"
+}

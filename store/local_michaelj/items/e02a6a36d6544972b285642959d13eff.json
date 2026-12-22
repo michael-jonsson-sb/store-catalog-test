@@ -1,0 +1,38 @@
+{
+  "itemId": "e02a6a36d6544972b285642959d13eff",
+  "sku": "pd3_mod_barrelext_silentkiller",
+  "name": "MOD BarrelExt SilentKiller",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD BarrelExt SilentKiller"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-03-26T09:44:44.13Z",
+  "updatedAt": "2026-09-04T13:26:24.866Z"
+}

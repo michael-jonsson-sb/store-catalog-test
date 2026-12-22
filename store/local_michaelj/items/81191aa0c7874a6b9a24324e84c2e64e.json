@@ -1,0 +1,73 @@
+{
+  "itemId": "81191aa0c7874a6b9a24324e84c2e64e",
+  "sku": "pd3_xbox_bundle_fool_01",
+  "name": "XBox Bundle Fool  01",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Secondrow",
+    "PlatformOnly",
+    "XBox",
+    "MarketDealVendor",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "44150a69ed084661a40d2ab0c9c091ca",
+    "6cc7c711bcb64ac18f5c804083cd6c2e",
+    "6292cb15970f450b92c68054b405eadc",
+    "5eb291667acd4b8d935f29fc48c0a6ef",
+    "7556af5c15324a3a9d1a172ed6837303",
+    "d4863279ddb24a828453f81c91caf90f",
+    "e92717ed4b63437281debfd0d3e413de",
+    "5b7ee729ce204d4896bee63ac4044a94",
+    "aaad4a0a4ae2401aabcd1f883270bd49",
+    "4f4805a46b0a4898b51066b75242786d",
+    "3811a422117141e4809f15e0d03f2f14",
+    "5ff25e9e8b9f4bd9b3c2f70fa6051134"
+  ],
+  "itemQty": {
+    "3811a422117141e4809f15e0d03f2f14": 1,
+    "44150a69ed084661a40d2ab0c9c091ca": 1,
+    "4f4805a46b0a4898b51066b75242786d": 1,
+    "5b7ee729ce204d4896bee63ac4044a94": 1,
+    "5eb291667acd4b8d935f29fc48c0a6ef": 1,
+    "5ff25e9e8b9f4bd9b3c2f70fa6051134": 1,
+    "6292cb15970f450b92c68054b405eadc": 1,
+    "6cc7c711bcb64ac18f5c804083cd6c2e": 1,
+    "7556af5c15324a3a9d1a172ed6837303": 1,
+    "aaad4a0a4ae2401aabcd1f883270bd49": 1,
+    "d4863279ddb24a828453f81c91caf90f": 1,
+    "e92717ed4b63437281debfd0d3e413de": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox Bundle Fool  01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-30T15:31:42.525Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9NQW69HS2SN0"
+  },
+  "createdAt": "2024-10-30T15:31:42.288Z",
+  "updatedAt": "2026-08-28T08:30:21.669Z"
+}

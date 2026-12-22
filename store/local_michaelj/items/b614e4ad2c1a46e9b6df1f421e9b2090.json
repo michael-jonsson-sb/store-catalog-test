@@ -1,0 +1,37 @@
+{
+  "itemId": "b614e4ad2c1a46e9b6df1f421e9b2090",
+  "sku": "pd3_mod_pflk_barrel_short",
+  "name": "PFLK MOD Barrel Short",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PFLK MOD Barrel Short"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-04-10T08:50:29.071Z",
+  "updatedAt": "2026-11-23T10:34:14.308Z"
+}

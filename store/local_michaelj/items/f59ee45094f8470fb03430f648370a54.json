@@ -1,0 +1,37 @@
+{
+  "itemId": "f59ee45094f8470fb03430f648370a54",
+  "sku": "pd3_wpn_pistol_s403",
+  "name": "Pistol S403",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Pistol S403"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 75000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 75000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-10-25T11:57:21.201Z",
+  "updatedAt": "2026-11-19T15:03:58.005Z"
+}

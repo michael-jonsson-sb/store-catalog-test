@@ -1,0 +1,55 @@
+{
+  "itemId": "3487095e434b4e2495283ef99f76ddfd",
+  "sku": "pd3_steam_crimebond_maverick",
+  "name": "Steam Crimebond Maverick",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "bebd583f969e4a0dba7c179f7376746c",
+    "33b7c85319704a8fa97feb4cc81e0b2e",
+    "9ef49e9ca8c04fe4b6845779bd327fde",
+    "7a2c7550c6a84c72b57d5868c56ebb0d",
+    "56a39f0b9a8d46ccb15a302229baacb0",
+    "b494cd055bf84eedafd65978c0106eff",
+    "afa5065a41f545ae8c5fc0495967175b",
+    "6da70481da4b4070ab11c06f1de40500"
+  ],
+  "itemQty": {
+    "33b7c85319704a8fa97feb4cc81e0b2e": 1,
+    "56a39f0b9a8d46ccb15a302229baacb0": 1,
+    "6da70481da4b4070ab11c06f1de40500": 1,
+    "7a2c7550c6a84c72b57d5868c56ebb0d": 1,
+    "9ef49e9ca8c04fe4b6845779bd327fde": 1,
+    "afa5065a41f545ae8c5fc0495967175b": 1,
+    "b494cd055bf84eedafd65978c0106eff": 1,
+    "bebd583f969e4a0dba7c179f7376746c": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Crimebond Maverick"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-11-06T14:05:00.622Z"
+      }
+    ]
+  },
+  "createdAt": "2026-11-06T14:06:03.719Z",
+  "updatedAt": "2026-11-16T09:51:52.866Z"
+}

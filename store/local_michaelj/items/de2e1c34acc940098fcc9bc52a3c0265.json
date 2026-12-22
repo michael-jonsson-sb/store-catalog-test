@@ -1,0 +1,40 @@
+{
+  "itemId": "de2e1c34acc940098fcc9bc52a3c0265",
+  "sku": "pd3_steam_cosmetics_gloves_walker",
+  "name": "Steam Gloves Walker",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Gloves Walker"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 240000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 240000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-13T14:03:54.697Z",
+  "updatedAt": "2026-11-04T13:01:08.55Z"
+}

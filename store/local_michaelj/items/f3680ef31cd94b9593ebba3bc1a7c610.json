@@ -1,0 +1,40 @@
+{
+  "itemId": "f3680ef31cd94b9593ebba3bc1a7c610",
+  "sku": "pd3_steam_cosmetic_emote_takeandclear",
+  "name": "Steam Emote Take and Clear",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Emote Take and Clear"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 370000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 370000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-19T08:40:23.46Z",
+  "updatedAt": "2026-11-04T13:01:07.727Z"
+}

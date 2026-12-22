@@ -1,0 +1,37 @@
+{
+  "itemId": "474317cfffb444a2a5c0627ca0e5dc4a",
+  "sku": "pd3_mod_vf7s_barrel_ranged",
+  "name": "MOD VF7S Barrel Ranged",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD VF7S Barrel Ranged"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T08:40:07.981Z",
+  "updatedAt": "2026-09-04T13:26:25.001Z"
+}

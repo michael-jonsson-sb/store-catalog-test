@@ -1,0 +1,49 @@
+{
+  "itemId": "18e7620f32a24e15a5cd7c38e9c40dbe",
+  "sku": "pd3_xbox_gold_edition_compensation_bundle",
+  "name": "Gold Edition Compensation Bundle XBox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "0357f2f897bb4af78cf4b0c6f901eae2",
+    "be8b7c0ec6324c04b20cc5b54092b5a2"
+  ],
+  "itemQty": {
+    "0357f2f897bb4af78cf4b0c6f901eae2": 1,
+    "be8b7c0ec6324c04b20cc5b54092b5a2": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Gold Edition Compensation Bundle XBox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T11:09:29.62Z",
+        "discountPurchaseAt": "2024-06-10T11:09:29.62Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T11:09:29.269Z",
+  "updatedAt": "2026-06-02T08:17:08.774Z"
+}

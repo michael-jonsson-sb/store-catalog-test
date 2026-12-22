@@ -1,0 +1,37 @@
+{
+  "itemId": "818a3dd5b3444ea39c612fd96b9150c3",
+  "sku": "pd3_mask_pattern_test_2",
+  "name": "Mask Pattern Test 2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Pattern Test 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 150,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 150,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T10:30:53.005Z",
+  "updatedAt": "2024-09-25T12:20:01.711Z"
+}

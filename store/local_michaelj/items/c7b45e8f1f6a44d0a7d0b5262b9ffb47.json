@@ -1,0 +1,37 @@
+{
+  "itemId": "c7b45e8f1f6a44d0a7d0b5262b9ffb47",
+  "sku": "pd3_mod_fsa12_mag_extended",
+  "name": "MOD FSA12 Mag Extended",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Mag",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD FSA12 Mag Extended"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-08T17:38:01.753Z",
+  "updatedAt": "2026-08-20T10:32:35.297Z"
+}

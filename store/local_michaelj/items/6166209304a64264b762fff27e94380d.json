@@ -1,0 +1,80 @@
+{
+  "itemId": "6166209304a64264b762fff27e94380d",
+  "sku": "pd3_playstation_dlc09_weapon_pack",
+  "name": "DLC09 Weapon Pack Playstation",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "e0a744ba79624fbba659d53ce0383463",
+    "c93fffdbb4f44b2abc604492d8a5e788",
+    "678abb3a080c4e4b9d9cfea5a04fb369",
+    "1551f544ba7c47228dcce7bf02b03303",
+    "edb1c06746394264b8646934fa984904",
+    "d7c4960efda9466092de2d01a6b9d75f",
+    "0f975aeb8f824ebea2500c70c31d2c14",
+    "ab75624509f049b28591c0c272d89a03",
+    "246a41ec818642ecaa7dda8b25663608",
+    "aefee199d2754337a6e2f77599f8667b",
+    "dc3bb51d1fed4fa4a30ed770ec042cf4",
+    "4a009088da9549e69c0420a77a0011df",
+    "9d10d15541dd45488304e839d5eb963e",
+    "2aeb2300a58944d386b2145da9e87499",
+    "8aef1df39cc740bdbd11a92b91bfab4e"
+  ],
+  "itemQty": {
+    "0f975aeb8f824ebea2500c70c31d2c14": 1,
+    "1551f544ba7c47228dcce7bf02b03303": 1,
+    "246a41ec818642ecaa7dda8b25663608": 1,
+    "2aeb2300a58944d386b2145da9e87499": 1,
+    "4a009088da9549e69c0420a77a0011df": 1,
+    "678abb3a080c4e4b9d9cfea5a04fb369": 1,
+    "8aef1df39cc740bdbd11a92b91bfab4e": 1,
+    "9d10d15541dd45488304e839d5eb963e": 1,
+    "ab75624509f049b28591c0c272d89a03": 1,
+    "aefee199d2754337a6e2f77599f8667b": 1,
+    "c93fffdbb4f44b2abc604492d8a5e788": 1,
+    "d7c4960efda9466092de2d01a6b9d75f": 1,
+    "dc3bb51d1fed4fa4a30ed770ec042cf4": 1,
+    "e0a744ba79624fbba659d53ce0383463": 1,
+    "edb1c06746394264b8646934fa984904": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC09 Weapon Pack Playstation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-02T11:18:40.006Z",
+        "discountPurchaseAt": "2026-04-02T11:18:40.006Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PD3SWEWEAPON00AS",
+    "FirstPartyProductId-EU": "PD3SWEWEAPON00EU",
+    "FirstPartyProductId-JP": "PD3SWEWEAPON00JP",
+    "FirstPartyProductId-US": "PD3SWEWEAPON00NA"
+  },
+  "createdAt": "2026-04-02T11:18:40.707Z",
+  "updatedAt": "2026-08-28T08:30:22.203Z"
+}

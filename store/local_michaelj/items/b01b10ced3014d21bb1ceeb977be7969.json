@@ -1,0 +1,37 @@
+{
+  "itemId": "b01b10ced3014d21bb1ceeb977be7969",
+  "sku": "pd3_preplanning_nightclub_4_consumer",
+  "name": "Inside Man Keycard Night Club Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Inside Man Keycard Night Club Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 7,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 7,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:18.975Z",
+  "updatedAt": "2026-11-25T14:02:24.274Z"
+}

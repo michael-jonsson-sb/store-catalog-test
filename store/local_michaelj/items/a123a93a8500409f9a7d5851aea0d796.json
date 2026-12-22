@@ -1,0 +1,38 @@
+{
+  "itemId": "a123a93a8500409f9a7d5851aea0d796",
+  "sku": "pd3_cosmetic_weapon_pattern12",
+  "name": "Weapon Pattern 12",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/WeaponPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PaintVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Pattern 12"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-24T19:12:21.417Z",
+  "updatedAt": "2026-10-16T09:55:31.608Z"
+}

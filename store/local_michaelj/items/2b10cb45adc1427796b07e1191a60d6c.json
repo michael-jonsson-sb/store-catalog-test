@@ -1,0 +1,36 @@
+{
+  "itemId": "2b10cb45adc1427796b07e1191a60d6c",
+  "sku": "pd3_heist_bust",
+  "name": "Heist Party Powder",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Party Powder"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-08-10T09:32:58.945Z",
+        "discountPurchaseAt": "2026-08-10T09:32:58.945Z"
+      }
+    ]
+  },
+  "createdAt": "2026-08-10T09:32:59.71Z",
+  "updatedAt": "2026-08-10T09:34:12.493Z"
+}

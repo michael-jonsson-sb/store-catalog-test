@@ -1,0 +1,34 @@
+{
+  "itemId": "2ffdf2a4f9ed4bb0a8dba52af3989d5e",
+  "sku": "pd3_spraycan_testtexture_1",
+  "name": "SprayCan TestTexture 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "SprayCan TestTexture 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 40,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 40,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T12:47:11.764Z",
+  "updatedAt": "2024-09-25T12:20:02.886Z"
+}

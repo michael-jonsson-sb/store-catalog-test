@@ -1,0 +1,37 @@
+{
+  "itemId": "1a4ce30ce2704d3fadb3f8c36f08ea31",
+  "sku": "pd3_cosmetics_mask_pdstore_13",
+  "name": "PD Store Hellspeak Mask 13",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD Store Hellspeak Mask 13"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 4000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 4000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-08-12T12:08:06.438Z",
+  "updatedAt": "2026-11-19T15:03:59.715Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "bbd8d25bcbea4379808962b2a0e10c6d",
+  "sku": "pd3_steam_mask_pattern_Pignose_01",
+  "name": "Steam DLCPP0002 mask pattern Pignose 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "INVENTORY_MASK_PATTERN_Pignose_01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-15T07:48:09.061Z",
+        "discountPurchaseAt": "2024-05-15T07:48:09.061Z"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T07:48:05.407Z",
+  "updatedAt": "2026-05-12T12:45:29.012Z"
+}

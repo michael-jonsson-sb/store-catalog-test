@@ -1,0 +1,37 @@
+{
+  "itemId": "599bf8f316ff4e32a921cc4c0bae8681",
+  "sku": "pd3_mod_pflk_grip_standard",
+  "name": "PFLK MOD Grip Standard",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PFLK MOD Grip Standard"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-04-10T08:54:04.313Z",
+  "updatedAt": "2026-11-23T10:34:14.369Z"
+}

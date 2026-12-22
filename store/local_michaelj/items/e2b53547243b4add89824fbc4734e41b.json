@@ -1,0 +1,37 @@
+{
+  "itemId": "e2b53547243b4add89824fbc4734e41b",
+  "sku": "pd3_cosmetics_sticker_PATCH3_8_01",
+  "name": "PATCH3_8 COOKIE Sticker 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "PATCH3_8 COOKIE Sticker 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-06-10T08:27:44.298Z",
+  "updatedAt": "2026-11-23T10:34:17.254Z"
+}

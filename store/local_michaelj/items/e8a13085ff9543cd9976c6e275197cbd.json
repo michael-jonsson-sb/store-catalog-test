@@ -1,0 +1,39 @@
+{
+  "itemId": "e8a13085ff9543cd9976c6e275197cbd",
+  "sku": "pd3_cosmetic_mask_premium_preorder",
+  "name": "Premium Mask - Preorder",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Premium"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Mask - Preorder"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-03-17T15:34:00.971Z",
+        "discountPurchaseAt": "2023-03-17T15:34:00.971Z"
+      }
+    ]
+  },
+  "createdAt": "2023-03-17T15:34:00.891Z",
+  "updatedAt": "2026-05-07T09:22:28.97Z"
+}

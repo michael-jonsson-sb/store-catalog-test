@@ -1,0 +1,38 @@
+{
+  "itemId": "47c03593c3b34b70a3406c26b751138b",
+  "sku": "pd3_xbox_mod_sight_lightholographic_vendor",
+  "name": "XBox MOD Sight LightHolographic Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD Sight LightHolographic Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-20T10:28:40.569Z",
+  "updatedAt": "2026-09-10T06:05:24.915Z"
+}

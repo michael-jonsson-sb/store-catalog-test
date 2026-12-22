@@ -1,0 +1,40 @@
+{
+  "itemId": "b0fb8579c89142209d5fe48eacf3cabf",
+  "sku": "pd3_epic_cosmetics_suit_operator",
+  "name": "Epic Suit Operator",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Suit Operator"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 320000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 320000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-11T10:05:26.852Z",
+  "updatedAt": "2026-11-19T15:04:03.495Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "c0298decd571485a924f8441b38feb0a",
+  "sku": "pd3_epic_cosmetic_accessory_gloves_goldedition",
+  "name": "Epic Gloves - Gold Edition",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Gloves - Gold Edition"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T13:29:36.083Z",
+  "updatedAt": "2026-11-23T10:34:16.767Z"
+}

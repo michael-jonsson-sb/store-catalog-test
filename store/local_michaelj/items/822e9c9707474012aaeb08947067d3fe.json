@@ -1,0 +1,41 @@
+{
+  "itemId": "822e9c9707474012aaeb08947067d3fe",
+  "sku": "pd3_steam_cosmetics_charm_construction_cashgrab_vendor",
+  "name": "Steam Construction Charm Cash Grab Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Construction Charm Cash Grab Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 50
+  },
+  "createdAt": "2026-07-16T12:05:12.228Z",
+  "updatedAt": "2026-11-19T15:26:32.549Z"
+}

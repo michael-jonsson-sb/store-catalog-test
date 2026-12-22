@@ -1,0 +1,38 @@
+{
+  "itemId": "df2f0a5f0bb141be95de1e6e959a4520",
+  "sku": "pd3_cosmetic_spraycan_paint7",
+  "name": "Spray Paint Can 7",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PaintVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Spray Paint Can 7"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-24T14:01:38.934Z",
+  "updatedAt": "2026-10-16T08:18:16.732Z"
+}

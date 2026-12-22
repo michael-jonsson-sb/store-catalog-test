@@ -1,0 +1,36 @@
+{
+  "itemId": "4f15a8005f0841ad9536d0c27951dcd7",
+  "sku": "pd3_heist_pusher",
+  "name": "pusher heist",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "pusher heist"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 6969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 6969,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-06-24T15:04:58.561Z",
+        "discountPurchaseAt": "2026-06-24T15:04:58.561Z"
+      }
+    ]
+  },
+  "createdAt": "2026-06-24T15:04:51.271Z",
+  "updatedAt": "2026-06-24T15:05:00.43Z"
+}

@@ -1,0 +1,35 @@
+{
+  "itemId": "93bb597c961d463d81fbfea747622708",
+  "sku": "pd3_overskill_operator",
+  "name": "Operator Overskill",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Overkill",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Operator Overskill"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-11-06T12:42:11.204Z"
+      }
+    ]
+  },
+  "createdAt": "2024-11-06T12:42:07.418Z",
+  "updatedAt": "2026-05-13T12:09:52.898Z"
+}

@@ -1,0 +1,53 @@
+{
+  "itemId": "8a9e6ce351944ef583a6b77524b9b841",
+  "sku": "pd3_epic_dlc02_heist_pack",
+  "name": "Epic DLC02 Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "MarketDealVendor",
+    "ReportsTelemetry",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "ed484ba101f44ae1903b3131d646f493"
+  ],
+  "itemQty": {
+    "ed484ba101f44ae1903b3131d646f493": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLC02 Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-21T14:30:58.353Z",
+        "discountPurchaseAt": "2024-05-21T14:30:58.353Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--boys-in-blue-heist",
+    "FirstPartyProductId": "15fb6f53c4144319bcb13aedc449d5eb"
+  },
+  "createdAt": "2024-05-21T14:30:57.848Z",
+  "updatedAt": "2026-05-08T06:44:46.129Z"
+}

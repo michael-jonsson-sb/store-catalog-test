@@ -1,0 +1,40 @@
+{
+  "itemId": "dbb0876d92a34e16ac6dbb51b323a78d",
+  "sku": "pd3_playstation_wpn_preset_star",
+  "name": "Playstation Star Preset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "PlayStation",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Star Preset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-08-28T09:31:13.461Z",
+  "updatedAt": "2026-11-23T10:34:13.769Z"
+}

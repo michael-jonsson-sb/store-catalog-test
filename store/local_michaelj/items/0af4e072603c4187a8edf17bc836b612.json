@@ -1,0 +1,37 @@
+{
+  "itemId": "0af4e072603c4187a8edf17bc836b612",
+  "sku": "pd3_mod_julius_sight_jorge",
+  "name": "MOD Julius Sight Jorge",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Julius Sight Jorge"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-08-15T08:29:45.112Z",
+  "updatedAt": "2026-11-23T10:34:14.11Z"
+}

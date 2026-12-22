@@ -1,0 +1,37 @@
+{
+  "itemId": "d9a4a3728d6641d9bc59eb3f2a2a7eeb",
+  "sku": "pd3_preplanning_sharknight_1_consumer",
+  "name": "Sharknight Preplanning Puzzle Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Sharknight Preplanning Puzzle Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-19T13:15:22.79Z",
+  "updatedAt": "2026-11-25T14:02:24.546Z"
+}

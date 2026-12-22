@@ -1,0 +1,40 @@
+{
+  "itemId": "4e588276063b4056b05a857b9bb2535d",
+  "sku": "pd3_cosmetic_mask_vfx1",
+  "name": "Mask VFX 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/MaskVFX",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask VFX 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-28T12:17:40.711Z",
+        "discountPurchaseAt": "2022-11-28T12:17:40.711Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-28T12:17:40.589Z",
+  "updatedAt": "2024-09-25T12:20:09.436Z"
+}

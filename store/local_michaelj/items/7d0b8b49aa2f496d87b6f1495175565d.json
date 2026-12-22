@@ -1,0 +1,49 @@
+{
+  "itemId": "7d0b8b49aa2f496d87b6f1495175565d",
+  "sku": "pd3_epic_silver_edition_compensation_bundle",
+  "name": "Silver Edition Compensation Bundle Epic",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "59dd9328ce08450587eed5a808555084",
+    "8ab95c9f9d1440778cec3189186f94e6"
+  ],
+  "itemQty": {
+    "59dd9328ce08450587eed5a808555084": 1,
+    "8ab95c9f9d1440778cec3189186f94e6": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Silver Edition Compensation Bundle Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T11:25:25.794Z",
+        "discountPurchaseAt": "2024-06-10T11:25:25.794Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T11:25:25.334Z",
+  "updatedAt": "2026-06-02T08:17:08.721Z"
+}

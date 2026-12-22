@@ -1,0 +1,38 @@
+{
+  "itemId": "3f9b21916fa74f2099abdf03c09715bc",
+  "sku": "pd3_epic_cosmetic_mask_premium_collectoredition",
+  "name": "Epic Premium Mask - Collector's Edition",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Premium Mask - Collector's Edition"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T13:42:53.187Z",
+  "updatedAt": "2026-11-23T10:34:14.493Z"
+}

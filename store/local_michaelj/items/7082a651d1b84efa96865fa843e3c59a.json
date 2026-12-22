@@ -1,0 +1,41 @@
+{
+  "itemId": "7082a651d1b84efa96865fa843e3c59a",
+  "sku": "pd3_xbox_cosmetics_sticker_Construction_03",
+  "name": "XBox Construction Sticker 03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Construction Sticker 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 210000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 210000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-14T08:45:34.176Z",
+  "updatedAt": "2026-11-18T10:09:36.267Z"
+}

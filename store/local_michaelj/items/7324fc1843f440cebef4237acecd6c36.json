@@ -1,0 +1,41 @@
+{
+  "itemId": "7324fc1843f440cebef4237acecd6c36",
+  "sku": "pd3_cosmetic_suit_suit4_base",
+  "name": "Suit 4: Base",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "InfamyLevel31",
+    "RarityUncommon",
+    "TailorVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit 4: Base"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 300000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 300000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-08T09:00:24.564Z",
+        "discountPurchaseAt": "2023-02-08T09:00:24.564Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-08T09:00:24.438Z",
+  "updatedAt": "2024-09-25T12:20:05.424Z"
+}

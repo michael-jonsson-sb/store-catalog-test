@@ -1,0 +1,54 @@
+{
+  "itemId": "09f7b4ff26874ca09f4e2b5844ea8ce8",
+  "sku": "PD3_epic_trifecta_lootbag",
+  "name": "Trifecta Lootbag Bundle Epic",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "9e909ec0959d46d4b38d4a16f1114cb3",
+    "317e6b8ca180445bab3b6e95e81f75c6",
+    "e13829fbefee483593cae042dd9dc456"
+  ],
+  "itemQty": {
+    "317e6b8ca180445bab3b6e95e81f75c6": 1,
+    "9e909ec0959d46d4b38d4a16f1114cb3": 1,
+    "e13829fbefee483593cae042dd9dc456": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Trifecta Lootbag Bundle Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-09-19T12:31:43.495Z",
+        "discountPurchaseAt": "2023-09-19T12:31:43.495Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--trifecta-lootbag",
+    "FirstPartyProductId": "a6bbf891bf944585b15b5c70057ce840"
+  },
+  "createdAt": "2023-09-19T12:31:43.192Z",
+  "updatedAt": "2026-05-07T09:22:38.326Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "01b348ec685d4ff784546267ba650fc4",
+  "sku": "pd3_epic_wpn_preset_chulak",
+  "name": "Epic Chulak Preset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Chulak Preset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 970000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 970000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-03T08:56:33.579Z",
+  "updatedAt": "2026-11-19T15:03:55.646Z"
+}

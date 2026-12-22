@@ -1,0 +1,42 @@
+{
+  "itemId": "865b127704cd40fe9284cc1f4023886f",
+  "sku": "pd3_cosmetic_mask_pd2promo",
+  "name": "PD2 Promo Mask",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "RarityEpic",
+    "PD2Promo",
+    "Premium",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "PD2 Promo Mask"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-22T15:10:36.725Z",
+        "discountPurchaseAt": "2023-02-22T15:10:36.725Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-22T15:10:36.685Z",
+  "updatedAt": "2026-05-29T13:12:09.614Z"
+}

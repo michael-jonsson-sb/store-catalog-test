@@ -1,0 +1,37 @@
+{
+  "itemId": "a5253bdfad3547598f6f00c74e55d5aa",
+  "sku": "pd3_cosmetic_mask_stpatch_05_teddy_moo_01",
+  "name": "Mask STPatch 05 Teddy Moo 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask STPatch 05 Teddy Moo 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-10-17T14:18:10.167Z",
+  "updatedAt": "2026-11-19T15:03:59.687Z"
+}

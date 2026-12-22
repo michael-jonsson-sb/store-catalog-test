@@ -1,0 +1,59 @@
+{
+  "itemId": "9e58cc9032604d54b53e0e907778c6b5",
+  "sku": "pd3_epic_dlc08_tailor_pack",
+  "name": "DLC08 Tailor Pack Epic",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "e9d75c5705224aa684eedc26c43f892e",
+    "b12b66b5ab9b4d979dfa9d0de96ca989",
+    "6513b9148ecf413fa1413c3041cd3856",
+    "101cf5c0c9ca46faa54ea8952d6f1f28",
+    "28b74d4c0b054bfabedb38e94c466f10"
+  ],
+  "itemQty": {
+    "101cf5c0c9ca46faa54ea8952d6f1f28": 1,
+    "28b74d4c0b054bfabedb38e94c466f10": 1,
+    "6513b9148ecf413fa1413c3041cd3856": 1,
+    "b12b66b5ab9b4d979dfa9d0de96ca989": 1,
+    "e9d75c5705224aa684eedc26c43f892e": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC08 Tailor Pack Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 5,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 5,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-03-18T14:50:09.33Z",
+        "discountPurchaseAt": "2026-03-18T14:50:09.33Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3-payday-3-first-responder-tailor-pack-19a9eb",
+    "FirstPartyProductId": "cbb5dfe7c519442496d9a8e807a98a0c"
+  },
+  "createdAt": "2026-03-18T14:50:09.322Z",
+  "updatedAt": "2026-05-08T06:44:45.899Z"
+}

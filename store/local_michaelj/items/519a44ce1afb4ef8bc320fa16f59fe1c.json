@@ -1,0 +1,37 @@
+{
+  "itemId": "519a44ce1afb4ef8bc320fa16f59fe1c",
+  "sku": "pd3_mask_material_metal",
+  "name": "Mask Material Metal",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Material Metal"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T10:16:55.808Z",
+  "updatedAt": "2024-09-25T12:20:19.009Z"
+}

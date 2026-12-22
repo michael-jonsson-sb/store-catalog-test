@@ -1,0 +1,39 @@
+{
+  "itemId": "6a0dc55c0c264339aa7fb7eec6abe15c",
+  "sku": "pd3_steam_sticker_Egg_01",
+  "name": "Steam DLCPP0002 sticker Egg 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "Steam"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLCPP0002 sticker Egg 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:13:37.142Z",
+  "updatedAt": "2026-11-23T10:34:16.994Z"
+}

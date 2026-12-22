@@ -1,0 +1,36 @@
+{
+  "itemId": "acb5042baefb4f63adb979b44379a3e8",
+  "sku": "pd3_armor_adaptableballistictvest",
+  "name": "Adaptable Ballistic Vest ",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Armor",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Adaptable Ballistic Vest "
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-01-30T10:03:27.997Z",
+        "discountPurchaseAt": "2024-01-30T10:03:27.997Z"
+      }
+    ]
+  },
+  "createdAt": "2024-01-30T10:03:28.145Z",
+  "updatedAt": "2025-02-12T13:22:33.716Z"
+}

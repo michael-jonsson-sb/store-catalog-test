@@ -1,0 +1,37 @@
+{
+  "itemId": "eae662b8206648fa8265c6988d6ea7a8",
+  "sku": "pd3_mod_mx63_barrel_ranged",
+  "name": "MOD MX63 Barrel Ranged",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD MX63 Barrel Ranged"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T11:08:11.417Z",
+  "updatedAt": "2026-08-20T10:32:35.702Z"
+}

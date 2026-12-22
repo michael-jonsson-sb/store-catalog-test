@@ -1,0 +1,37 @@
+{
+  "itemId": "ab60f336461042f094fa8fcc285b5db1",
+  "sku": "pd3_mod_m7p_mag_extended",
+  "name": "MOD M7P Mag Extended",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Mag",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD M7P Mag Extended"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-06-25T15:13:09.444Z",
+  "updatedAt": "2026-08-20T10:32:35.828Z"
+}

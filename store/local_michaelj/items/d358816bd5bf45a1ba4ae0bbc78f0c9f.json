@@ -1,0 +1,44 @@
+{
+  "itemId": "d358816bd5bf45a1ba4ae0bbc78f0c9f",
+  "sku": "pd3_xbox_wpn_marksman_osiris",
+  "name": "XBox Marksman Osiris",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Marksman Osiris"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1210000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1210000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 45
+  },
+  "createdAt": "2026-09-11T14:29:11.969Z",
+  "updatedAt": "2026-11-04T13:43:33.536Z"
+}

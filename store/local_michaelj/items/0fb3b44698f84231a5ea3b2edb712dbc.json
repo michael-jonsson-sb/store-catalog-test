@@ -1,0 +1,38 @@
+{
+  "itemId": "0fb3b44698f84231a5ea3b2edb712dbc",
+  "sku": "pd3_weaponcharm_test_4",
+  "name": "WeaponCharm Test 4",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "WeaponCharm Test 4"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 30,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 30,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T13:33:49.303Z",
+  "updatedAt": "2024-09-25T12:20:02.143Z"
+}

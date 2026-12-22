@@ -1,0 +1,45 @@
+{
+  "itemId": "a45be1820c8043b2b7ca7db1150f9cd1",
+  "sku": "pd3_epic_wpn_preset_westwood",
+  "name": "Epic Westwood Preset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Westwood Preset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-06-15T13:54:56.687Z",
+        "discountPurchaseAt": "2026-06-15T13:54:56.687Z"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-06-15T13:55:09.374Z",
+  "updatedAt": "2026-08-31T13:52:11.924Z"
+}

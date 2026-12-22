@@ -1,0 +1,40 @@
+{
+  "itemId": "ec4f15db42d54fdfa1a4716d3e880aaf",
+  "sku": "pd3_preplanning_branchbank_4",
+  "name": "More Thermite Branch Bank Preplanning asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PreplanningAsset",
+    "Inexhaustible",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "More Thermite Branch Bank Preplanning asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-03-19T00:00:00Z"
+      }
+    ]
+  },
+  "createdAt": "2022-10-19T13:18:16.144Z",
+  "updatedAt": "2026-10-06T12:53:52.041Z"
+}

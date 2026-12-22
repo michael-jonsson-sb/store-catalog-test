@@ -1,0 +1,37 @@
+{
+  "itemId": "6cd9cde031fb46c1996e889a04ce3cd6",
+  "sku": "pd3_mod_barrelext_indentcomp_low",
+  "name": "MOD BarrelExt IndentComp Low",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD BarrelExt IndentComp Low"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T13:12:42.132Z",
+  "updatedAt": "2026-08-20T10:32:36.552Z"
+}

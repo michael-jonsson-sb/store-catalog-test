@@ -1,0 +1,38 @@
+{
+  "itemId": "d881c620e89c40de8dca522b2797a864",
+  "sku": "pd3_mod_thepunch_perk_pink",
+  "name": "MOD ThePunch Perk Pink",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk/ThePunch",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD ThePunch Perk Pink"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-12T08:51:04.857Z",
+  "updatedAt": "2026-08-27T09:14:14.739Z"
+}

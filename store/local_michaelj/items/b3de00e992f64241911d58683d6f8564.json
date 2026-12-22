@@ -1,0 +1,38 @@
+{
+  "itemId": "b3de00e992f64241911d58683d6f8564",
+  "sku": "pd3_epic_mod_barrelext_ridgecyl_vendor",
+  "name": "Epic MOD BarrelExt Ridgecyl Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic MOD BarrelExt Ridgecyl Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T09:32:21.265Z",
+  "updatedAt": "2026-09-10T06:05:21.644Z"
+}

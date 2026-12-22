@@ -1,0 +1,55 @@
+{
+  "itemId": "d7867b7039ed475282644cf31f47be0f",
+  "sku": "bundle_weapon_pack_test",
+  "name": "Weapon Pack Test Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "75521f3c9a844bd986663fbf86d91de9",
+    "4c7e4988a3184057bd24b22c484d6065",
+    "b361476205fc4e94a7fe9ccd16d4586e"
+  ],
+  "itemQty": {
+    "2d9994e5e158443cba18595f556a80e6": 1,
+    "47afb62fbde2457dbd9bf3c82146880d": 2,
+    "4c7e4988a3184057bd24b22c484d6065": 20,
+    "54883ae05a214c9790fe2ba7c37121d1": 1,
+    "64126b1908e34b3ba57c6aea20c9757b": 1,
+    "6e1e382d7c174d32b55aa62c4131eefe": 1,
+    "7059338db37b46fdb3ba5b0b39ca88a4": 1,
+    "75521f3c9a844bd986663fbf86d91de9": 2,
+    "87d0be7e55304e62b4993ea5de750671": 2,
+    "a429582c433444d592485f59311be1ff": 20,
+    "b361476205fc4e94a7fe9ccd16d4586e": 1,
+    "bd59f1eb7e2e4ee398923418bfe26b0c": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Test Bundle 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 175000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 175000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-16T10:39:19.247Z",
+        "discountPurchaseAt": "2022-11-16T10:39:19.248Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-16T10:39:15.157Z",
+  "updatedAt": "2024-09-25T12:20:10.655Z"
+}

@@ -1,0 +1,50 @@
+{
+  "itemId": "63d99f133e534391ae6a3c6c95ceab6f",
+  "sku": "pd3_cosmetics_twitch_drops_10_bundle_01",
+  "name": "Twitch Drops 10 Bundle01",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "ae2d382fd4b6473582b2e3be5d1bdd13",
+    "79a9831c3c7c484c8a35b459a8d6f562",
+    "5ba7471586184f4c87433eb362bf2578",
+    "0f6bbe13ee1643c8bc362d391bcc518c",
+    "b74d1689ec9a40488a955ce97617a301"
+  ],
+  "itemQty": {
+    "0f6bbe13ee1643c8bc362d391bcc518c": 1,
+    "5ba7471586184f4c87433eb362bf2578": 1,
+    "79a9831c3c7c484c8a35b459a8d6f562": 1,
+    "ae2d382fd4b6473582b2e3be5d1bdd13": 1,
+    "b74d1689ec9a40488a955ce97617a301": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Twitch Drops 10 Bundle01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 123,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 123,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-02-27T10:40:10.096Z",
+        "discountPurchaseAt": "2025-02-27T10:40:10.096Z"
+      }
+    ]
+  },
+  "createdAt": "2025-02-27T10:40:10.142Z",
+  "updatedAt": "2025-02-27T10:42:07.449Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "da562d0a841a413aa11929b73e213ba0",
+  "sku": "pd3_xbox_mask_pattern_Pignose_01",
+  "name": "Xbox DLCPP0002 mask pattern Pignose 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Xbox DLCPP0002 mask pattern Pignose 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-15T08:39:57.492Z",
+        "discountPurchaseAt": "2024-05-15T08:39:57.492Z"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:39:53.829Z",
+  "updatedAt": "2026-05-12T12:45:28.985Z"
+}

@@ -1,0 +1,41 @@
+{
+  "itemId": "22c04fd5a4fc471ca93b24c4c80bb7cd",
+  "sku": "pd3_steam_mod_barrelext_grimcompensator",
+  "name": "Steam MOD BarrelExt 12GGrimCompensator",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD BarrelExt 12GGrimCompensator"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-06T12:24:57.661Z",
+  "updatedAt": "2026-10-15T07:52:35.934Z"
+}

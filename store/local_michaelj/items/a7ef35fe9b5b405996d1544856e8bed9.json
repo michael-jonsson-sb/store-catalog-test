@@ -1,0 +1,37 @@
+{
+  "itemId": "a7ef35fe9b5b405996d1544856e8bed9",
+  "sku": "pd3_mod_sight_box_high",
+  "name": "MOD Sight Box High",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Sight Box High"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T14:40:27.737Z",
+  "updatedAt": "2026-08-20T10:32:37.357Z"
+}

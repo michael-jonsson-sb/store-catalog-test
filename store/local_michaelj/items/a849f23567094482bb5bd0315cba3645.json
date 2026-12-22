@@ -1,0 +1,57 @@
+{
+  "itemId": "a849f23567094482bb5bd0315cba3645",
+  "sku": "pd3_xbox_crimebond_nomad",
+  "name": "XBox Crimebond Nomad",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "1c3b5e241ae04a0bb2f53dc10f8439bf",
+    "70bec571757149319dd359be3b547cd9",
+    "4781bebf32b74edb965edb17c7ad4f70",
+    "5a9786dc0da9432cab8f3494a9da1205",
+    "e7bb349510a343548e4b10278887404e",
+    "10e10f5ee35c4af588fa10038306bd4c",
+    "c1088e76901e4325b13d8d217f4d89a3",
+    "b97d7d41cb5b46ea81fbbd2ece4b5d9a",
+    "64e8b790d24443228f874d9b9c66e36a"
+  ],
+  "itemQty": {
+    "10e10f5ee35c4af588fa10038306bd4c": 1,
+    "1c3b5e241ae04a0bb2f53dc10f8439bf": 1,
+    "4781bebf32b74edb965edb17c7ad4f70": 1,
+    "5a9786dc0da9432cab8f3494a9da1205": 1,
+    "64e8b790d24443228f874d9b9c66e36a": 1,
+    "70bec571757149319dd359be3b547cd9": 1,
+    "b97d7d41cb5b46ea81fbbd2ece4b5d9a": 1,
+    "c1088e76901e4325b13d8d217f4d89a3": 1,
+    "e7bb349510a343548e4b10278887404e": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox Crimebond Nomad"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-11-02T14:03:00.013Z"
+      }
+    ]
+  },
+  "createdAt": "2026-11-02T14:03:17.103Z",
+  "updatedAt": "2026-11-02T14:03:41.295Z"
+}

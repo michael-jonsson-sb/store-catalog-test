@@ -1,0 +1,37 @@
+{
+  "itemId": "48c6b69c979d49e6b87f2da5506d83a0",
+  "sku": "pd3_cosmetic_spraycan_permanent1",
+  "name": "DEPRECATED Spray Paint Can - Permanent 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "DEPRECATED Spray Paint Can - Permanent 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 20,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 20,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-03T14:45:49.608Z",
+  "updatedAt": "2026-11-19T15:04:03.37Z"
+}

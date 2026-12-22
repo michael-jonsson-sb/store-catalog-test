@@ -1,0 +1,40 @@
+{
+  "itemId": "c066bb16e2cd4dd099037534961530b1",
+  "sku": "pd3_xbox_cosmetic_emote_pour",
+  "name": "XBox Emote Pour One Out",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Emote Pour One Out"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 340000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 340000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:18:30.219Z",
+  "updatedAt": "2026-09-30T19:34:09.33Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "84c0662b00c746fc89346c63e131f1f9",
+  "sku": "pd3_playstation_wpn_shotgun_tas12_vendor",
+  "name": "Playstation Shotgun TAS12 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Shotgun TAS12 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-12-13T08:39:48.838Z",
+  "updatedAt": "2026-11-19T15:03:55.902Z"
+}

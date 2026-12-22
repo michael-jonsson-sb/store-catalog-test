@@ -1,0 +1,40 @@
+{
+  "itemId": "09b440835d7e4defa31cd60dca6d7ccf",
+  "sku": "pd3_playstation_cosmetics_gloves_futuresoldier",
+  "name": "Playstation Gloves FutureSoldier",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Gloves FutureSoldier"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 260000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 260000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-14T08:44:15.682Z",
+  "updatedAt": "2026-11-04T13:01:08.565Z"
+}

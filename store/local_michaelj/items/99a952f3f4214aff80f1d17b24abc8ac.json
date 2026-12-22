@@ -1,0 +1,40 @@
+{
+  "itemId": "99a952f3f4214aff80f1d17b24abc8ac",
+  "sku": "pd3_epic_cosmetic_charm_skullhat",
+  "name": "Epic Charm Skull Hat",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Charm Skull Hat"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 260000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 260000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:17:00.574Z",
+  "updatedAt": "2026-09-30T19:34:09.297Z"
+}

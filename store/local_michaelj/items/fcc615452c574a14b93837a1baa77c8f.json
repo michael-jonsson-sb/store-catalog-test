@@ -1,0 +1,40 @@
+{
+  "itemId": "fcc615452c574a14b93837a1baa77c8f",
+  "sku": "pd3_steam_mod_barrelext_silentkiller",
+  "name": "Steam MOD BarrelExt SilentKiller",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 0,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD BarrelExt SilentKiller"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T09:41:00.764Z",
+  "updatedAt": "2026-08-27T11:08:20.359Z"
+}

@@ -1,0 +1,41 @@
+{
+  "itemId": "b33f3cdd8a5445d5b386efcaa311380d",
+  "sku": "pd3_playstation_heist_stonk",
+  "name": "Heist Stock Exchange PlayStation",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Stock Exchange PlayStation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-16T13:25:19.721Z",
+        "discountPurchaseAt": "2024-08-16T13:25:19.721Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-16T13:25:19.998Z",
+  "updatedAt": "2026-05-07T09:22:28.579Z"
+}

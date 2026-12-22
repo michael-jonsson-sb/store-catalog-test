@@ -1,0 +1,43 @@
+{
+  "itemId": "e34d5db0a64e49be99d0f59b55b69e4c",
+  "sku": "pd3_steam_cosmetic_emote_watchingyou",
+  "name": "Steam Emote Watching You",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Emote Watching You"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 340000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 340000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-10-19T08:54:11.461Z",
+  "updatedAt": "2026-11-04T13:52:06.993Z"
+}

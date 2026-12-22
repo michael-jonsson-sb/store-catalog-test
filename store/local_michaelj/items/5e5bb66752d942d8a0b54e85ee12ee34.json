@@ -1,0 +1,37 @@
+{
+  "itemId": "5e5bb66752d942d8a0b54e85ee12ee34",
+  "sku": "cosmetic_dlc_02_maskmould_02",
+  "name": "DLC02 mask mould 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "DLC02 mask mould 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 350000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 350000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-02-16T17:04:08.655Z",
+  "updatedAt": "2026-11-19T15:03:59.946Z"
+}

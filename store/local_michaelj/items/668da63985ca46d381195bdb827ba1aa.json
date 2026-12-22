@@ -1,0 +1,40 @@
+{
+  "itemId": "668da63985ca46d381195bdb827ba1aa",
+  "sku": "pd3_cosmetic_mask_premium_silveredition",
+  "name": "Premium Mask - Silver Edition",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Premium",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Mask - Silver Edition"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-05-31T11:35:42.046Z",
+        "discountPurchaseAt": "2023-05-31T11:35:42.046Z"
+      }
+    ]
+  },
+  "createdAt": "2023-05-31T11:35:41.548Z",
+  "updatedAt": "2026-09-16T11:39:33.241Z"
+}

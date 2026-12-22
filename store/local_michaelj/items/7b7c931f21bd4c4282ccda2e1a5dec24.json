@@ -1,0 +1,37 @@
+{
+  "itemId": "7b7c931f21bd4c4282ccda2e1a5dec24",
+  "sku": "pd3_preplanning_one_3_consumer",
+  "name": "3 ONE Preplanning Asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "3 ONE Preplanning Asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 9,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 9,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:01.723Z",
+  "updatedAt": "2026-11-25T14:02:23.901Z"
+}

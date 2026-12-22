@@ -1,0 +1,37 @@
+{
+  "itemId": "e1947b46822b435b80f736d9782c4a7a",
+  "sku": "pd3_mod_julius_sight_tritium",
+  "name": "MOD Julius Sight Tritium",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Julius Sight Tritium"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-08-15T08:28:36.076Z",
+  "updatedAt": "2026-11-23T10:34:14.122Z"
+}

@@ -1,0 +1,36 @@
+{
+  "itemId": "dc4e87d17ec3452aa65db40681682926",
+  "sku": "pd3_risk_zero_tolerance_tier_2",
+  "name": "RISK Zero Tolerance Tier 2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Zero Tolerance Tier 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-15T17:00:15.613Z",
+        "discountPurchaseAt": "2026-10-15T17:00:15.613Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T17:00:15.687Z",
+  "updatedAt": "2026-11-12T08:18:25.789Z"
+}

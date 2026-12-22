@@ -1,0 +1,55 @@
+{
+  "itemId": "f995cc9d0e214415b29d784b5bc5e7f6",
+  "sku": "pd3_playstation_dlcdema_heist_pack",
+  "name": "Playstation DLCdema Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Featured",
+    "MarketDealVendor",
+    "Playstation",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "9c7006fe93f449edbe3b7bb74028d54d"
+  ],
+  "itemQty": {
+    "9c7006fe93f449edbe3b7bb74028d54d": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Playstation DLCdema Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-10-23T11:52:19.095Z",
+        "discountPurchaseAt": "2025-10-23T11:52:19.095Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PAYDAY3ASHEIST70",
+    "FirstPartyProductId-EU": "PAYDAY3EUHEIST70",
+    "FirstPartyProductId-JP": "PAYDAY3JPHEIST70",
+    "FirstPartyProductId-US": "PAYDAY3USHEIST70"
+  },
+  "createdAt": "2025-10-23T11:52:26.218Z",
+  "updatedAt": "2026-05-07T09:22:29.247Z"
+}

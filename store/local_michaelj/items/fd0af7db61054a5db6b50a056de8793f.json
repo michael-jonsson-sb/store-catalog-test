@@ -1,0 +1,37 @@
+{
+  "itemId": "fd0af7db61054a5db6b50a056de8793f",
+  "sku": "pd3_mod_verticalgrip_stub_low",
+  "name": "MOD VerticalGrip Stub Low",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/VerticalGrip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD VerticalGrip Stub Low"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T14:06:06.101Z",
+  "updatedAt": "2026-08-20T10:32:36.928Z"
+}

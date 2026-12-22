@@ -1,0 +1,40 @@
+{
+  "itemId": "8c874bff3f474a1faaffb5ef8db9a69d",
+  "sku": "pd3_cosmetic_mask_premium7",
+  "name": "Premium Mask 7",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Premium",
+    "RarityLegendary"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Mask 7"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CRED",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-07T12:39:19.237Z",
+        "discountPurchaseAt": "2023-02-07T12:39:19.237Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-07T12:39:19.2Z",
+  "updatedAt": "2026-09-16T11:39:33.176Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "ff4d161498414ea2b2e2c79c82215821",
+  "sku": "pd3_suit_wolf",
+  "name": "Wolf Suit",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "RarityCommon"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Wolf Suit"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-22T09:45:34.328Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-22T09:45:34.868Z",
+  "updatedAt": "2024-09-25T12:20:03.976Z"
+}

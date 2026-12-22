@@ -1,0 +1,40 @@
+{
+  "itemId": "b695e9cce89a492485f2b5f143ebb0dc",
+  "sku": "pd3_steam_heist_art_gallery",
+  "name": "Heist Art Gallery",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Art Gallery"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-10-31T12:21:09.061Z",
+        "discountPurchaseAt": "2023-10-31T12:21:09.061Z"
+      }
+    ]
+  },
+  "createdAt": "2023-10-31T12:21:08.848Z",
+  "updatedAt": "2025-11-18T10:53:24.477Z"
+}

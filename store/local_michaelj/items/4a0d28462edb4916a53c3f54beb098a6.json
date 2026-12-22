@@ -1,0 +1,38 @@
+{
+  "itemId": "4a0d28462edb4916a53c3f54beb098a6",
+  "sku": "pd3_playstation_cosmetic_mask_pattern_spartan_vendor",
+  "name": "Playstation Mask Pattern Spartan Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Mask Pattern Spartan Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-05T09:03:25.102Z",
+  "updatedAt": "2026-11-02T15:36:36.854Z"
+}

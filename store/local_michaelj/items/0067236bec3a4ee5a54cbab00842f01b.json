@@ -1,0 +1,38 @@
+{
+  "itemId": "0067236bec3a4ee5a54cbab00842f01b",
+  "sku": "pd3_xbox_cosmetics_sticker_Construction_01_vendor",
+  "name": "XBox Construction Sticker 01 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Construction Sticker 01 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-14T08:45:28.585Z",
+  "updatedAt": "2026-11-18T10:09:36.094Z"
+}

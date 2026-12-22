@@ -1,0 +1,38 @@
+{
+  "itemId": "790a1218de3e40168f3a4e34f4cb7840",
+  "sku": "pd3_cosmetic_spraycan_paint41",
+  "name": "Spray Paint Can 41",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PaintVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Spray Paint Can 41"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-02-17T14:19:36.521Z",
+  "updatedAt": "2026-10-16T08:18:16.463Z"
+}

@@ -1,0 +1,41 @@
+{
+  "itemId": "5cf96ddafa3b4ff9b2733847bb60e852",
+  "sku": "pd3_playstation_cosmetic_weapon_sticker_bullseye",
+  "name": "Playstation Sticker Bullseye",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Sticker Bullseye"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 210000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 210000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:12:13.846Z",
+  "updatedAt": "2026-11-18T10:09:36.82Z"
+}

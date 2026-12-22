@@ -1,0 +1,77 @@
+{
+  "itemId": "33977481e2b8444eb989a6a03bfa116e",
+  "sku": "pd3_playstation_bundle_fool_01",
+  "name": "Playstation Bundle Fool  01",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Secondrow",
+    "PlatformOnly",
+    "PlayStation",
+    "MarketDealVendor",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "bcbbf3b92112478cb29f739dd9c59ddb",
+    "6f121a67554d42a5b6cf446cef6d76ab",
+    "1e5ee206db6849ed9cea712911b32d6a",
+    "fcb1afae13ee402ab5b1041f6e27144a",
+    "648f02eb74d4409d97882106df7c8ebd",
+    "e95a3e8ab438449189bb9ca0caeaf3c2",
+    "a6f5d32f285e405983626a1c0bb931e4",
+    "fcf55e4120b6454d90ce3c03f14696eb",
+    "ff39c71ebcbb46e1b62cc40b320390b5",
+    "866b0f48bc584445bab23334829d29ed",
+    "34f2d4a58c4b41969614a193a02b810f",
+    "4f411c526cae49d281c82519399c48f0"
+  ],
+  "itemQty": {
+    "1e5ee206db6849ed9cea712911b32d6a": 1,
+    "34f2d4a58c4b41969614a193a02b810f": 1,
+    "4f411c526cae49d281c82519399c48f0": 1,
+    "648f02eb74d4409d97882106df7c8ebd": 1,
+    "6f121a67554d42a5b6cf446cef6d76ab": 1,
+    "866b0f48bc584445bab23334829d29ed": 1,
+    "a6f5d32f285e405983626a1c0bb931e4": 1,
+    "bcbbf3b92112478cb29f739dd9c59ddb": 1,
+    "e95a3e8ab438449189bb9ca0caeaf3c2": 1,
+    "fcb1afae13ee402ab5b1041f6e27144a": 1,
+    "fcf55e4120b6454d90ce3c03f14696eb": 1,
+    "ff39c71ebcbb46e1b62cc40b320390b5": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Bundle Fool  01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-30T15:30:06.725Z",
+        "discountPurchaseAt": "2024-10-30T15:30:06.725Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PD3CHARPACKCH5AS",
+    "FirstPartyProductId-EU": "PD3CHARPACKCH5EU",
+    "FirstPartyProductId-JP": "PD3CHARPACKCH5JP",
+    "FirstPartyProductId-US": "PD3CHARPACKCH5US"
+  },
+  "createdAt": "2024-10-30T15:30:06.503Z",
+  "updatedAt": "2026-08-28T08:30:21.75Z"
+}

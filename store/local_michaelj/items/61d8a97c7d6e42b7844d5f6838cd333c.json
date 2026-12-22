@@ -1,0 +1,38 @@
+{
+  "itemId": "61d8a97c7d6e42b7844d5f6838cd333c",
+  "sku": "pd3_playstation_wpn_preset_westwood_vendor",
+  "name": "Playstation Westwood Preset Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Westwood Preset Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-06-15T14:43:41.59Z",
+  "updatedAt": "2026-09-01T13:44:30.639Z"
+}

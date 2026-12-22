@@ -1,0 +1,38 @@
+{
+  "CASH": {
+    "currencySymbol": "CASH",
+    "currencyType": "VIRTUAL",
+    "decimals": 0,
+    "perOrigin": false
+  },
+  "CRED": {
+    "currencySymbol": "CREDITS",
+    "currencyType": "VIRTUAL",
+    "decimals": 0,
+    "perOrigin": true
+  },
+  "GOLD": {
+    "currencySymbol": "GOLD",
+    "currencyType": "VIRTUAL",
+    "decimals": 0,
+    "perOrigin": false
+  },
+  "MODCU": {
+    "currencySymbol": "MOD",
+    "currencyType": "VIRTUAL",
+    "decimals": 0,
+    "perOrigin": false
+  },
+  "SKILL": {
+    "currencySymbol": "SKILL",
+    "currencyType": "VIRTUAL",
+    "decimals": 0,
+    "perOrigin": false
+  },
+  "USD": {
+    "currencySymbol": "USD",
+    "currencyType": "REAL",
+    "decimals": 2,
+    "perOrigin": false
+  }
+}

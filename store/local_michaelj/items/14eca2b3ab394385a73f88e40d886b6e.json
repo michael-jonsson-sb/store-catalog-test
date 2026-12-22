@@ -1,0 +1,37 @@
+{
+  "itemId": "14eca2b3ab394385a73f88e40d886b6e",
+  "sku": "pd3_mod_sight_tactical_high",
+  "name": "MOD Sight Tactical High",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Sight Tactical High"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T14:42:25.958Z",
+  "updatedAt": "2026-08-20T10:32:37.315Z"
+}

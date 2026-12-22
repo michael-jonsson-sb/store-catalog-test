@@ -1,0 +1,37 @@
+{
+  "itemId": "5a6bcd83e67e4a459bcbe935dbde46a1",
+  "sku": "pd3_cosmetics_questline01_mask_mould_01",
+  "name": "Questline01 Mask Mould 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Contract"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Questline01 Mask Mould 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-12-09T15:08:19.867Z",
+  "updatedAt": "2026-11-27T09:44:49.261Z"
+}

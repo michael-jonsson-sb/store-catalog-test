@@ -1,0 +1,37 @@
+{
+  "itemId": "9137646e808a4bf6933e3bb9b3f56b68",
+  "sku": "pd3_mod_barrelext_partedcomp_high",
+  "name": "MOD BarrelExt PartedComp High",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD BarrelExt PartedComp High"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T14:32:45.05Z",
+  "updatedAt": "2026-08-20T10:32:37.092Z"
+}

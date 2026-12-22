@@ -1,0 +1,38 @@
+{
+  "itemId": "8bffe74c2cbe4d21aabba7122b9cd308",
+  "sku": "pd3_steam_mod_verticalgrip_flatsidestab_vendor",
+  "name": "Steam MOD VerticalGrip FlatSideSTAB Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD VerticalGrip FlatSideSTAB Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T11:20:19.353Z",
+  "updatedAt": "2026-09-10T06:05:20.383Z"
+}

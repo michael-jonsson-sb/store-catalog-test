@@ -1,0 +1,40 @@
+{
+  "itemId": "ef27d3146d4447dfb9ef7e45b6df198a",
+  "sku": "pd3_coin_goldmedium5",
+  "name": "Gold Price Medium 5",
+  "itemType": "COINS",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 5,
+  "stackable": true,
+  "categoryPath": "/Coin",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PriceProgression5",
+    "GoldExchangeVendor"
+  ],
+  "maxCountPerUser": -1,
+  "targetCurrencyCode": "GOLD",
+  "localizations": {
+    "en-US": {
+      "title": "Gold Price Medium 5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 675000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 675000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-12-20T12:48:46.252Z"
+      }
+    ]
+  },
+  "createdAt": "2022-12-20T12:48:46.245Z",
+  "updatedAt": "2026-11-27T07:57:50.204Z"
+}

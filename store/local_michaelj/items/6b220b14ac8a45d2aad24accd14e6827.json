@@ -1,0 +1,37 @@
+{
+  "itemId": "6b220b14ac8a45d2aad24accd14e6827",
+  "sku": "pd3_cosmetic_mask_premium3",
+  "name": "Premium Mask 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Mask 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 2000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 2000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-02-07T12:35:33.017Z",
+  "updatedAt": "2026-11-23T10:34:14.65Z"
+}

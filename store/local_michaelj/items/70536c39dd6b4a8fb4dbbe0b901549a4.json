@@ -1,0 +1,36 @@
+{
+  "itemId": "70536c39dd6b4a8fb4dbbe0b901549a4",
+  "sku": "pd3_risk_enhanced_electronics",
+  "name": "Risk Enhanced Electronics",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Risk Enhanced Electronics"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-06T12:45:27.349Z",
+        "discountPurchaseAt": "2026-10-06T12:45:27.349Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-06T12:45:26.031Z",
+  "updatedAt": "2026-11-12T08:18:25.871Z"
+}

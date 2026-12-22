@@ -1,0 +1,41 @@
+{
+  "itemId": "21e46ca198f348818f8b65dcb618b546",
+  "sku": "pd3_xbox_wpn_dual_outlaw",
+  "name": "XBox Dual Outlaw",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Dual Outlaw"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1180000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1180000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-17T15:18:32.441Z",
+  "updatedAt": "2026-10-01T11:38:46.858Z"
+}

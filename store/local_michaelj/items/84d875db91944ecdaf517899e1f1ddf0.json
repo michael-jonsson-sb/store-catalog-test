@@ -1,0 +1,44 @@
+{
+  "itemId": "84d875db91944ecdaf517899e1f1ddf0",
+  "sku": "pd3_xbox_mod_sight_waywardoptic",
+  "name": "XBox MOD Sight WaywardOptic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD Sight WaywardOptic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 840000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 840000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 30
+  },
+  "createdAt": "2026-09-30T13:14:07.438Z",
+  "updatedAt": "2026-11-04T13:32:07.062Z"
+}

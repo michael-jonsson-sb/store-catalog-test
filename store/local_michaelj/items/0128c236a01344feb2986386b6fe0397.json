@@ -1,0 +1,36 @@
+{
+  "itemId": "0128c236a01344feb2986386b6fe0397",
+  "sku": "pd3_risk_picky_zipline",
+  "name": "RISK Picky Zipline",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Picky Zipline"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-15T16:57:02.536Z",
+        "discountPurchaseAt": "2026-10-15T16:57:02.536Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T16:57:02.619Z",
+  "updatedAt": "2026-11-12T08:18:25.628Z"
+}

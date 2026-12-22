@@ -1,0 +1,42 @@
+{
+  "itemId": "827e486f2613430588d2e5f3d78123a0",
+  "sku": "pd3_steam_heist_stonk",
+  "name": "Heist Stock Exchange Steam",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Stock Exchange Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-16T13:26:57.756Z",
+        "discountPurchaseAt": "2024-08-16T13:26:57.756Z"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2024-08-16T13:26:58.034Z",
+  "updatedAt": "2026-05-07T09:22:27.906Z"
+}

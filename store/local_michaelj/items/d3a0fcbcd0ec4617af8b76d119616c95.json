@@ -1,0 +1,42 @@
+{
+  "itemId": "d3a0fcbcd0ec4617af8b76d119616c95",
+  "sku": "pd3_playstation_heist_fort",
+  "name": "Heist Fort PlayStation",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "ReportsTelemetry",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Fort PlayStation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-02T12:31:46.361Z",
+        "discountPurchaseAt": "2023-11-02T12:31:46.361Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-02T12:31:45.961Z",
+  "updatedAt": "2026-05-07T09:22:29.033Z"
+}

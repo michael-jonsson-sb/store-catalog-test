@@ -1,0 +1,38 @@
+{
+  "itemId": "b7248bfebc054a3b857b9649c9042d3d",
+  "sku": "pd3_cosmetics_mask_halloween24",
+  "name": "Halloween Mask 2024",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Halloween Mask 2024"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2024-09-18T12:49:00.554Z",
+  "updatedAt": "2026-11-19T15:04:01.759Z"
+}

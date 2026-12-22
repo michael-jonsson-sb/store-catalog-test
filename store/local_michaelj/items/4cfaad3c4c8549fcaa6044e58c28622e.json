@@ -1,0 +1,39 @@
+{
+  "itemId": "4cfaad3c4c8549fcaa6044e58c28622e",
+  "sku": "pd3_epic_cosmetic_weapon_charm_pd2promo5",
+  "name": "Epic PD2 Promo Charm 5",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Compensation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic PD2 Promo Charm 5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T05:40:39.621Z",
+  "updatedAt": "2026-11-19T15:04:07.15Z"
+}

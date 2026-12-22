@@ -1,0 +1,57 @@
+{
+  "itemId": "b94d0706f7244bf8bdb2c2113072a09a",
+  "sku": "pd3_xbox_dlc08_tailor_pack",
+  "name": "DLC08 Tailor Pack Xbox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Xbox"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "7a2119df33554d35ae990af8081d17a2",
+    "462dd48596ab46d2947f6464ac7e7734",
+    "c651d5cb7e644b78a5c62be670c7ffd6",
+    "dedff39c39a34002bbbe2ba61270b782",
+    "ec69b73b11c44875ae9bc30746c90fbd"
+  ],
+  "itemQty": {
+    "462dd48596ab46d2947f6464ac7e7734": 1,
+    "7a2119df33554d35ae990af8081d17a2": 1,
+    "c651d5cb7e644b78a5c62be670c7ffd6": 1,
+    "dedff39c39a34002bbbe2ba61270b782": 1,
+    "ec69b73b11c44875ae9bc30746c90fbd": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC08 Tailor Pack Xbox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 5,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 5,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-03-18T14:48:15.459Z",
+        "discountPurchaseAt": "2026-03-18T14:48:15.459Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9MZDF084KX9S"
+  },
+  "createdAt": "2026-03-18T14:48:15.453Z",
+  "updatedAt": "2026-05-05T09:03:53.255Z"
+}

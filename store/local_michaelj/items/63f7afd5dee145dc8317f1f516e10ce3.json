@@ -1,0 +1,40 @@
+{
+  "itemId": "63f7afd5dee145dc8317f1f516e10ce3",
+  "sku": "pd3_epic_cosmetics_suit_walker",
+  "name": "Epic Suit Walker",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Suit Walker"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 420000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 420000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-08T11:38:50.852Z",
+  "updatedAt": "2026-11-04T13:01:06.841Z"
+}

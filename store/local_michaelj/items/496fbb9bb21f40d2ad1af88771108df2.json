@@ -1,0 +1,38 @@
+{
+  "itemId": "496fbb9bb21f40d2ad1af88771108df2",
+  "sku": "pd3_slot_secondary_variant",
+  "name": "Secondary Weapon Variant Slot",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Variant"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Secondary Weapon Variant Slot"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 75000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 75000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-08T12:49:59.363Z"
+      }
+    ]
+  },
+  "createdAt": "2026-04-08T12:50:06.843Z",
+  "updatedAt": "2026-05-08T08:07:02.502Z"
+}

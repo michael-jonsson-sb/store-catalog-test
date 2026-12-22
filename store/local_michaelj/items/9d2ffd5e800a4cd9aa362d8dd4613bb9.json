@@ -1,0 +1,68 @@
+{
+  "itemId": "9d2ffd5e800a4cd9aa362d8dd4613bb9",
+  "sku": "pd3_playstation_dlc01_weapon_pack",
+  "name": "PlayStation DLC01 Weapon pack ",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "27d6cef9783e4be5a32c89900cee0d19",
+    "a8da22c0b6384b818ff176c676061c96",
+    "1b0fd254b48b4dc3a198e124bbd42a1b",
+    "a95396bad74540e3b64dcd55cae41f3a",
+    "7fb9929c1bad45529d7432dc1d60168c",
+    "57d716cd1c0346f8b7ab872dcddb0c32",
+    "d9ba4df4d47d4accbe90c1d674575422",
+    "7db257407e02496c9b672388791c053b"
+  ],
+  "itemQty": {
+    "1b0fd254b48b4dc3a198e124bbd42a1b": 1,
+    "27d6cef9783e4be5a32c89900cee0d19": 1,
+    "57d716cd1c0346f8b7ab872dcddb0c32": 1,
+    "7db257407e02496c9b672388791c053b": 1,
+    "7fb9929c1bad45529d7432dc1d60168c": 1,
+    "a8da22c0b6384b818ff176c676061c96": 1,
+    "a95396bad74540e3b64dcd55cae41f3a": 1,
+    "d9ba4df4d47d4accbe90c1d674575422": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "PlayStation DLC01 Weapon pack "
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-10T13:20:43.292Z",
+        "discountPurchaseAt": "2023-11-10T13:20:43.292Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PAYDAY3DLCIIASI0",
+    "FirstPartyProductId-EU": "PAYDAY3DLCIISIE0",
+    "FirstPartyProductId-JP": "PAYDAY3DLCIIJAP0",
+    "FirstPartyProductId-US": "PAYDAY3DLCII0000"
+  },
+  "createdAt": "2023-11-10T13:20:38.515Z",
+  "updatedAt": "2026-09-02T13:06:45.708Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "8fe6eec8a321417d97fdf4395c3fa312",
+  "sku": "pd3_cosmetic_weapon_charm_villa1",
+  "name": "Weapon Charm Villa 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Challenge"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Charm Villa 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-10-30T15:19:53.667Z",
+  "updatedAt": "2026-11-26T08:53:46.215Z"
+}

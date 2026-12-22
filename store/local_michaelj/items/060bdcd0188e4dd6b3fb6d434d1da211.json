@@ -1,0 +1,56 @@
+{
+  "itemId": "060bdcd0188e4dd6b3fb6d434d1da211",
+  "sku": "pd3_crimebond_crewcall_01_technician",
+  "name": "Crew Call 01 Technician",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "20ad75ceb451400dbde1e203dfb5e50a",
+    "2b576f24e06949148ded46749e50377f",
+    "62bc2b010790440fbdadabe3eefa0931",
+    "463cd5cb379f4ea6946c25a37702ef56",
+    "397ef5d1b83c442a8b92232cba114e00",
+    "64126b1908e34b3ba57c6aea20c9757b",
+    "df80c624a98947199d546a31b5a99ab6",
+    "faade5a85c344214bd773e3dec0b564a"
+  ],
+  "itemQty": {
+    "20ad75ceb451400dbde1e203dfb5e50a": 1,
+    "2b576f24e06949148ded46749e50377f": 1,
+    "397ef5d1b83c442a8b92232cba114e00": 1,
+    "463cd5cb379f4ea6946c25a37702ef56": 1,
+    "62bc2b010790440fbdadabe3eefa0931": 1,
+    "64126b1908e34b3ba57c6aea20c9757b": 1,
+    "df80c624a98947199d546a31b5a99ab6": 1,
+    "faade5a85c344214bd773e3dec0b564a": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Crew Call 01 Technician"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-16T13:32:35.254Z",
+        "discountPurchaseAt": "2026-04-16T13:32:35.254Z"
+      }
+    ]
+  },
+  "createdAt": "2026-04-16T13:32:36.258Z",
+  "updatedAt": "2026-11-18T11:10:44.23Z"
+}

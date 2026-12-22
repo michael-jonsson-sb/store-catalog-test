@@ -1,0 +1,41 @@
+{
+  "itemId": "352e6c91f5b34aeb96c9f4cf3f25893a",
+  "sku": "pd3_steam_cosmetics_spraycan_Construction_01",
+  "name": "Steam Construction Saw Marks SprayCan 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Construction Saw Marks SprayCan 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 290000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 290000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-25T13:46:32.087Z",
+  "updatedAt": "2026-09-17T09:04:58.656Z"
+}

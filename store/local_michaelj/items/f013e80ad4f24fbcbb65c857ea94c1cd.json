@@ -1,0 +1,38 @@
+{
+  "itemId": "f013e80ad4f24fbcbb65c857ea94c1cd",
+  "sku": "pd3_cosmetic_levelup_reward_spct_bills_10",
+  "name": "SprayCan_DigitalBills_10",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PaintVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "SprayCan_DigitalBills_10"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-05-03T05:29:48.789Z",
+  "updatedAt": "2026-11-27T09:44:49.791Z"
+}

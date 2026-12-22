@@ -1,0 +1,43 @@
+{
+  "itemId": "7863bd014c1043179a1f149ac899f986",
+  "sku": "pd3_steam_cosmetics_charm_ghost_spartan",
+  "name": "Steam Ghost Charm Spartan",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Ghost Charm Spartan"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 340000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 340000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-10-16T13:02:02.542Z",
+  "updatedAt": "2026-11-04T13:37:52.642Z"
+}

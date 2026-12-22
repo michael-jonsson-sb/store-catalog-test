@@ -1,0 +1,38 @@
+{
+  "itemId": "d67a6ed92e88499c87ff9400f8d6376b",
+  "sku": "pd3_cosmetic_spct_levelup_dragon_pattern_09",
+  "name": "SprayCan LevelUp Mystic Dragon 09",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PaintVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "SprayCan LevelUp Mystic Dragon 09"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-10-17T13:58:01.693Z",
+  "updatedAt": "2026-11-27T09:44:49.625Z"
+}

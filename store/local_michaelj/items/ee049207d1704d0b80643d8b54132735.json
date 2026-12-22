@@ -1,0 +1,41 @@
+{
+  "itemId": "ee049207d1704d0b80643d8b54132735",
+  "sku": "pd3_preplanning_villa_1",
+  "name": "1 Villa Preplanning Asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PreplanningAsset",
+    "Inexhaustible",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "1 Villa Preplanning Asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-10-04T13:12:42.864Z",
+        "discountPurchaseAt": "2023-10-04T13:12:42.864Z"
+      }
+    ]
+  },
+  "createdAt": "2023-10-04T13:12:42.165Z",
+  "updatedAt": "2026-10-06T12:53:52.683Z"
+}

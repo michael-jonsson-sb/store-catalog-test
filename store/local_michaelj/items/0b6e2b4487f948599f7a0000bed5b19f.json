@@ -1,0 +1,38 @@
+{
+  "itemId": "0b6e2b4487f948599f7a0000bed5b19f",
+  "sku": "pd3_playstation_cosmetics_sticker_Construction_01_vendor",
+  "name": "Playstation Construction Sticker 01 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Construction Sticker 01 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-14T08:45:28.331Z",
+  "updatedAt": "2026-11-18T10:09:36.075Z"
+}

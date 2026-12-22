@@ -1,0 +1,57 @@
+{
+  "itemId": "89aefb45e7324485a0b3e3614edc8341",
+  "sku": "pd3_playstation_crimebond_desperado",
+  "name": "Playstation Crimebond Desperado",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "ad8eb1c262c94164ad37e923511e6444",
+    "77189dad7ebd468ca1aa50209b0bb981",
+    "6eabb169332d4bcc95870d6ea2c14f0e",
+    "6300eb2247ce4a64b9e9de80062905ab",
+    "b5063f8b59fa4b7fb55b5296f68a80df",
+    "cef89e6ef7644b879de0101dafea3d8e",
+    "8ea5da718f774b049d97d36886fb3025",
+    "202f4e7254ac4de3b9d082ce5d5081e1",
+    "98ee9f83eb1545b099a5db72e691aa2d"
+  ],
+  "itemQty": {
+    "202f4e7254ac4de3b9d082ce5d5081e1": 1,
+    "6300eb2247ce4a64b9e9de80062905ab": 1,
+    "6eabb169332d4bcc95870d6ea2c14f0e": 1,
+    "77189dad7ebd468ca1aa50209b0bb981": 1,
+    "8ea5da718f774b049d97d36886fb3025": 1,
+    "98ee9f83eb1545b099a5db72e691aa2d": 1,
+    "ad8eb1c262c94164ad37e923511e6444": 1,
+    "b5063f8b59fa4b7fb55b5296f68a80df": 1,
+    "cef89e6ef7644b879de0101dafea3d8e": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Crimebond Desperado"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:22:00.77Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-01T09:23:00.476Z",
+  "updatedAt": "2026-10-01T09:23:14.649Z"
+}

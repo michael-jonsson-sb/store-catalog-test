@@ -1,0 +1,37 @@
+{
+  "itemId": "aa116afca1e446e691ee86584194c49e",
+  "sku": "pd3_mod_julius_stock_bertil",
+  "name": "MOD Julius Stock Bertil",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Stock",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Julius Stock Bertil"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-08-15T08:08:46.702Z",
+  "updatedAt": "2026-11-23T10:34:14.135Z"
+}

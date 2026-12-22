@@ -1,0 +1,51 @@
+{
+  "itemId": "c232d5a502a14b13aef9893a54df72e3",
+  "sku": "pd3_steam_dlc01_heist_pack",
+  "name": "Steam DLC01 Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "446dc1524f53432bb2500d273e9ed212"
+  ],
+  "itemQty": {
+    "446dc1524f53432bb2500d273e9ed212": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLC01 Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-10T13:42:12.625Z",
+        "discountPurchaseAt": "2023-11-10T13:42:12.625Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "2450690"
+  },
+  "createdAt": "2023-11-10T13:42:07.781Z",
+  "updatedAt": "2025-11-12T08:58:04.203Z"
+}

@@ -1,0 +1,55 @@
+{
+  "itemId": "be37648189d54b6b9994b4798b55d973",
+  "sku": "pd3_xbox_character_bundle_star",
+  "name": "Xbox Star Character Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Character",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "502ddad966724b5ca4bd5a584d4985c7",
+    "f1be272925f14dbdb6e26661bd44efdf",
+    "9b944c908a1b412987a85f3742c1ce0f",
+    "b21422ec5d8b4737834eb43a1ac6660f"
+  ],
+  "itemQty": {
+    "502ddad966724b5ca4bd5a584d4985c7": 1,
+    "9b944c908a1b412987a85f3742c1ce0f": 1,
+    "b21422ec5d8b4737834eb43a1ac6660f": 1,
+    "f1be272925f14dbdb6e26661bd44efdf": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Xbox Star Character Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 993,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 993,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-26T14:10:15.376Z",
+        "discountPurchaseAt": "2024-08-26T14:10:15.376Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9PCDV4QCJQ5R"
+  },
+  "createdAt": "2024-08-26T14:10:14.375Z",
+  "updatedAt": "2026-03-13T13:16:49.78Z"
+}

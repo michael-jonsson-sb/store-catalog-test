@@ -1,0 +1,37 @@
+{
+  "itemId": "f0b395021c51426babba0b4958ab8a24",
+  "sku": "pd3_mod_verticalgrip_cylinder_high",
+  "name": "MOD VerticalGrip Cylinder High",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/VerticalGrip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD VerticalGrip Cylinder High"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T14:55:54.246Z",
+  "updatedAt": "2026-08-20T10:32:37.458Z"
+}

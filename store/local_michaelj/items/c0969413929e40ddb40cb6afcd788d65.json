@@ -1,0 +1,43 @@
+{
+  "itemId": "c0969413929e40ddb40cb6afcd788d65",
+  "sku": "pd3_xbox_throwable_marker",
+  "name": "XBox Marker Drone",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Throwables",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Marker Drone"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 660000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 660000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 25
+  },
+  "createdAt": "2026-11-11T21:08:52.096Z",
+  "updatedAt": "2026-11-19T15:03:58.34Z"
+}

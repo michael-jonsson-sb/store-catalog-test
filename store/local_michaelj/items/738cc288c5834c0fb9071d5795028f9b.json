@@ -1,0 +1,37 @@
+{
+  "itemId": "738cc288c5834c0fb9071d5795028f9b",
+  "sku": "pd3_mod_r880_stock_fortified",
+  "name": "MOD R880 Stock Fortified",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Stock",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD R880 Stock Fortified"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T13:15:20.461Z",
+  "updatedAt": "2026-08-20T10:32:34.761Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "faaa3d29a8ca4fdd85ca837399ff96ae",
+  "sku": "pd3_mod_spearfish_stock_supported",
+  "name": "MOD Spearfish Stock Supported",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Stock",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Spearfish Stock Supported"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-06-24T13:40:14.707Z",
+  "updatedAt": "2026-08-20T10:32:36.474Z"
+}

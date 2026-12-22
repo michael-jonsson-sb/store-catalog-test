@@ -1,0 +1,56 @@
+{
+  "itemId": "7c60c234109e4f378bedaeffb196e392",
+  "sku": "pd3_crimebond_crewcall_01_sharpshooter",
+  "name": "Crew Call 01 Sharpshooter",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "4f67bce6dfc0416e80b67a62dea12c79",
+    "478952d6ba3a4a10ac4cb85c453dc94a",
+    "0e091c01715242029912616da7191590",
+    "943e087e941a4e95ad9113c939d8cf1a",
+    "d046a0b0a47a48df864a3303a06131ce",
+    "6875f1551efb434eb822d95c77d7ca56",
+    "029240e91fe4408796428e79fcadcefb",
+    "02026e8b38874a12b1dc5fc867b00f95"
+  ],
+  "itemQty": {
+    "02026e8b38874a12b1dc5fc867b00f95": 1,
+    "029240e91fe4408796428e79fcadcefb": 1,
+    "0e091c01715242029912616da7191590": 1,
+    "478952d6ba3a4a10ac4cb85c453dc94a": 1,
+    "4f67bce6dfc0416e80b67a62dea12c79": 1,
+    "6875f1551efb434eb822d95c77d7ca56": 1,
+    "943e087e941a4e95ad9113c939d8cf1a": 1,
+    "d046a0b0a47a48df864a3303a06131ce": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Crew Call 01 Sharpshooter"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-16T13:27:00.499Z",
+        "discountPurchaseAt": "2026-04-16T13:27:00.499Z"
+      }
+    ]
+  },
+  "createdAt": "2026-04-16T13:27:01.403Z",
+  "updatedAt": "2026-11-18T11:10:44.202Z"
+}

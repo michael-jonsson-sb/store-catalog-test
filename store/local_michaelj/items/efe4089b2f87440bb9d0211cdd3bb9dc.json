@@ -1,0 +1,80 @@
+{
+  "itemId": "efe4089b2f87440bb9d0211cdd3bb9dc",
+  "sku": "pd3_stpatch_05_spct_reward_bundle",
+  "name": "STpatch 05 SPCT reward bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "9a56f3e78c114a4faf6dde88e3c28843",
+    "08ab2842cc384d2dabe7a53b672bd6a5",
+    "2f36bd8e061f40759f4b9b7d36f6dbed",
+    "cf7eb7e70dc544538761b1bac4d39146",
+    "31201a9c40c04e65bd6db7bff46a5c63",
+    "903990eadf9240d3b7643101af49fece",
+    "4451a0d3f7e542988d7529f5a539ed00",
+    "732af544ee814c47afc26706a64eca86",
+    "7c9ed5560465421594ffe8978707afe4",
+    "d407ebf5853749ee9d13a38ecd1c2437",
+    "0f07e4cc836348658669ef9ebb731c27",
+    "bbd77715db7843b2bea533a6f984d1cb",
+    "f0760aa786b1488798fbb56b3c54fed2",
+    "481a681b04ad4e3cb6f96e39b80fb6f9",
+    "3bef531c83df41a8a2e7d6065e5de82d",
+    "8d027984268448bdb2e8405cf74ef7f5",
+    "139f20f097154ae0b071ce96c81d572b",
+    "2cf83ab74027433e98acc9edb07f28cf",
+    "d67a6ed92e88499c87ff9400f8d6376b",
+    "6caf765efb274963ac9e1ecc6741449d"
+  ],
+  "itemQty": {
+    "08ab2842cc384d2dabe7a53b672bd6a5": 1,
+    "0f07e4cc836348658669ef9ebb731c27": 1,
+    "139f20f097154ae0b071ce96c81d572b": 1,
+    "2cf83ab74027433e98acc9edb07f28cf": 1,
+    "2f36bd8e061f40759f4b9b7d36f6dbed": 1,
+    "31201a9c40c04e65bd6db7bff46a5c63": 1,
+    "3bef531c83df41a8a2e7d6065e5de82d": 1,
+    "4451a0d3f7e542988d7529f5a539ed00": 1,
+    "481a681b04ad4e3cb6f96e39b80fb6f9": 1,
+    "6caf765efb274963ac9e1ecc6741449d": 1,
+    "732af544ee814c47afc26706a64eca86": 1,
+    "7c9ed5560465421594ffe8978707afe4": 1,
+    "8d027984268448bdb2e8405cf74ef7f5": 1,
+    "903990eadf9240d3b7643101af49fece": 1,
+    "9a56f3e78c114a4faf6dde88e3c28843": 1,
+    "bbd77715db7843b2bea533a6f984d1cb": 1,
+    "cf7eb7e70dc544538761b1bac4d39146": 1,
+    "d407ebf5853749ee9d13a38ecd1c2437": 1,
+    "d67a6ed92e88499c87ff9400f8d6376b": 1,
+    "f0760aa786b1488798fbb56b3c54fed2": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "STpatch 05 SPCT reward bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-23T11:13:50.593Z",
+        "discountPurchaseAt": "2024-10-23T11:13:50.593Z"
+      }
+    ]
+  },
+  "createdAt": "2024-10-23T11:13:50.254Z",
+  "updatedAt": "2024-10-23T11:13:59.707Z"
+}

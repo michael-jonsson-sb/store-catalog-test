@@ -1,0 +1,42 @@
+{
+  "itemId": "4e453d3f18d24a6aa913f2af69259592",
+  "sku": "pd3_steam_cosmetics_mould_pp03_01",
+  "name": "Steam Player Pack 03 Mask Mould 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Player Pack 03 Mask Mould 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrl": "https://store.steampowered.com/app/3214920/PAYDAY_3_Houston_Character_Pack/"
+  },
+  "createdAt": "2024-08-27T08:31:29.635Z",
+  "updatedAt": "2026-11-23T10:34:14.839Z"
+}

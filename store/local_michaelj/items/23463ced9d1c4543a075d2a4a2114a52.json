@@ -1,0 +1,37 @@
+{
+  "itemId": "23463ced9d1c4543a075d2a4a2114a52",
+  "sku": "pd3_mod_fik22_mag_extended",
+  "name": "MOD FIK22 Mag Extended",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Mag",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD FIK22 Mag Extended"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-08T17:47:52.198Z",
+  "updatedAt": "2026-08-20T10:32:35.329Z"
+}

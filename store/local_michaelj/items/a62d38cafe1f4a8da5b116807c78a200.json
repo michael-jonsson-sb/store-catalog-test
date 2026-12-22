@@ -1,0 +1,39 @@
+{
+  "itemId": "a62d38cafe1f4a8da5b116807c78a200",
+  "sku": "pd3_xbox_cosmetics_mould_pp03_01",
+  "name": "XBox Player Pack 03 Mask Mould 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Player Pack 03 Mask Mould 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-08-27T11:33:32.747Z",
+  "updatedAt": "2026-11-23T10:34:14.761Z"
+}

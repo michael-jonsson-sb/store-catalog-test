@@ -1,0 +1,41 @@
+{
+  "itemId": "9414b7b08dee4afb8149f07c8d01454d",
+  "sku": "pd3_epic_cosmetics_pattern_Construction_02",
+  "name": "Epic Construction SawedOff Pattern 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Construction SawedOff Pattern 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 270000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 270000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-25T12:07:07.794Z",
+  "updatedAt": "2026-09-17T09:04:59.651Z"
+}

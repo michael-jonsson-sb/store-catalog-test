@@ -1,0 +1,57 @@
+{
+  "itemId": "bfde23469fb346328c0a156fb19bbd59",
+  "sku": "pd3_xbox_crimebond_walker",
+  "name": "XBox Crimebond Walker",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "34e6fdb7ae6f4f01aff22b09a1309e56",
+    "3e5bd8ffc3dd479eade64d51797845f0",
+    "a5179a65789a41b7aaac8062dc5132a7",
+    "83cb4d6b42f24494815f505cfc9de1e2",
+    "e1ee56c641b94c7d953cb0917530dd95",
+    "1244ed2cdeb446f29edfa8bcfb776527",
+    "6537ca5b3e1b4a96976577419675fa26",
+    "ef8511a47ce446e0b8f7593a987b5bf1",
+    "f3562aa24736428cba5da356f5a930b4"
+  ],
+  "itemQty": {
+    "1244ed2cdeb446f29edfa8bcfb776527": 1,
+    "34e6fdb7ae6f4f01aff22b09a1309e56": 1,
+    "3e5bd8ffc3dd479eade64d51797845f0": 1,
+    "6537ca5b3e1b4a96976577419675fa26": 1,
+    "83cb4d6b42f24494815f505cfc9de1e2": 1,
+    "a5179a65789a41b7aaac8062dc5132a7": 1,
+    "e1ee56c641b94c7d953cb0917530dd95": 1,
+    "ef8511a47ce446e0b8f7593a987b5bf1": 1,
+    "f3562aa24736428cba5da356f5a930b4": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox Crimebond Walker"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-11-02T14:09:00.767Z"
+      }
+    ]
+  },
+  "createdAt": "2026-11-02T14:10:02.356Z",
+  "updatedAt": "2026-11-02T14:10:22.232Z"
+}

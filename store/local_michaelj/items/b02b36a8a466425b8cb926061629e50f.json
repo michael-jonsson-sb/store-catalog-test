@@ -1,0 +1,36 @@
+{
+  "itemId": "b02b36a8a466425b8cb926061629e50f",
+  "sku": "pd3_emotes_slowclap",
+  "name": "Emote Slow Clap",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Emote Slow Clap"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-05-04T11:34:22.338Z",
+        "discountPurchaseAt": "2026-05-04T11:34:22.338Z"
+      }
+    ]
+  },
+  "createdAt": "2026-05-04T11:34:22.196Z",
+  "updatedAt": "2026-08-27T13:05:14.476Z"
+}

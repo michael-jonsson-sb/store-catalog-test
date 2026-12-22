@@ -1,0 +1,39 @@
+{
+  "itemId": "2a3247f4962649d7bfa28518986394b0",
+  "sku": "pd3_epic_cosmetics_mask_mould_fool_01",
+  "name": "Epic Mask Mould Fool  01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Mask Mould Fool  01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-10-31T16:05:07.427Z",
+  "updatedAt": "2026-11-19T15:04:00.386Z"
+}

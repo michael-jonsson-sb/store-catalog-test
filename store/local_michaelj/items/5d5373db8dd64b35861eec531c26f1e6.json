@@ -1,0 +1,38 @@
+{
+  "itemId": "5d5373db8dd64b35861eec531c26f1e6",
+  "sku": "pd3_skill_perk_deployable_bag_charge_1",
+  "name": "Skill Perk DeployableBagCharge",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Skills/Perk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlayerSkill",
+    "Challenge"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Skill Perk DeployableBagCharge"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-13T14:36:48.532Z",
+  "updatedAt": "2026-11-25T14:06:59.927Z"
+}

@@ -1,0 +1,41 @@
+{
+  "itemId": "91727e43749440b5901c7e8016003e50",
+  "sku": "pd3_xbox_skill_perk_the_good_stuff",
+  "name": "XBox Skill Perk The Good Stuff",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Skills/Perk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlayerSkill",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Skill Perk The Good Stuff"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 970000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 970000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-16T09:44:52.169Z",
+  "updatedAt": "2026-11-19T15:04:07.417Z"
+}

@@ -1,0 +1,36 @@
+{
+  "itemId": "f2bfd5feaddf463796c702b627b17392",
+  "sku": "pd3_heist_stonk",
+  "name": "Heist Stock Exchange",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Stock Exchange"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-08-10T09:33:59.566Z",
+        "discountPurchaseAt": "2026-08-10T09:33:59.566Z"
+      }
+    ]
+  },
+  "createdAt": "2026-08-10T09:34:00.335Z",
+  "updatedAt": "2026-08-10T09:34:12.503Z"
+}

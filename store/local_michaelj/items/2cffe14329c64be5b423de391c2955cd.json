@@ -1,0 +1,41 @@
+{
+  "itemId": "2cffe14329c64be5b423de391c2955cd",
+  "sku": "pd3_cosmetic_weapon_charm_pd2promo1",
+  "name": "PD2 Promo Charm 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PD2Promo",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD2 Promo Charm 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-22T14:18:12.522Z",
+        "discountPurchaseAt": "2023-02-22T14:18:12.522Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-22T14:18:12.495Z",
+  "updatedAt": "2026-09-02T14:46:13.125Z"
+}

@@ -1,0 +1,52 @@
+{
+  "itemId": "a8cbc89686f7494ba84b583dfee8dc55",
+  "sku": "pd3_xbox_dlcshiya_heist_pack",
+  "name": "XBox DLCshiya Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Secondrow",
+    "PlatformOnly",
+    "Xbox",
+    "MarketDealVendor",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "3a8178359aa14d53b8aba0176a05513d"
+  ],
+  "itemQty": {
+    "3a8178359aa14d53b8aba0176a05513d": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox DLCshiya Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-08-07T14:06:31.156Z",
+        "discountPurchaseAt": "2025-08-07T14:06:31.156Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9PHKL72XRBV4"
+  },
+  "createdAt": "2025-08-07T14:06:31.081Z",
+  "updatedAt": "2026-05-07T09:22:29.278Z"
+}

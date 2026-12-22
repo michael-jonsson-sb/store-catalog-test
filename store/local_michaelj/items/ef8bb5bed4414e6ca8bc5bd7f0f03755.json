@@ -1,0 +1,38 @@
+{
+  "itemId": "ef8bb5bed4414e6ca8bc5bd7f0f03755",
+  "sku": "pd3_steam_cosmetic_mask_pattern_spartan_vendor",
+  "name": "Steam Mask Pattern Spartan Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Mask Pattern Spartan Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-05T09:03:26.016Z",
+  "updatedAt": "2026-11-02T15:36:35.369Z"
+}

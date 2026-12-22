@@ -1,0 +1,77 @@
+{
+  "itemId": "430e2a4c84e245219f6d4d2182ddf0af",
+  "sku": "pd3_xbox_dlc09_weapon_pack",
+  "name": "DLC09 Weapon Pack XBox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "9367c6b54e79477d8651eca8cab6d921",
+    "dd9204beacac45b094320776eaa0a7d7",
+    "1899efd37d004ea49499adc08e0a6166",
+    "162adb45c237447a901302ac2891dffb",
+    "6020c0f0c1344a72a0670204832bec9d",
+    "cfb1f2ea6db640e3829a98c2f3dce04c",
+    "0548ac4443d5493b95791da9105081ad",
+    "a166f4d15d8446daae18a440611cda7d",
+    "90ba104b33124f7da3593f85b4da197b",
+    "4d5c3b7ffdb34cfeb2eec3fb439ee682",
+    "e135c91cf5694244a105d336dd895301",
+    "b4e2dca9f7404369b56792c0904a5b02",
+    "59eb51bc54794589bd674818c23b5605",
+    "91fc77353e0b4a21bf78d656d6682e0e",
+    "3d85293255fa4e308229992eb179bf4f"
+  ],
+  "itemQty": {
+    "0548ac4443d5493b95791da9105081ad": 1,
+    "162adb45c237447a901302ac2891dffb": 1,
+    "1899efd37d004ea49499adc08e0a6166": 1,
+    "3d85293255fa4e308229992eb179bf4f": 1,
+    "4d5c3b7ffdb34cfeb2eec3fb439ee682": 1,
+    "59eb51bc54794589bd674818c23b5605": 1,
+    "6020c0f0c1344a72a0670204832bec9d": 1,
+    "90ba104b33124f7da3593f85b4da197b": 1,
+    "91fc77353e0b4a21bf78d656d6682e0e": 1,
+    "9367c6b54e79477d8651eca8cab6d921": 1,
+    "a166f4d15d8446daae18a440611cda7d": 1,
+    "b4e2dca9f7404369b56792c0904a5b02": 1,
+    "cfb1f2ea6db640e3829a98c2f3dce04c": 1,
+    "dd9204beacac45b094320776eaa0a7d7": 1,
+    "e135c91cf5694244a105d336dd895301": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC09 Weapon Pack XBox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-02T11:15:29.709Z",
+        "discountPurchaseAt": "2026-04-02T11:15:29.709Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9NGGJV4BL4P1"
+  },
+  "createdAt": "2026-04-02T11:15:30.401Z",
+  "updatedAt": "2026-08-28T08:30:22.096Z"
+}

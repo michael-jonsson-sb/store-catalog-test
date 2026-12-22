@@ -1,0 +1,40 @@
+{
+  "itemId": "3781877448424b82bab1ff6308f926a2",
+  "sku": "pd3_xbox_cosmetic_gloves_captor",
+  "name": "XBox Gloves Captor",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Gloves Captor"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 240000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 240000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T04:23:02.228Z",
+  "updatedAt": "2026-11-19T15:04:04.721Z"
+}

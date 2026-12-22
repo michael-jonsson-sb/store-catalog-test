@@ -1,0 +1,41 @@
+{
+  "itemId": "b1d57d4177bb4bccb9f4835f7dcc9303",
+  "sku": "pd3_xbox_wpn_shotgun_pocket",
+  "name": "XBox Shotgun Pocket",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Shotgun Pocket"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-06-18T07:14:36.667Z",
+  "updatedAt": "2026-10-01T11:38:46.814Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "738f330b6eac49d1891746564e0aed3f",
+  "sku": "pd3_mod_castigo44_grip_hardwood",
+  "name": "MOD Castigo44 Grip Hardwood",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Castigo44 Grip Hardwood"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T11:56:12.381Z",
+  "updatedAt": "2026-08-20T10:32:34.322Z"
+}

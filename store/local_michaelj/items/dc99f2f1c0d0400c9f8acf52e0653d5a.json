@@ -1,0 +1,56 @@
+{
+  "itemId": "dc99f2f1c0d0400c9f8acf52e0653d5a",
+  "sku": "pd3_crimebond_crewcall_02_conman",
+  "name": "Crew Call 02 Conman",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "778b204d45a64ce68ec9720c220350be",
+    "caf1f9376d324979a2c67f2d8cd0de53",
+    "3b1d25639af74a2ca36f92e5a798821b",
+    "2d9994e5e158443cba18595f556a80e6",
+    "d70af8f6c458400899fcf9990e470540",
+    "b361476205fc4e94a7fe9ccd16d4586e",
+    "afdaef67b5524964ae382784f141a591",
+    "240c44b803d744f28e56a95a2a8c0a08"
+  ],
+  "itemQty": {
+    "240c44b803d744f28e56a95a2a8c0a08": 1,
+    "2d9994e5e158443cba18595f556a80e6": 1,
+    "3b1d25639af74a2ca36f92e5a798821b": 1,
+    "778b204d45a64ce68ec9720c220350be": 1,
+    "afdaef67b5524964ae382784f141a591": 1,
+    "b361476205fc4e94a7fe9ccd16d4586e": 1,
+    "caf1f9376d324979a2c67f2d8cd0de53": 1,
+    "d70af8f6c458400899fcf9990e470540": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Crew Call 02 Conman"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-17T10:02:21.81Z",
+        "discountPurchaseAt": "2026-04-17T10:02:21.81Z"
+      }
+    ]
+  },
+  "createdAt": "2026-04-17T10:02:23.01Z",
+  "updatedAt": "2026-11-18T12:27:15.265Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "20ddc7b7933b45bb8fd847627736ce41",
+  "sku": "pd3_cosmetic_renown_spct_camo_10",
+  "name": "SprayCan_DigitalCamo_10",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "SprayCan_DigitalCamo_10"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-01-10T14:56:09.79Z",
+  "updatedAt": "2026-11-27T09:44:49.927Z"
+}

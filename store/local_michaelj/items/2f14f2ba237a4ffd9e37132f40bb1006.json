@@ -1,0 +1,38 @@
+{
+  "itemId": "2f14f2ba237a4ffd9e37132f40bb1006",
+  "sku": "pd3_cosmetic_spraycan_paint58",
+  "name": "Spray Paint Can 58",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PaintVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Spray Paint Can 58"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-02-17T14:48:12.216Z",
+  "updatedAt": "2026-10-16T08:18:16.706Z"
+}

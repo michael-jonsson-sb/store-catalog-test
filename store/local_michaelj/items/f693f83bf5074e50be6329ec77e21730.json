@@ -1,0 +1,35 @@
+{
+  "itemId": "f693f83bf5074e50be6329ec77e21730",
+  "sku": "pd3_coin_cash",
+  "name": "Cash",
+  "itemType": "COINS",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Coin",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "targetCurrencyCode": "CASH",
+  "localizations": {
+    "en-US": {
+      "title": "Cash"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-02-25T14:16:37.134Z",
+  "updatedAt": "2024-09-25T12:20:03.662Z"
+}

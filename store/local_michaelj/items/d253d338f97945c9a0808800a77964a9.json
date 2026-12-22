@@ -1,0 +1,43 @@
+{
+  "itemId": "d253d338f97945c9a0808800a77964a9",
+  "sku": "pd3_playstation_cosmetics_charm_cb4_maverick",
+  "name": "Playstation CB4 Charm Maverick",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation CB4 Charm Maverick"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 290000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 290000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-11-12T10:20:14.829Z",
+  "updatedAt": "2026-11-19T15:04:06.589Z"
+}

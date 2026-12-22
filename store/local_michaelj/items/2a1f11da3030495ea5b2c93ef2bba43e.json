@@ -1,0 +1,37 @@
+{
+  "itemId": "2a1f11da3030495ea5b2c93ef2bba43e",
+  "sku": "pd3_mod_pocket_verticalgrip_slim",
+  "name": "MOD Pocket VerticalGrip Slim",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/VerticalGrip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Pocket VerticalGrip Slim"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-06-18T08:34:10.088Z",
+  "updatedAt": "2026-08-20T10:32:35.149Z"
+}

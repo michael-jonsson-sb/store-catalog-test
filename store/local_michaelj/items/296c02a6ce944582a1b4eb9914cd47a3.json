@@ -1,0 +1,36 @@
+{
+  "itemId": "296c02a6ce944582a1b4eb9914cd47a3",
+  "sku": "pd3_heist_pharaoh",
+  "name": "Pharaoh tutorial heist",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Pharaoh tutorial heist"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 666,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 666,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-05-15T15:57:46.813Z",
+        "discountPurchaseAt": "2026-05-15T15:57:46.813Z"
+      }
+    ]
+  },
+  "createdAt": "2026-05-15T15:57:46.71Z",
+  "updatedAt": "2026-05-15T15:58:30.302Z"
+}

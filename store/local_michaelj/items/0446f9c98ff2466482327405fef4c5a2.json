@@ -1,0 +1,45 @@
+{
+  "itemId": "0446f9c98ff2466482327405fef4c5a2",
+  "sku": "pd3_epic_crimebond_wolves",
+  "name": "Epic Crimebond Wolves",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "bde230e0a1c1409fadb97079dd9e731d",
+    "b53aa381eb30427cafb6b3982b2e1f68",
+    "57e643cab9e143af90e1fc67bcd2fe99"
+  ],
+  "itemQty": {
+    "57e643cab9e143af90e1fc67bcd2fe99": 1,
+    "b53aa381eb30427cafb6b3982b2e1f68": 1,
+    "bde230e0a1c1409fadb97079dd9e731d": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic Crimebond Wolves"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-14T08:56:00.949Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-14T08:58:22.076Z",
+  "updatedAt": "2026-09-14T14:23:43.486Z"
+}

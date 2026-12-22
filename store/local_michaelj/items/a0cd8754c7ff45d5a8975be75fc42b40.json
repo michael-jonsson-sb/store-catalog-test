@@ -1,0 +1,37 @@
+{
+  "itemId": "a0cd8754c7ff45d5a8975be75fc42b40",
+  "sku": "pd3_mod_rg5_grip_tac",
+  "name": "MOD RG5 Grip Tac",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD RG5 Grip Tac"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-02-14T14:45:42.419Z",
+  "updatedAt": "2026-08-20T10:32:35.469Z"
+}

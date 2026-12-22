@@ -1,0 +1,74 @@
+{
+  "itemId": "c1b2cdb346d4435d872ccb654599975b",
+  "sku": "pd3_epic_dlc01_tailor_pack",
+  "name": "Epic DLC01 Tailor pack ",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "3e72bca3f6e84e328613586fb79d0645",
+    "ec89f45e1525406186418a8f7c5dac9d",
+    "e291495569d54a57805f2d969c8a37ef",
+    "b6ddf9fa98d6414cb0c4c7aba525a658",
+    "113a3c2236764f5e860340e8a458d6af",
+    "c6f35565a7544ebfa8ded930f947fa7a",
+    "73d53ca45b4d435f9c30064375617f9b",
+    "87199b170c76477a94c0c0a4155c91fe",
+    "d54bc18058ad4bd39bcf9dadf55cc41b",
+    "ef7b4ba798a546629b612c66491a143b",
+    "91464fb46e5540b1882764448d932496",
+    "155fe12535c44cfe8d722050e4c0344c"
+  ],
+  "itemQty": {
+    "113a3c2236764f5e860340e8a458d6af": 1,
+    "155fe12535c44cfe8d722050e4c0344c": 1,
+    "3e72bca3f6e84e328613586fb79d0645": 1,
+    "73d53ca45b4d435f9c30064375617f9b": 1,
+    "87199b170c76477a94c0c0a4155c91fe": 1,
+    "91464fb46e5540b1882764448d932496": 1,
+    "b6ddf9fa98d6414cb0c4c7aba525a658": 1,
+    "c6f35565a7544ebfa8ded930f947fa7a": 1,
+    "d54bc18058ad4bd39bcf9dadf55cc41b": 1,
+    "e291495569d54a57805f2d969c8a37ef": 1,
+    "ec89f45e1525406186418a8f7c5dac9d": 1,
+    "ef7b4ba798a546629b612c66491a143b": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLC01 Weapon pack "
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-15T15:05:57.734Z",
+        "discountPurchaseAt": "2023-11-15T15:05:57.734Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--syntax-error-tailor-pack",
+    "FirstPartyProductId": "d3525cdeb9f447ebbdd19c2090ba4ee3"
+  },
+  "createdAt": "2023-11-15T15:05:43.188Z",
+  "updatedAt": "2026-05-08T06:44:46.302Z"
+}

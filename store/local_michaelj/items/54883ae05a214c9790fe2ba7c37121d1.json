@@ -1,0 +1,37 @@
+{
+  "itemId": "54883ae05a214c9790fe2ba7c37121d1",
+  "sku": "pd3_wpn_pistol_stryk7",
+  "name": "Pistol Stryk7",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Pistol Stryk7"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 75000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 75000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-05-05T11:53:49.212Z",
+  "updatedAt": "2026-11-19T15:03:58.061Z"
+}

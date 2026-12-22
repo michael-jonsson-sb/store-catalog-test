@@ -1,0 +1,38 @@
+{
+  "itemId": "b371bde428fa4d64adccabe1bd1704cb",
+  "sku": "pd3_steam_cosmetic_tailorpack_01_suit_03",
+  "name": "Steam Tailor pack 01 suit 03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumSuit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Tailor pack 01 suit 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-15T13:47:06.365Z",
+  "updatedAt": "2026-11-23T10:34:16.395Z"
+}

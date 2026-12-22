@@ -1,0 +1,38 @@
+{
+  "itemId": "f2f774450c114b928f593cd236084005",
+  "sku": "pd3_epic_cosmetics_gloves_dlc04_03",
+  "name": "Epic Tailor Pack 04 Gloves 03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Tailor Pack 04 Gloves 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T15:58:38.062Z",
+  "updatedAt": "2026-11-19T15:04:05.022Z"
+}

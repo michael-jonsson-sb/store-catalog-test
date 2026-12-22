@@ -1,0 +1,41 @@
+{
+  "itemId": "1a7e695022d14b00bd410427dd28d067",
+  "sku": "pd3_cosmetic_suit_suit5_variant2",
+  "name": "Suit 5: Variant 2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "InfamyLevel85",
+    "TailorVendor",
+    "RarityRare"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit 5: Variant 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-08T12:02:52.947Z",
+        "discountPurchaseAt": "2023-02-08T12:02:52.947Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-08T12:02:52.934Z",
+  "updatedAt": "2024-09-25T12:20:05.232Z"
+}

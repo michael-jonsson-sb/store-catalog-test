@@ -1,0 +1,74 @@
+{
+  "itemId": "6e97694e99694b238c00f9ce7f9b3a27",
+  "sku": "pd3_steam_dlc03_tailor_pack",
+  "name": "Steam DLC03 Tailor pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "MarketDealVendor",
+    "ReportsTelemetry",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "2b05e9a74836434c92a10853f9f229ec",
+    "47d64f2d526c456d819f4c0e0b0b3fb5",
+    "8fb98a8df05b45aba16bdb58c34ec74d",
+    "7166e44179454082847cb667c89fd7a2",
+    "619c6b42c61446efba4dc35e2a5f02bd",
+    "3c199f563cd341c8964f5f6d1f384289",
+    "0d79d420ecee4c24ba82d8a513d3e63e",
+    "684fc9148e3549d8bf722e749c0c431d",
+    "10c78ac40e9e4fc4b6e19c2b859b8cf6",
+    "fb2e5664ef774bd0a1cc1d3975a6f8ff",
+    "d995b6eaa46749b0ac83798c89311b09",
+    "43721d2ac5694e079a618a435a74f38d"
+  ],
+  "itemQty": {
+    "0d79d420ecee4c24ba82d8a513d3e63e": 1,
+    "10c78ac40e9e4fc4b6e19c2b859b8cf6": 1,
+    "2b05e9a74836434c92a10853f9f229ec": 1,
+    "3c199f563cd341c8964f5f6d1f384289": 1,
+    "43721d2ac5694e079a618a435a74f38d": 1,
+    "47d64f2d526c456d819f4c0e0b0b3fb5": 1,
+    "619c6b42c61446efba4dc35e2a5f02bd": 1,
+    "684fc9148e3549d8bf722e749c0c431d": 1,
+    "7166e44179454082847cb667c89fd7a2": 1,
+    "8fb98a8df05b45aba16bdb58c34ec74d": 1,
+    "d995b6eaa46749b0ac83798c89311b09": 1,
+    "fb2e5664ef774bd0a1cc1d3975a6f8ff": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLC03 Tailor pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-09T09:56:05.924Z",
+        "discountPurchaseAt": "2024-07-09T09:56:05.924Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "3111880"
+  },
+  "createdAt": "2024-07-09T09:56:04.987Z",
+  "updatedAt": "2025-11-12T08:58:03.895Z"
+}

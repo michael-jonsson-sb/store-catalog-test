@@ -1,0 +1,40 @@
+{
+  "itemId": "7e0b66ca04ff477a9febc78fb6e22e01",
+  "sku": "pd3_xbox_cosmetics_charm_ghost_walkertag",
+  "name": "XBox Ghost Charm Walker Tag",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Ghost Charm Walker Tag"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 320000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 320000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-16T13:01:56.747Z",
+  "updatedAt": "2026-11-04T13:01:07.572Z"
+}

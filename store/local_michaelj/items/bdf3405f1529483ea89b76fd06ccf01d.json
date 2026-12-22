@@ -1,0 +1,37 @@
+{
+  "itemId": "bdf3405f1529483ea89b76fd06ccf01d",
+  "sku": "pd3_wpn_lmg_mx63",
+  "name": "LMG MX63",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "LMG MX63"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 225000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 225000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-05-07T11:19:26.306Z",
+  "updatedAt": "2026-11-19T15:03:57.939Z"
+}

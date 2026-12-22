@@ -1,0 +1,37 @@
+{
+  "itemId": "68cca9f2149b4c85b027ec4b7a1eb402",
+  "sku": "pd3_cosmetic_spraycan_internalpaint2",
+  "name": "Spray Paint Can Internal 2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Spray Paint Can Internal 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-03-08T16:38:46.066Z",
+  "updatedAt": "2026-11-19T15:04:03.422Z"
+}

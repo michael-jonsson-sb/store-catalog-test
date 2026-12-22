@@ -1,0 +1,40 @@
+{
+  "itemId": "1a9387c9369447dc8516859719ae85fe",
+  "sku": "pd3_steam_cosmetics_suit_nomad",
+  "name": "Steam Suit Nomad",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Suit Nomad"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 370000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 370000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-30T08:30:21.261Z",
+  "updatedAt": "2026-11-04T13:01:06.792Z"
+}

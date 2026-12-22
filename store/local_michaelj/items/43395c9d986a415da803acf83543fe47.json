@@ -1,0 +1,40 @@
+{
+  "itemId": "43395c9d986a415da803acf83543fe47",
+  "sku": "pd3_steam_cosmetics_mask_operator",
+  "name": "Steam Mask Operator",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Mask Operator"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 420000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 420000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T04:24:12.93Z",
+  "updatedAt": "2026-11-19T15:04:02.549Z"
+}

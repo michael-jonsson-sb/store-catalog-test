@@ -1,0 +1,31 @@
+{
+  "itemId": "2fef528e2734839f224ac20e22a4a001",
+  "sku": "test_char_michaelj",
+  "name": "Test Char Michaelj",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Character",
+  "status": "ACTIVE",
+  "maxCountPerUser": 0,
+  "localizations": {
+    "en-US": {
+      "title": ""
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL"
+      }
+    ]
+  },
+  "createdAt": "2026-12-22T08:56:52.714Z",
+  "updatedAt": "2026-12-22T08:56:52.714Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "b4ec43e3e3a34704bdad771fbb46becc",
+  "sku": "pd3_playstation_mod_saw_barrel_diamond_vendor",
+  "name": "Playstation MOD SAW Barrel Diamond Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation MOD SAW Barrel Diamond Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-27T12:23:20.89Z",
+  "updatedAt": "2026-09-29T14:17:38.55Z"
+}

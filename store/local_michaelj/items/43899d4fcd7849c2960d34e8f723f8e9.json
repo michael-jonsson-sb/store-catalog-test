@@ -1,0 +1,38 @@
+{
+  "itemId": "43899d4fcd7849c2960d34e8f723f8e9",
+  "sku": "pd3_wpn_smg_pc9",
+  "name": "SMG PC9",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "SMG PC9"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 565000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 565000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-10-12T11:22:52.952Z",
+  "updatedAt": "2026-11-19T15:03:58.269Z"
+}

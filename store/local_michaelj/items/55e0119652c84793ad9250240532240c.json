@@ -1,0 +1,42 @@
+{
+  "itemId": "55e0119652c84793ad9250240532240c",
+  "sku": "pd3_steam_cosmetics_pattern_Construction_01",
+  "name": "Steam Construction Maniac Pattern 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Construction Maniac Pattern 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 270000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 270000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2026-08-25T12:07:03.095Z",
+  "updatedAt": "2026-09-17T09:04:59.569Z"
+}

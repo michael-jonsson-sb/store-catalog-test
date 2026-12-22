@@ -1,0 +1,40 @@
+{
+  "itemId": "cb3639eb01c94533b0fb232d744841eb",
+  "sku": "pd3_steam_weapon_charm_Bacon_01",
+  "name": "Steam DLCPP0002 weapon charm Bacon 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLCPP0002 weapon charm Bacon 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-15T08:09:22.972Z",
+        "discountPurchaseAt": "2024-05-15T08:09:22.972Z"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:09:19.321Z",
+  "updatedAt": "2026-05-12T12:45:29.467Z"
+}

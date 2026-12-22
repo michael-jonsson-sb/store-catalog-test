@@ -1,0 +1,40 @@
+{
+  "itemId": "7324661b29624e35b9dffa7773792fdd",
+  "sku": "pd3_xbox_gadgets_bolawrap",
+  "name": "XBox Bolawrap",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Tools",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Bolawrap"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 820000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 820000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T09:32:57.899Z",
+  "updatedAt": "2026-11-19T15:03:58.591Z"
+}

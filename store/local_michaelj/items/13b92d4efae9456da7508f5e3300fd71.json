@@ -1,0 +1,37 @@
+{
+  "itemId": "13b92d4efae9456da7508f5e3300fd71",
+  "sku": "pd3_preplanning_jewelrystore_4_consumer",
+  "name": "Employee Backdoor Jewelry Store Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Employee Backdoor Jewelry Store Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 6,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 6,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:15.927Z",
+  "updatedAt": "2026-11-25T14:02:24.204Z"
+}

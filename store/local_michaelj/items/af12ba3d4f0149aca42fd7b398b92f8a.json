@@ -1,0 +1,40 @@
+{
+  "itemId": "af12ba3d4f0149aca42fd7b398b92f8a",
+  "sku": "pd3_cosmetic_Elisabeth_mask_01",
+  "name": "Cosmetic Mask Elizabeth",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Cosmetic Mask Elizabeth"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 15
+  },
+  "createdAt": "2024-01-10T15:00:55.714Z",
+  "updatedAt": "2026-10-21T13:01:56.671Z"
+}

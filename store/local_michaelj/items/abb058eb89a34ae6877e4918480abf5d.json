@@ -1,0 +1,41 @@
+{
+  "itemId": "abb058eb89a34ae6877e4918480abf5d",
+  "sku": "pd3_preplanning_stonk_2",
+  "name": "2 Stonk Preplanning Asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PreplanningAsset",
+    "Inexhaustible",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "2 Stonk Preplanning Asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-03T11:40:27.932Z",
+        "discountPurchaseAt": "2024-07-03T11:40:27.932Z"
+      }
+    ]
+  },
+  "createdAt": "2024-07-03T11:40:27.441Z",
+  "updatedAt": "2026-10-06T12:53:52.287Z"
+}

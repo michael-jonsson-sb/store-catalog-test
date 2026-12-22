@@ -1,0 +1,37 @@
+{
+  "itemId": "3215c66a65034ad2b72ab7a564309ee6",
+  "sku": "pd3_mod_pflk_stock_standard",
+  "name": "PFLK MOD Stock Standard",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Stock",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PFLK MOD Stock Standard"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-04-10T09:10:39.075Z",
+  "updatedAt": "2026-11-23T10:34:14.38Z"
+}

@@ -1,0 +1,44 @@
+{
+  "itemId": "da97a1e4b2a5463e96ce41158677cb30",
+  "sku": "pd3_steam_wpn_marksman_osiris",
+  "name": "Steam Marksman Osiris",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Marksman Osiris"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1210000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1210000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 45
+  },
+  "createdAt": "2026-09-11T14:29:12.654Z",
+  "updatedAt": "2026-11-04T13:43:33.507Z"
+}

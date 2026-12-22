@@ -1,0 +1,38 @@
+{
+  "itemId": "b928d06c6be94bb7a5c5d2e2467088d6",
+  "sku": "pd3_wpn_pistol_t32",
+  "name": "Pistol T32",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Pistol T32"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 190000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 190000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-06-27T13:20:37.689Z",
+  "updatedAt": "2026-11-19T15:03:58.075Z"
+}

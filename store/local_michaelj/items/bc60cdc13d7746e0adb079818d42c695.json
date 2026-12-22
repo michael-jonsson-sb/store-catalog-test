@@ -1,0 +1,37 @@
+{
+  "itemId": "bc60cdc13d7746e0adb079818d42c695",
+  "sku": "pd3_mod_castigo44_barrel_tac",
+  "name": "MOD Castigo44 Barrel Tac",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Castigo44 Barrel Tac"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T09:17:21.36Z",
+  "updatedAt": "2026-09-04T13:26:25.196Z"
+}

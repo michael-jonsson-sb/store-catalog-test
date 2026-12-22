@@ -1,0 +1,43 @@
+{
+  "itemId": "60970c70e9d342379d97287a5f36a858",
+  "sku": "pd3_playstation_cosmetics_gloves_Construction_01",
+  "name": "Playstation Construction Gloves 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Construction Gloves 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 190000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 190000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 5
+  },
+  "createdAt": "2026-08-25T11:31:36.561Z",
+  "updatedAt": "2026-08-31T13:43:12.504Z"
+}

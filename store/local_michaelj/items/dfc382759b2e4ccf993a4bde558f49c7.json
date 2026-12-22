@@ -1,0 +1,37 @@
+{
+  "itemId": "dfc382759b2e4ccf993a4bde558f49c7",
+  "sku": "pd3_mod_bullkick500_barrel_ranged",
+  "name": "MOD Bullkick500 Barrel Ranged",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Bullkick500 Barrel Ranged"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-02-14T14:23:43.417Z",
+  "updatedAt": "2026-08-20T10:32:35.61Z"
+}

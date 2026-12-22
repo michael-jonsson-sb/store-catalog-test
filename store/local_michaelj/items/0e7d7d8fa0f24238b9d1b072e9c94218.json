@@ -1,0 +1,44 @@
+{
+  "itemId": "0e7d7d8fa0f24238b9d1b072e9c94218",
+  "sku": "pd3_epic_mod_barrelext_torqued",
+  "name": "Epic MOD BarrelExt Torqued",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic MOD BarrelExt Torqued"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 700000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 700000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 25
+  },
+  "createdAt": "2026-07-31T11:15:38.04Z",
+  "updatedAt": "2026-08-31T13:39:09.525Z"
+}

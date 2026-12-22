@@ -1,0 +1,41 @@
+{
+  "itemId": "f9d8616229ce409481a76e75565146a1",
+  "sku": "pd3_epic_wpn_shotgun_fsa12",
+  "name": "Epic Shotgun FSA12",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "Epic",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Shotgun FSA12"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-06T16:51:57.211Z",
+  "updatedAt": "2026-11-23T10:34:13.679Z"
+}

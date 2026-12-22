@@ -1,0 +1,44 @@
+{
+  "itemId": "b34f277c3b75406fb9df0a8845b89636",
+  "sku": "pd3_playstation_mod_barrelext_waywardsilencer",
+  "name": "Playstation MOD BarrelExt WaywardSilencer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation MOD BarrelExt WaywardSilencer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 710000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 710000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 25
+  },
+  "createdAt": "2026-09-30T13:13:57.189Z",
+  "updatedAt": "2026-11-04T14:00:20.097Z"
+}

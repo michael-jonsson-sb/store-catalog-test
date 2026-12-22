@@ -1,0 +1,37 @@
+{
+  "itemId": "404b410d24bf4be1b6f6ccc09a5889b6",
+  "sku": "pd3_preplanning_uni_zipline_consumer",
+  "name": "Zipline Bag Universal Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Zipline Bag Universal Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 3,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 3,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:33.127Z",
+  "updatedAt": "2026-11-25T14:02:24.536Z"
+}

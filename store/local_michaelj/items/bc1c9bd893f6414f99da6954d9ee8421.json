@@ -1,0 +1,37 @@
+{
+  "itemId": "bc1c9bd893f6414f99da6954d9ee8421",
+  "sku": "pd3_paddedtube",
+  "name": "PaddedTube",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Stocks",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "PaddedTube"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "MODCU",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-05-31T13:20:24.213Z",
+  "updatedAt": "2024-09-25T12:20:07.584Z"
+}

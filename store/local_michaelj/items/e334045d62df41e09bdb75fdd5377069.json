@@ -1,0 +1,37 @@
+{
+  "itemId": "e334045d62df41e09bdb75fdd5377069",
+  "sku": "pd3_mod_styk7_grip_grained",
+  "name": "MOD Stryk7 Grip Grained",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Stryk7 Grip Grained"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T10:08:26.054Z",
+  "updatedAt": "2026-09-04T13:26:25.297Z"
+}

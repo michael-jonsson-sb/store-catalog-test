@@ -1,0 +1,37 @@
+{
+  "itemId": "e539ddbdbf2a4d818123e03ad8a88e73",
+  "sku": "pd3_mod_styk7_grip_ribbed",
+  "name": "MOD Stryk7 Grip Ribbed",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Stryk7 Grip Ribbed"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T10:05:56.065Z",
+  "updatedAt": "2026-09-04T13:26:25.28Z"
+}

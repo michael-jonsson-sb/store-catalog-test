@@ -1,0 +1,38 @@
+{
+  "itemId": "2fb3f124b2b046ffbf1f14f969bfdeec",
+  "sku": "pd3_epic_cosmetics_charm_ghost_spartan_vendor",
+  "name": "Epic Ghost Charm Spartan Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Ghost Charm Spartan Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-16T13:02:03.288Z",
+  "updatedAt": "2026-11-02T15:36:35.86Z"
+}

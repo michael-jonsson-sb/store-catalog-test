@@ -1,0 +1,43 @@
+{
+  "itemId": "4c4468cd4c444fbba43b2c10d3f913d5",
+  "sku": "pd3_steam_crimebond_wolves",
+  "name": "Steam Crimebond Wolves",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "77e389e34c2a4756be863c506d32dbff",
+    "0cc7e36f66324d4bbc043232f4b4c25d"
+  ],
+  "itemQty": {
+    "0cc7e36f66324d4bbc043232f4b4c25d": 1,
+    "77e389e34c2a4756be863c506d32dbff": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Crimebond Wolves"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-14T08:54:00.687Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-14T08:55:42.459Z",
+  "updatedAt": "2026-10-05T08:17:52.158Z"
+}

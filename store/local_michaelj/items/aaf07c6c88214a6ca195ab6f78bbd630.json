@@ -1,0 +1,45 @@
+{
+  "itemId": "aaf07c6c88214a6ca195ab6f78bbd630",
+  "sku": "pd3_bundle_silveredition",
+  "name": "Silver Edition Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "668da63985ca46d381195bdb827ba1aa"
+  ],
+  "itemQty": {
+    "668da63985ca46d381195bdb827ba1aa": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Silver Edition Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-08-21T11:05:55.129Z",
+        "discountPurchaseAt": "2023-08-21T11:05:55.129Z"
+      }
+    ]
+  },
+  "createdAt": "2023-08-21T11:05:54.812Z",
+  "updatedAt": "2024-09-25T12:20:16.822Z"
+}

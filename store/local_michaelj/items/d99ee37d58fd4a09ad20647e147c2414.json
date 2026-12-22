@@ -1,0 +1,41 @@
+{
+  "itemId": "d99ee37d58fd4a09ad20647e147c2414",
+  "sku": "pd3_xbox_cosmetics_weaponskin_arges_gatling",
+  "name": "XBox Western WeaponSkin Arges Gatling",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSkin",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Western WeaponSkin Arges Gatling"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 970000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 970000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-28T12:02:27.05Z",
+  "updatedAt": "2026-09-30T19:34:09.448Z"
+}

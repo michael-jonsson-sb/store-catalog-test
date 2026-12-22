@@ -1,0 +1,37 @@
+{
+  "itemId": "2989b9c54a5b49bbb0a2e8963e569879",
+  "sku": "pd3_mod_verticalgrip_angledghost_high",
+  "name": "MOD VerticalGrip AngledGhost High",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/VerticalGrip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD VerticalGrip AngledGhost High"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T14:56:40.493Z",
+  "updatedAt": "2026-08-20T10:32:37.447Z"
+}

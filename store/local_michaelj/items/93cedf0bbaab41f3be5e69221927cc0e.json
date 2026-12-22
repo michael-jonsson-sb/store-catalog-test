@@ -1,0 +1,43 @@
+{
+  "itemId": "93cedf0bbaab41f3be5e69221927cc0e",
+  "sku": "pd3_xbox_cosmetics_charm_cb4_maverick",
+  "name": "XBox CB4 Charm Maverick",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox CB4 Charm Maverick"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 290000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 290000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-11-12T10:20:15.123Z",
+  "updatedAt": "2026-11-19T15:04:06.6Z"
+}

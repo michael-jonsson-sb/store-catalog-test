@@ -1,0 +1,41 @@
+{
+  "itemId": "94b8f9a6227d4ac0875fa9af3041372b",
+  "sku": "pd3_steam_wpn_marksman_fik22_vendor",
+  "name": "Steam Marksman FIK22 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Marksman FIK22 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "2450691"
+  },
+  "createdAt": "2023-11-09T14:34:12.456Z",
+  "updatedAt": "2026-11-23T10:34:13.528Z"
+}

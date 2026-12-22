@@ -1,0 +1,43 @@
+{
+  "itemId": "0d3691ac06764add9062f4aa81d541ee",
+  "sku": "pd3_steam_cosmetics_suit_Corazon",
+  "name": "Steam Suit Corazon",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Suit Corazon"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 370000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 370000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 15
+  },
+  "createdAt": "2026-11-12T09:36:03.268Z",
+  "updatedAt": "2026-11-19T15:04:03.593Z"
+}

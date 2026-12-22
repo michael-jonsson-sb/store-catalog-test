@@ -1,0 +1,38 @@
+{
+  "itemId": "f414aaeaf779448da3c5ef46443b22ff",
+  "sku": "pd3_xbox_cosmetics_suit_futuresoldier_vendor",
+  "name": "XBox Suit FutureSoldier Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Suit FutureSoldier Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-14T08:43:43.432Z",
+  "updatedAt": "2026-11-02T15:36:36.467Z"
+}

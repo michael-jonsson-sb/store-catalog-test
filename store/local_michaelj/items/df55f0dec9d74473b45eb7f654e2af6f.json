@@ -1,0 +1,37 @@
+{
+  "itemId": "df55f0dec9d74473b45eb7f654e2af6f",
+  "sku": "pd3_preplanning_armoredtransport_2_consumer",
+  "name": "RC Signal Armored Transport Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "RC Signal Armored Transport Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 13,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 13,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:27.624Z",
+  "updatedAt": "2026-11-25T14:02:24.393Z"
+}

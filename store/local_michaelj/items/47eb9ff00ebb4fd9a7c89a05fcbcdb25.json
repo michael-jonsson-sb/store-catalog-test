@@ -1,0 +1,40 @@
+{
+  "itemId": "47eb9ff00ebb4fd9a7c89a05fcbcdb25",
+  "sku": "pd3_wpn_preset_p6",
+  "name": "Premium Preset 6",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "RenownVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Preset 6"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 50
+  },
+  "createdAt": "2023-01-17T14:36:28.531Z",
+  "updatedAt": "2026-11-18T14:05:29.367Z"
+}

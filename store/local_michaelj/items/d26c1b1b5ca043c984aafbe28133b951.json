@@ -1,0 +1,37 @@
+{
+  "itemId": "d26c1b1b5ca043c984aafbe28133b951",
+  "sku": "pd3_dummy_suit_material",
+  "name": "Dummy Suit Material",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TailorVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Dummy Suit Material"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 25,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 25,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-19T12:57:02.559Z",
+  "updatedAt": "2024-09-25T12:20:09.405Z"
+}

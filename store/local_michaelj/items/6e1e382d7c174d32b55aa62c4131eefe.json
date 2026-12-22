@@ -1,0 +1,38 @@
+{
+  "itemId": "6e1e382d7c174d32b55aa62c4131eefe",
+  "sku": "pd3_mask_mould_test_rare",
+  "name": "Mask Mould Test Rare",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CharacterVendor",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Mould Test Rare"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 300,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 300,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T10:12:43.414Z",
+  "updatedAt": "2024-09-25T12:20:19.025Z"
+}

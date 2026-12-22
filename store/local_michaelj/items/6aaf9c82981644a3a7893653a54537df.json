@@ -1,0 +1,76 @@
+{
+  "itemId": "6aaf9c82981644a3a7893653a54537df",
+  "sku": "pd3_playstation_dlc01_tailor_pack",
+  "name": "PlayStation DLC01 Tailor pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "32216b82c3514391861ef15d44b5b720",
+    "39764881f4ab45d990867b9489762601",
+    "26e4197d36734ceb8bb7f258a150e6be",
+    "4521d85f32ef4d5aa4113be084d14bb5",
+    "e4bcf09f84f44b49b292e6b3d9359b46",
+    "e05d81149dba4099a01e221d31ded820",
+    "236feec3484d49d29a1ee6ce57712102",
+    "a907cb848cb24e3aa17939ff111df9b0",
+    "7e58527ed33e4afe83ce0ff8c314199d",
+    "d3ead41d8a58483e8ab1331c5f8d932a",
+    "c01c9fb0cfd143d2af8532427a2dd02d",
+    "e0b5290a1a324c80833298c957842c27"
+  ],
+  "itemQty": {
+    "236feec3484d49d29a1ee6ce57712102": 1,
+    "26e4197d36734ceb8bb7f258a150e6be": 1,
+    "32216b82c3514391861ef15d44b5b720": 1,
+    "39764881f4ab45d990867b9489762601": 1,
+    "4521d85f32ef4d5aa4113be084d14bb5": 1,
+    "7e58527ed33e4afe83ce0ff8c314199d": 1,
+    "a907cb848cb24e3aa17939ff111df9b0": 1,
+    "c01c9fb0cfd143d2af8532427a2dd02d": 1,
+    "d3ead41d8a58483e8ab1331c5f8d932a": 1,
+    "e05d81149dba4099a01e221d31ded820": 1,
+    "e0b5290a1a324c80833298c957842c27": 1,
+    "e4bcf09f84f44b49b292e6b3d9359b46": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "PlayStation DLC01 Tailor pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-15T15:00:20.057Z",
+        "discountPurchaseAt": "2023-11-15T15:00:20.057Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PAYDAY3DLCIIIASI",
+    "FirstPartyProductId-EU": "PAYDAY3DLCIIISIE",
+    "FirstPartyProductId-JP": "PAYDAY3DLCIIIJAP",
+    "FirstPartyProductId-US": "PAYDAY3DLCIII000"
+  },
+  "createdAt": "2023-11-15T15:00:05.526Z",
+  "updatedAt": "2025-11-12T08:58:04.035Z"
+}

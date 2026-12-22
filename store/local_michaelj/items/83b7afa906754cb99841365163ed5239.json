@@ -1,0 +1,36 @@
+{
+  "itemId": "83b7afa906754cb99841365163ed5239",
+  "sku": "pd3_cosmetic_suit_suit6_variant3",
+  "name": "Suit 6: Variant 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit 6: Variant 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-08T12:09:24.45Z",
+        "discountPurchaseAt": "2023-02-08T12:09:24.45Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-08T12:09:24.42Z",
+  "updatedAt": "2024-09-25T12:20:03.022Z"
+}

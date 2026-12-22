@@ -1,0 +1,51 @@
+{
+  "itemId": "8ea3e1eaa68e41c08eb05c6adc843ce9",
+  "sku": "pd3_xbox_dlcbust_heist_pack",
+  "name": "Xbox DLCBust Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Secondrow",
+    "PlatformOnly",
+    "XBox",
+    "MarketDealVendor"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "0becd9536cfb4b3e9137868283bfcc1d"
+  ],
+  "itemQty": {
+    "0becd9536cfb4b3e9137868283bfcc1d": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Xbox DLCBust Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-01-28T15:38:16.875Z",
+        "discountPurchaseAt": "2025-01-28T15:38:16.875Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9N9TQ428F8BG"
+  },
+  "createdAt": "2025-01-28T15:38:16.849Z",
+  "updatedAt": "2025-12-09T11:57:58.225Z"
+}

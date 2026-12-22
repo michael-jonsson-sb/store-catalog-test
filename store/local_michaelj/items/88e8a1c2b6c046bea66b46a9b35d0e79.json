@@ -1,0 +1,43 @@
+{
+  "itemId": "88e8a1c2b6c046bea66b46a9b35d0e79",
+  "sku": "pd3_epic_emotes_rockon",
+  "name": "Epic Emote Rock On",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Emote Rock On"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 320000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 320000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-08-12T07:54:34.923Z",
+  "updatedAt": "2026-08-31T13:56:41.3Z"
+}

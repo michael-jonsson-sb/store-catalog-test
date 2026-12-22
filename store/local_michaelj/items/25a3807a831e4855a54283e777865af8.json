@@ -1,0 +1,42 @@
+{
+  "itemId": "25a3807a831e4855a54283e777865af8",
+  "sku": "pd3_playstation_cosmetic_accessory_gloves_pd2promo",
+  "name": "PD2 PlayStation Promo Gloves",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "RarityRare",
+    "Premium"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD2 PlayStation Promo Gloves"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-09-06T06:18:22.36Z",
+        "discountPurchaseAt": "2023-09-06T06:18:22.36Z"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T06:18:18.601Z",
+  "updatedAt": "2026-04-21T13:37:55.24Z"
+}

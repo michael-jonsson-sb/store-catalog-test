@@ -1,0 +1,41 @@
+{
+  "itemId": "7cae00716676415bbb7524fddef640aa",
+  "sku": "pd3_xbox_cosmetic_weapon_sticker_bullseye",
+  "name": "XBox Sticker Bullseye",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Sticker Bullseye"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 210000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 210000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:12:14.154Z",
+  "updatedAt": "2026-11-18T10:09:36.832Z"
+}

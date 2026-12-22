@@ -1,0 +1,100 @@
+{
+  "itemId": "524de1d0e28d48d8a576626c59f3baf0",
+  "sku": "pd3_xbox_western_frost_bundle",
+  "name": "Western Bundle Frost Xbox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "044c86545b9848ed8c12ab6698721fb1",
+    "93e64106ac1942328d3bfe5d96318ce1",
+    "8c569ee46a4f4bfa94ee84c9d18f0d78",
+    "fa8bfde4f0704a8dabb0ed40df94b5cc",
+    "f90feb1d830740eea8790b27879de9b4",
+    "5e5a7ec8ec2740f8aa0198f7bf9c8bac",
+    "d88a1f51a5c748fdadd0edb480f380f7",
+    "32b93bc2ba6e49deaa3f1516b53d64f2",
+    "0da2acbc903f41018455fd0efe0c85e9",
+    "21545439c23c4d9d8237b5b89c8461ee",
+    "0d1ad43aa72344d0927f5d4c4c17132f",
+    "4d57b35e0bc84b1293089f26e11855ea",
+    "d6524c379ab54b13b6ee781c1487d6da",
+    "bac151458d2742adb5e12f666b31d59b",
+    "82ef5ae9c5444431b85908d76695b4d1",
+    "56b89ad529a04cc9b930cbe7b227bd7d",
+    "24882b7062284dcfba7cb2ed0c2905b1",
+    "df2dd1de4b7e4946b0270a78d8e19816",
+    "c1ef9e725e784ea2bc9cda4a0e75aa8b",
+    "fb259d53f6e04848a03a59697e246b70",
+    "2cff487aad654158a48e6d01db5f9b66",
+    "1a990acf635d41b4b1c2b8d88c880869",
+    "2ab42d122086448dbc199d25610707e1",
+    "17216345b1154ea3ac6ec9d9fa26362c",
+    "7d8cdb4f64414844a213a921d8516fd2",
+    "b77722ffe6ea427e96455852b0ce73cc",
+    "21b7afa6ba91434794d42065296e590d"
+  ],
+  "itemQty": {
+    "044c86545b9848ed8c12ab6698721fb1": 1,
+    "0d1ad43aa72344d0927f5d4c4c17132f": 1,
+    "0da2acbc903f41018455fd0efe0c85e9": 1,
+    "17216345b1154ea3ac6ec9d9fa26362c": 1,
+    "1a990acf635d41b4b1c2b8d88c880869": 1,
+    "21545439c23c4d9d8237b5b89c8461ee": 1,
+    "21b7afa6ba91434794d42065296e590d": 1,
+    "24882b7062284dcfba7cb2ed0c2905b1": 1,
+    "2ab42d122086448dbc199d25610707e1": 1,
+    "2cff487aad654158a48e6d01db5f9b66": 1,
+    "32b93bc2ba6e49deaa3f1516b53d64f2": 1,
+    "4d57b35e0bc84b1293089f26e11855ea": 1,
+    "56b89ad529a04cc9b930cbe7b227bd7d": 1,
+    "5e5a7ec8ec2740f8aa0198f7bf9c8bac": 1,
+    "7d8cdb4f64414844a213a921d8516fd2": 1,
+    "82ef5ae9c5444431b85908d76695b4d1": 1,
+    "8c569ee46a4f4bfa94ee84c9d18f0d78": 1,
+    "93e64106ac1942328d3bfe5d96318ce1": 1,
+    "b77722ffe6ea427e96455852b0ce73cc": 1,
+    "bac151458d2742adb5e12f666b31d59b": 1,
+    "c1ef9e725e784ea2bc9cda4a0e75aa8b": 1,
+    "d6524c379ab54b13b6ee781c1487d6da": 1,
+    "d88a1f51a5c748fdadd0edb480f380f7": 1,
+    "df2dd1de4b7e4946b0270a78d8e19816": 1,
+    "f90feb1d830740eea8790b27879de9b4": 1,
+    "fa8bfde4f0704a8dabb0ed40df94b5cc": 1,
+    "fb259d53f6e04848a03a59697e246b70": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Western Bundle Frost Xbox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 696969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 696969,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:16:00.696Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9NKRN53KSJJ6"
+  },
+  "createdAt": "2026-10-01T11:18:29.708Z",
+  "updatedAt": "2026-11-05T13:23:44.107Z"
+}

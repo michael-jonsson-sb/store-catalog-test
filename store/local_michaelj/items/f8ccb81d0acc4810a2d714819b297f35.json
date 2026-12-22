@@ -1,0 +1,40 @@
+{
+  "itemId": "f8ccb81d0acc4810a2d714819b297f35",
+  "sku": "pd3_playstation_cosmetics_charm_ghost_walkertag",
+  "name": "Playstation Ghost Charm Walker Tag",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Ghost Charm Walker Tag"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 320000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 320000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-16T13:01:56.434Z",
+  "updatedAt": "2026-11-04T13:01:07.556Z"
+}

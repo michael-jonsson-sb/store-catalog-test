@@ -1,0 +1,34 @@
+{
+  "itemId": "76ccde088dcc4965ac7599dd6a2d4eac",
+  "sku": "pd3_mod_grip_revenant_vendor",
+  "name": "MOD Grip Revenant Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Grip Revenant Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-20T10:29:09.827Z",
+  "updatedAt": "2026-08-27T11:08:20.281Z"
+}

@@ -1,0 +1,52 @@
+{
+  "itemId": "2ed5665f4d084fe1b7b6dde76437a70b",
+  "sku": "pd3_xbox_dlcdema_heist_pack",
+  "name": "Xbox DLCdema Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Featured",
+    "Xbox",
+    "MarketDealVendor",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "3974a27eceeb4df684610fbad438f740"
+  ],
+  "itemQty": {
+    "3974a27eceeb4df684610fbad438f740": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Xbox DLCdema Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-10-23T11:51:06.753Z",
+        "discountPurchaseAt": "2025-10-23T11:51:06.753Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9PJXDWWTM28C"
+  },
+  "createdAt": "2025-10-23T11:51:13.88Z",
+  "updatedAt": "2026-05-07T09:22:29.263Z"
+}

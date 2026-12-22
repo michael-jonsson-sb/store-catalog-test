@@ -1,0 +1,37 @@
+{
+  "itemId": "fbd1fa9b6a2c414d911b1041ac7b867c",
+  "sku": "pd3_wpd_r870_long_barrel_on_shotgun_r870",
+  "name": "WPD R870 Long Barrel on Shotgun R870",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "WPD R870 Long Barrel on Shotgun R870"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2021-10-13T09:27:46.698Z",
+  "updatedAt": "2024-09-25T12:20:01.474Z"
+}

@@ -1,0 +1,39 @@
+{
+  "itemId": "a4bb63f7cf1a47f99306c68fdc379b06",
+  "sku": "pd3_steam_cosmetic_weapon_charm_dlc1",
+  "name": "Steam Weapon Charm DLC1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Weapon Charm DLC1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-10T14:17:23.041Z",
+  "updatedAt": "2026-11-23T10:34:17.417Z"
+}

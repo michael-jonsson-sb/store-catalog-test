@@ -1,0 +1,80 @@
+{
+  "itemId": "4e033db1e60245f5a7ae4ec727fcf917",
+  "sku": "qa_dlc03_steam",
+  "name": "QA - DLC03 Steam",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "7aa5eee254114beaa8086e72986258c9",
+    "c855d7fec4fd4ceba6520d3653880843",
+    "d196b796b4914a17a9ad428281034682",
+    "619c6b42c61446efba4dc35e2a5f02bd",
+    "3c199f563cd341c8964f5f6d1f384289",
+    "0d79d420ecee4c24ba82d8a513d3e63e",
+    "684fc9148e3549d8bf722e749c0c431d",
+    "2b05e9a74836434c92a10853f9f229ec",
+    "47d64f2d526c456d819f4c0e0b0b3fb5",
+    "8fb98a8df05b45aba16bdb58c34ec74d",
+    "7166e44179454082847cb667c89fd7a2",
+    "10c78ac40e9e4fc4b6e19c2b859b8cf6",
+    "fb2e5664ef774bd0a1cc1d3975a6f8ff",
+    "d995b6eaa46749b0ac83798c89311b09",
+    "43721d2ac5694e079a618a435a74f38d",
+    "0dda4426a9b14e1f9bf46182744e9dee",
+    "a4490391ece547bb8ce2bdd9ee4ea8ee",
+    "a029e16698a3462683b2ae0b91fc5374"
+  ],
+  "itemQty": {
+    "0d79d420ecee4c24ba82d8a513d3e63e": 1,
+    "0dda4426a9b14e1f9bf46182744e9dee": 1,
+    "10c78ac40e9e4fc4b6e19c2b859b8cf6": 1,
+    "2b05e9a74836434c92a10853f9f229ec": 1,
+    "3c199f563cd341c8964f5f6d1f384289": 1,
+    "43721d2ac5694e079a618a435a74f38d": 1,
+    "47d64f2d526c456d819f4c0e0b0b3fb5": 1,
+    "619c6b42c61446efba4dc35e2a5f02bd": 1,
+    "684fc9148e3549d8bf722e749c0c431d": 1,
+    "7166e44179454082847cb667c89fd7a2": 1,
+    "7aa5eee254114beaa8086e72986258c9": 1,
+    "8fb98a8df05b45aba16bdb58c34ec74d": 1,
+    "a029e16698a3462683b2ae0b91fc5374": 1,
+    "a4490391ece547bb8ce2bdd9ee4ea8ee": 1,
+    "c855d7fec4fd4ceba6520d3653880843": 1,
+    "d196b796b4914a17a9ad428281034682": 1,
+    "d995b6eaa46749b0ac83798c89311b09": 1,
+    "fb2e5664ef774bd0a1cc1d3975a6f8ff": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "QA - DLC03 Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-22T08:28:29.162Z",
+        "discountPurchaseAt": "2024-08-22T08:28:29.162Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-22T08:28:30.141Z",
+  "updatedAt": "2026-06-02T08:17:08.638Z"
+}

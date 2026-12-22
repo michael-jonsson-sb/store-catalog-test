@@ -1,0 +1,38 @@
+{
+  "itemId": "1ecbe53ad6784fc5a8eb2644e169f634",
+  "sku": "pd3_testtags",
+  "name": "TestTags",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/TestTags",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "TagA",
+    "TagB"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "TestTags"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-01-28T10:35:05.977Z",
+  "updatedAt": "2024-09-25T12:20:01.221Z"
+}

@@ -1,0 +1,52 @@
+{
+  "itemId": "f5c881801aa841b99383c5174d648546",
+  "sku": "PD3_epic_gold_edition",
+  "name": "Gold Edition Bundle Epic",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "c0298decd571485a924f8441b38feb0a",
+    "2e3a9a8caa13497492721eeb3972a15d"
+  ],
+  "itemQty": {
+    "2e3a9a8caa13497492721eeb3972a15d": 1,
+    "c0298decd571485a924f8441b38feb0a": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Gold Edition Bundle Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-09-19T12:18:12.655Z",
+        "discountPurchaseAt": "2023-09-19T12:18:12.655Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--year-1-pass"
+  },
+  "createdAt": "2023-09-19T12:18:12.375Z",
+  "updatedAt": "2025-10-06T15:03:28.919Z"
+}

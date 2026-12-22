@@ -1,0 +1,42 @@
+{
+  "itemId": "b0ec6c5e15b947a79c1d60ca1ab4f719",
+  "sku": "pd3_steam_heist_dema",
+  "name": "Heist DEMA Steam",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "ReportTelemetry",
+    "Steam",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist DEMA Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-10-23T07:03:33.898Z",
+        "discountPurchaseAt": "2025-10-23T07:03:33.898Z"
+      }
+    ]
+  },
+  "createdAt": "2025-10-23T07:03:40.795Z",
+  "updatedAt": "2026-05-07T09:22:29.21Z"
+}

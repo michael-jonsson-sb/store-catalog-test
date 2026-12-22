@@ -1,0 +1,43 @@
+{
+  "itemId": "0cf42af497e94e9fb12bbfd48d6fa818",
+  "sku": "pd3_playstation_wpn_ovk_saw",
+  "name": "Playstation OVK SAW",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Overkill",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation OVK SAW"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 2400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 2400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 85
+  },
+  "createdAt": "2026-06-18T12:29:57.551Z",
+  "updatedAt": "2026-10-01T08:34:00.259Z"
+}

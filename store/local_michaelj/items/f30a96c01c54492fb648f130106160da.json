@@ -1,0 +1,40 @@
+{
+  "itemId": "f30a96c01c54492fb648f130106160da",
+  "sku": "pd3_cosmetic_accessory_gloves_goldedition",
+  "name": "Gloves - Gold Edition",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Premium",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Gloves - Gold Edition"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-05-31T11:13:22.321Z",
+        "discountPurchaseAt": "2023-05-31T11:13:22.321Z"
+      }
+    ]
+  },
+  "createdAt": "2023-05-31T11:13:21.781Z",
+  "updatedAt": "2026-06-02T12:45:59.413Z"
+}

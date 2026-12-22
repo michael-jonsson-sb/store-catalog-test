@@ -1,0 +1,38 @@
+{
+  "itemId": "bd59f1eb7e2e4ee398923418bfe26b0c",
+  "sku": "pd3_wpn_marksman_r900s",
+  "name": "Marksman R900S",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Marksman R900S"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 565000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 565000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2021-10-29T12:15:33.519Z",
+  "updatedAt": "2026-11-19T15:03:57.972Z"
+}

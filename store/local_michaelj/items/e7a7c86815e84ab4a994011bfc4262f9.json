@@ -1,0 +1,65 @@
+{
+  "itemId": "e7a7c86815e84ab4a994011bfc4262f9",
+  "sku": "pd3_steam_dlc04_weapon_pack",
+  "name": "Steam DLC04 Weapon pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "3302e349ea5044a0baa203a3d9adfe58",
+    "87b3ee7e5b2a430aaca487d254ddce9d",
+    "ff23fd5f81e64d7ab7f7dbb0f2f8b4c3",
+    "d8deb68e9f434676b34d527823a6b91d",
+    "43708e286def4e8aa07412a65546e9eb",
+    "06d0204675764dadb21e20ced9507ba4",
+    "e3232939c4a14e2d99cdd11089c262f8",
+    "857c60d65e1f499ea1e9c0157579a66f"
+  ],
+  "itemQty": {
+    "06d0204675764dadb21e20ced9507ba4": 1,
+    "3302e349ea5044a0baa203a3d9adfe58": 1,
+    "43708e286def4e8aa07412a65546e9eb": 1,
+    "857c60d65e1f499ea1e9c0157579a66f": 1,
+    "87b3ee7e5b2a430aaca487d254ddce9d": 1,
+    "d8deb68e9f434676b34d527823a6b91d": 1,
+    "e3232939c4a14e2d99cdd11089c262f8": 1,
+    "ff23fd5f81e64d7ab7f7dbb0f2f8b4c3": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLC04 Weapon pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-25T12:08:09.481Z",
+        "discountPurchaseAt": "2024-07-25T12:08:09.481Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "3171990"
+  },
+  "createdAt": "2024-07-25T12:07:35.316Z",
+  "updatedAt": "2026-08-27T15:08:18.877Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "88768e31ac3b4226925bd380ca94f534",
+  "sku": "pd3_slot_suit1",
+  "name": "Suit Inventory Slot: Price Progression 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PriceProgression1",
+    "TailorVendor",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit Inventory Slot: Price Progression 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-14T12:10:11.477Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-14T12:10:11.411Z",
+  "updatedAt": "2024-09-25T12:20:10.441Z"
+}

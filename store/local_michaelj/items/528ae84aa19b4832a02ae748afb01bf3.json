@@ -1,0 +1,37 @@
+{
+  "itemId": "528ae84aa19b4832a02ae748afb01bf3",
+  "sku": "pd3_mask_mould_test_epic",
+  "name": "Mask Mould Test Epic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Mould Test Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T10:10:06.393Z",
+  "updatedAt": "2024-09-25T12:20:01.681Z"
+}

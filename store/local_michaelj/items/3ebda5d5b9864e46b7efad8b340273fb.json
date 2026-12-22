@@ -1,0 +1,37 @@
+{
+  "itemId": "3ebda5d5b9864e46b7efad8b340273fb",
+  "sku": "pd3_cosmetic_accessory_gloves2_variant1",
+  "name": "Gloves 2: Variant 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Gloves 2: Variant 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 300000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 300000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-05-29T11:44:08.511Z",
+  "updatedAt": "2026-11-19T15:09:26.29Z"
+}

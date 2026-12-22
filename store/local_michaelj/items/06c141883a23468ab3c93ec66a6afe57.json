@@ -1,0 +1,36 @@
+{
+  "itemId": "06c141883a23468ab3c93ec66a6afe57",
+  "sku": "pd3_risk_bad_habits_tier_2",
+  "name": "RISK Bad Habits - Tier 2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "RISK Bad Habits - Tier 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-07T03:29:57.233Z",
+        "discountPurchaseAt": "2026-10-07T03:29:57.233Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-07T03:29:57.263Z",
+  "updatedAt": "2026-11-12T08:18:25.579Z"
+}

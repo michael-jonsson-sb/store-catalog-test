@@ -1,0 +1,53 @@
+{
+  "itemId": "c4c512e502b642bfb435ecb8bce9db43",
+  "sku": "pd3_epic_dlc03_heist_pack",
+  "name": "Epic DLC03 Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "MarketDealVendor",
+    "ReportsTelemetry",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "4f5ca6ee6ef14bab8a5119381c128843"
+  ],
+  "itemQty": {
+    "4f5ca6ee6ef14bab8a5119381c128843": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLC03 Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-09T08:45:13.2Z",
+        "discountPurchaseAt": "2024-07-09T08:45:13.2Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--houston-breakout-heist",
+    "FirstPartyProductId": "04e36e11533c4771961be895f0fe507d"
+  },
+  "createdAt": "2024-07-09T08:45:14.217Z",
+  "updatedAt": "2026-05-08T06:44:46.071Z"
+}

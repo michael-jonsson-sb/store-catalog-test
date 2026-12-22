@@ -1,0 +1,37 @@
+{
+  "itemId": "a1f861c30a614d15a4377f9bc387fa83",
+  "sku": "pd3_mod_julius_barrel_ultralight",
+  "name": "MOD Julius Barrel Ultralight",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Julius Barrel Ultralight"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-08-15T08:22:52.249Z",
+  "updatedAt": "2026-08-20T10:32:34.853Z"
+}

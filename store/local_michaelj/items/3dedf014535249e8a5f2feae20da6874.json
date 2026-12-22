@@ -1,0 +1,58 @@
+{
+  "itemId": "3dedf014535249e8a5f2feae20da6874",
+  "sku": "pd3_steam_dlc08_tailor_pack",
+  "name": "DLC08 Tailor Pack Steam",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "8c768045ca494b0ab340905e983c3fdb",
+    "30f32d0142bf4210953c11afe32906da",
+    "9114a02cb8824d3494a66cfcad221fed",
+    "5f8a50bb81c4498aaf860a74591c24b0",
+    "6e91874142384e7d96a290b584677dca"
+  ],
+  "itemQty": {
+    "30f32d0142bf4210953c11afe32906da": 1,
+    "5f8a50bb81c4498aaf860a74591c24b0": 1,
+    "6e91874142384e7d96a290b584677dca": 1,
+    "8c768045ca494b0ab340905e983c3fdb": 1,
+    "9114a02cb8824d3494a66cfcad221fed": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC08 Tailor Pack Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 5,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 5,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-03-18T14:42:54.273Z",
+        "discountPurchaseAt": "2026-03-18T14:42:54.273Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "4533420",
+    "FirstPlatformPurchaseUrl": "https://store.steampowered.com/app/3858460/PAYDAY_3_Delivery_Charge_Heist/"
+  },
+  "createdAt": "2026-03-18T14:42:54.288Z",
+  "updatedAt": "2026-05-05T09:03:53.278Z"
+}

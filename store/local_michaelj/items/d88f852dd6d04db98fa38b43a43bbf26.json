@@ -1,0 +1,94 @@
+{
+  "itemId": "d88f852dd6d04db98fa38b43a43bbf26",
+  "sku": "pd3_xbox_dlc01_complete_pack",
+  "name": "DLC01 Complete Pack Xbox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Xbox",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "d773dcdc16e348e3b3e3eca201adcc99",
+    "4b219ba9cf054d34b37db48205b475e1",
+    "5bd8c895d24d4106a164413accfb6ca1",
+    "9913991ba20a43a98e4972ba1318fae5",
+    "351c6c794a06423dbf24991c303b3dec",
+    "bc5a768c921a47e69264b62d3ecc84ce",
+    "f1c7964c921048e59e81257d4e20b369",
+    "b8d94b0d3a9a43a8a035430fdc1421ed",
+    "4d34f5ab6176415d84ecfbfba7772f72",
+    "1cc580f837e24beb9ea520ea3350ed13",
+    "04a5d658613040cbb2af3d31cfd7e081",
+    "6d3a5bcc9db94ef5a7735685fd53519d",
+    "a95c82bbfd7e43d89add0ef0cc48fe18",
+    "d7c05809456a4b59862daf93bee918d5",
+    "b1ad1cc7397f40538f753d1974e5f4b2",
+    "288a5b2b80f9473596adc054d1c1e036",
+    "6a52497dd3d4478a84fcac39f2a74fa9",
+    "557cf775c0c5410bb984058a9b0bcbc9",
+    "3ccd94b35ce044c591fc91b8dc99bb7c",
+    "0c7c02e5daa94ef08d48d09d348d1924",
+    "5f42ceb3a3614f97bdf0bd7180886864",
+    "a5388fa1d8ba440385d19c58a38cdae0",
+    "be29ce0f454846df93e0238b28451447"
+  ],
+  "itemQty": {
+    "04a5d658613040cbb2af3d31cfd7e081": 1,
+    "0c7c02e5daa94ef08d48d09d348d1924": 1,
+    "1cc580f837e24beb9ea520ea3350ed13": 1,
+    "288a5b2b80f9473596adc054d1c1e036": 1,
+    "351c6c794a06423dbf24991c303b3dec": 1,
+    "3ccd94b35ce044c591fc91b8dc99bb7c": 1,
+    "4b219ba9cf054d34b37db48205b475e1": 1,
+    "4d34f5ab6176415d84ecfbfba7772f72": 1,
+    "557cf775c0c5410bb984058a9b0bcbc9": 1,
+    "5bd8c895d24d4106a164413accfb6ca1": 1,
+    "5f42ceb3a3614f97bdf0bd7180886864": 1,
+    "6a52497dd3d4478a84fcac39f2a74fa9": 1,
+    "6d3a5bcc9db94ef5a7735685fd53519d": 1,
+    "9913991ba20a43a98e4972ba1318fae5": 1,
+    "a5388fa1d8ba440385d19c58a38cdae0": 1,
+    "a95c82bbfd7e43d89add0ef0cc48fe18": 1,
+    "b1ad1cc7397f40538f753d1974e5f4b2": 1,
+    "b8d94b0d3a9a43a8a035430fdc1421ed": 1,
+    "bc5a768c921a47e69264b62d3ecc84ce": 1,
+    "be29ce0f454846df93e0238b28451447": 1,
+    "d773dcdc16e348e3b3e3eca201adcc99": 1,
+    "d7c05809456a4b59862daf93bee918d5": 1,
+    "f1c7964c921048e59e81257d4e20b369": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC01 Complete Pack Xbox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-01-20T10:35:55.551Z",
+        "discountPurchaseAt": "2026-01-20T10:35:55.551Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9P91FKV1L2F7"
+  },
+  "createdAt": "2026-01-20T10:35:55.541Z",
+  "updatedAt": "2026-06-02T08:17:07.746Z"
+}

@@ -1,0 +1,35 @@
+{
+  "itemId": "9c693c7e820c486795f781d5152927c8",
+  "sku": "pd3_wpn_ovk_interceptor",
+  "name": "Overkill Interceptor",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Overkill",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Overkill Interceptor"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 300000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 300000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-03-04T16:06:38.396Z"
+      }
+    ]
+  },
+  "createdAt": "2026-03-04T16:06:40.299Z",
+  "updatedAt": "2026-05-11T08:56:01.907Z"
+}

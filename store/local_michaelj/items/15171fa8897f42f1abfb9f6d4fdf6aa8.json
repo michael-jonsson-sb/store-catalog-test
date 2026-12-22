@@ -1,0 +1,38 @@
+{
+  "itemId": "15171fa8897f42f1abfb9f6d4fdf6aa8",
+  "sku": "pd3_steam_mod_stock_minimizedhook_vendor",
+  "name": "Steam MOD Stock MinimizedHook Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD Stock MinimizedHook Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T09:08:34.459Z",
+  "updatedAt": "2026-09-10T06:05:20.282Z"
+}

@@ -1,0 +1,80 @@
+{
+  "itemId": "1b67556dc8884f90bc35272712c1cde5",
+  "sku": "qa_dlc03_playstation",
+  "name": "QA - DLC03 Playstation",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "6ddb2260854b42fe8913a03fa24f1e69",
+    "f9f4177798be41309e0a361988949e29",
+    "ca1991edb0c344ba8bb7feac84d8c50e",
+    "a9dd6ebe3a134e9b960d98d8c656e168",
+    "239ada5faaea45f4824009ab5b3c75e2",
+    "a4401710aa004532bf3ba679b4b8eaf7",
+    "22c9f1a3d1d4486b9560ef52d0516a3a",
+    "83e64b7ee4ef41f5b8c456e51e655122",
+    "17d70116bcf34e9bb8d556cf86e11ada",
+    "9ef1ff441e264d30a3971b16fa58926b",
+    "89d36a0a2d92496b9a98745a82a638e9",
+    "b8d8355ff2544a09abce94dd73d8d8f7",
+    "035e50adeaa149b191dd46fa54cc39e0",
+    "737c375b330a494db390d8beddf9a856",
+    "7653fb44440447c0b8accf3e1ded54fb",
+    "aaab5cc3b9454b45967a51f5a6cddb38",
+    "c864a9ed55c345a2828c0c5c0dce91d3",
+    "025a670a8ffc4345851e9531517871a9"
+  ],
+  "itemQty": {
+    "025a670a8ffc4345851e9531517871a9": 1,
+    "035e50adeaa149b191dd46fa54cc39e0": 1,
+    "17d70116bcf34e9bb8d556cf86e11ada": 1,
+    "22c9f1a3d1d4486b9560ef52d0516a3a": 1,
+    "239ada5faaea45f4824009ab5b3c75e2": 1,
+    "6ddb2260854b42fe8913a03fa24f1e69": 1,
+    "737c375b330a494db390d8beddf9a856": 1,
+    "7653fb44440447c0b8accf3e1ded54fb": 1,
+    "83e64b7ee4ef41f5b8c456e51e655122": 1,
+    "89d36a0a2d92496b9a98745a82a638e9": 1,
+    "9ef1ff441e264d30a3971b16fa58926b": 1,
+    "a4401710aa004532bf3ba679b4b8eaf7": 1,
+    "a9dd6ebe3a134e9b960d98d8c656e168": 1,
+    "aaab5cc3b9454b45967a51f5a6cddb38": 1,
+    "b8d8355ff2544a09abce94dd73d8d8f7": 1,
+    "c864a9ed55c345a2828c0c5c0dce91d3": 1,
+    "ca1991edb0c344ba8bb7feac84d8c50e": 1,
+    "f9f4177798be41309e0a361988949e29": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "QA - DLC03 Playstation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-22T13:33:04.122Z",
+        "discountPurchaseAt": "2024-08-22T13:33:04.122Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-22T13:33:05.593Z",
+  "updatedAt": "2026-06-02T08:17:08.462Z"
+}

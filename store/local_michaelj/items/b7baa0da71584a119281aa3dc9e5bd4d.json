@@ -1,0 +1,36 @@
+{
+  "itemId": "b7baa0da71584a119281aa3dc9e5bd4d",
+  "sku": "pd3_cosmetic_tailorpack_01_gloves_04",
+  "name": "Tailor pack 01 gloves 04",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Gloves",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Tailor pack 01 gloves 04"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-13T21:36:07.596Z",
+        "discountPurchaseAt": "2023-11-13T21:36:07.596Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-13T21:36:04.977Z",
+  "updatedAt": "2024-09-25T12:20:18.853Z"
+}

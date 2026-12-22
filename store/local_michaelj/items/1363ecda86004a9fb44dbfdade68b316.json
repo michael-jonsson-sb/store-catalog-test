@@ -1,0 +1,36 @@
+{
+  "itemId": "1363ecda86004a9fb44dbfdade68b316",
+  "sku": "pd3_risk_gen_sec",
+  "name": "Risk Gen Sec",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Risk Gen Sec"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-06T14:47:16.405Z",
+        "discountPurchaseAt": "2026-10-06T14:47:16.405Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-06T14:47:20.639Z",
+  "updatedAt": "2026-11-12T08:18:25.884Z"
+}

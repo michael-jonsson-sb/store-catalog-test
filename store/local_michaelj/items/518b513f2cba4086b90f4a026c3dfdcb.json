@@ -1,0 +1,37 @@
+{
+  "itemId": "518b513f2cba4086b90f4a026c3dfdcb",
+  "sku": "pd3_preplanning_cargodock_4_consumer",
+  "name": "Thermite Drop Cargo Dock Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Thermite Drop Cargo Dock Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 7,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 7,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:30.084Z",
+  "updatedAt": "2026-11-25T14:02:24.441Z"
+}

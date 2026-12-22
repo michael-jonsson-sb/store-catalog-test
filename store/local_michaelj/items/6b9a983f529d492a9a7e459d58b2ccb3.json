@@ -1,0 +1,37 @@
+{
+  "itemId": "6b9a983f529d492a9a7e459d58b2ccb3",
+  "sku": "pd3_preplanning_cargodock_1_consumer",
+  "name": "Less Containers Cargo Dock Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Less Containers Cargo Dock Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 7,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 7,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:20.501Z",
+  "updatedAt": "2026-11-25T14:02:24.318Z"
+}

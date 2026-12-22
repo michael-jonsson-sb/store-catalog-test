@@ -1,0 +1,39 @@
+{
+  "itemId": "65a355215bb8473bbf9d3f2661211899",
+  "sku": "pd3_preplanning_nightclub_2",
+  "name": "Vault Code Night Club Preplanning asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PreplanningAsset",
+    "Inexhaustible",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Vault Code Night Club Preplanning asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-08-31T14:16:20.704Z",
+  "updatedAt": "2026-10-06T12:53:52.899Z"
+}

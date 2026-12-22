@@ -1,0 +1,37 @@
+{
+  "itemId": "23e0357915d44e3c8a8533cb6d2b3810",
+  "sku": "pd3_mod_r880_barrel_comp",
+  "name": "MOD R880 Barrel Comp",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD R880 Barrel Comp"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T08:52:40.549Z",
+  "updatedAt": "2026-09-04T13:26:25.073Z"
+}

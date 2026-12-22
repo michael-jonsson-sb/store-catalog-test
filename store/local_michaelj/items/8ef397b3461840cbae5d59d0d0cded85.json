@@ -1,0 +1,44 @@
+{
+  "itemId": "8ef397b3461840cbae5d59d0d0cded85",
+  "sku": "pd3_steam_wpn_smg_atlantis",
+  "name": "Steam SMG Atlantis",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam SMG Atlantis"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1160000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1160000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-10-01T12:06:58.157Z",
+  "updatedAt": "2026-11-27T09:44:48.992Z"
+}

@@ -1,0 +1,41 @@
+{
+  "itemId": "02126605e93d4d1db77794cdf1967487",
+  "sku": "pd3_steam_cosmetics_weaponskin_arges_gatling",
+  "name": "Steam Western WeaponSkin Arges Gatling",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSkin",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Western WeaponSkin Arges Gatling"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 970000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 970000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-28T12:02:27.839Z",
+  "updatedAt": "2026-09-30T19:34:09.475Z"
+}

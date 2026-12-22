@@ -1,0 +1,40 @@
+{
+  "itemId": "3edd3195d27146e093b4d14cce8eed69",
+  "sku": "pd3_playstation_cosmetic_weapon_sticker_helmetpop",
+  "name": "Playstation Weapon Sticker HelmetPop",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "PlayStation",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Weapon Sticker HelmetPop"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-03-19T16:51:01.029Z",
+  "updatedAt": "2026-11-23T10:34:17.156Z"
+}

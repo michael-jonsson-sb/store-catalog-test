@@ -1,0 +1,39 @@
+{
+  "itemId": "c0cac8b73a5d4a98b5614d0830d51770",
+  "sku": "pd3_emotes_fingergun",
+  "name": "Emote Finger Gun",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Emote Finger Gun"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-05-04T11:55:56.552Z",
+        "discountPurchaseAt": "2026-05-04T11:55:56.552Z"
+      }
+    ]
+  },
+  "createdAt": "2026-05-04T11:55:56.402Z",
+  "updatedAt": "2026-08-12T08:17:11.159Z"
+}

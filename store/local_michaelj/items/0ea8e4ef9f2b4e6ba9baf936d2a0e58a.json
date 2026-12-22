@@ -1,0 +1,37 @@
+{
+  "itemId": "0ea8e4ef9f2b4e6ba9baf936d2a0e58a",
+  "sku": "pd3_mod_vf7s_barrel_cqc",
+  "name": "MOD VF7S Barrel CQC",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD VF7S Barrel CQC"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T08:37:58.178Z",
+  "updatedAt": "2026-09-04T13:26:24.971Z"
+}

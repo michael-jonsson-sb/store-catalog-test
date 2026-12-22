@@ -1,0 +1,44 @@
+{
+  "itemId": "244ccb8825524997b2be2ecda9339b6c",
+  "sku": "pd3_steam_mod_barrelext_torqued",
+  "name": "Steam MOD BarrelExt Torqued",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD BarrelExt Torqued"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 700000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 700000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 25
+  },
+  "createdAt": "2026-07-31T11:15:38.262Z",
+  "updatedAt": "2026-08-31T13:39:09.512Z"
+}

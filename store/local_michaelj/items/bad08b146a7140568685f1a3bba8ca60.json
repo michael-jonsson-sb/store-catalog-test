@@ -1,0 +1,36 @@
+{
+  "itemId": "bad08b146a7140568685f1a3bba8ca60",
+  "sku": "pd3_risk_bambi",
+  "name": "Risk Bambi",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Risk Bambi"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-11-20T14:42:09.686Z",
+        "discountPurchaseAt": "2026-11-20T14:42:09.686Z"
+      }
+    ]
+  },
+  "createdAt": "2026-11-20T14:42:09.731Z",
+  "updatedAt": "2026-11-20T14:45:36.32Z"
+}

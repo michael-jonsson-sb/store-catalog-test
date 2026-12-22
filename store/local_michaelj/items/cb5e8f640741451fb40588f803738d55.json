@@ -1,0 +1,46 @@
+{
+  "itemId": "cb5e8f640741451fb40588f803738d55",
+  "sku": "pd3_steam_heist_bust",
+  "name": "Heist Party Powder Steam",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "MarketDealVendor",
+    "ReportsTelemetry",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Party Powder Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-01-28T12:56:39.519Z",
+        "discountPurchaseAt": "2025-01-28T12:56:39.519Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "3679630"
+  },
+  "createdAt": "2025-01-28T12:56:39.393Z",
+  "updatedAt": "2026-05-07T09:22:28.346Z"
+}

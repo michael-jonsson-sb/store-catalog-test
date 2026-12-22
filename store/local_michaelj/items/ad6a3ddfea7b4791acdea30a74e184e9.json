@@ -1,0 +1,41 @@
+{
+  "itemId": "ad6a3ddfea7b4791acdea30a74e184e9",
+  "sku": "pd3_cosmetics_twitch_drops_07_weapon_charm_01",
+  "name": "Twitch Drops 07 Weapon Charm 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Twitch Drops 07 Weapon Charm 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2024-12-10T13:34:16.979Z",
+  "updatedAt": "2026-11-19T15:26:32.598Z"
+}

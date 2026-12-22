@@ -1,0 +1,43 @@
+{
+  "itemId": "1b6337bac90a46ef823cc8da40f8e28f",
+  "sku": "pd3_steam_wpn_ovk_saw",
+  "name": "Steam OVK SAW",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Overkill",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam OVK SAW"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 2400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 2400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 85
+  },
+  "createdAt": "2026-06-18T12:28:22.424Z",
+  "updatedAt": "2026-10-01T08:34:00.144Z"
+}

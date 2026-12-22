@@ -1,0 +1,37 @@
+{
+  "itemId": "e8b3cfd611a444c5b88445a7a37ac9c6",
+  "sku": "pd3_cosmetics_patch3_4_mask_04",
+  "name": "Patch3_4 Mask 04",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Patch3_4 Mask 04"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 300000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 300000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-11T12:57:55.243Z",
+  "updatedAt": "2026-11-19T15:03:58.887Z"
+}

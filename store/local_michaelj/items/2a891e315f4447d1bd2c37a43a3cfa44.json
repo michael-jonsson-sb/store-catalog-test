@@ -1,0 +1,38 @@
+{
+  "itemId": "2a891e315f4447d1bd2c37a43a3cfa44",
+  "sku": "pd3_cosmetics_questline006_mask_pattern_01",
+  "name": "Questline06 Mask Pattern 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible",
+    "Contract"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Questline06 Mask Pattern 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-06-22T09:58:36.593Z",
+  "updatedAt": "2026-11-27T09:44:48.864Z"
+}

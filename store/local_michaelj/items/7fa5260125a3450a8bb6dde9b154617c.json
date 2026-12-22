@@ -1,0 +1,57 @@
+{
+  "itemId": "7fa5260125a3450a8bb6dde9b154617c",
+  "sku": "pd3_steam_crimebond_nomad",
+  "name": "Steam Crimebond Nomad",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "f346fd19436d4ed1adc2b32bab7ad598",
+    "79cc905996454832a50b085ea880063f",
+    "0345ee16fe8d4e61a47d5daf7433e4e8",
+    "217f8600ff924481bc4c8ea82caa7101",
+    "7a8d6216ed934e3cbf442b1a826b1fb2",
+    "0dfbbbd311334617a0e0c708a306c587",
+    "b34d6e06b82542928618a3b5a0883868",
+    "fabbb0c4f6834ad7a8447e9e60074c80",
+    "02a027b703bd4d6896476660e4bf368e"
+  ],
+  "itemQty": {
+    "02a027b703bd4d6896476660e4bf368e": 1,
+    "0345ee16fe8d4e61a47d5daf7433e4e8": 1,
+    "0dfbbbd311334617a0e0c708a306c587": 1,
+    "217f8600ff924481bc4c8ea82caa7101": 1,
+    "79cc905996454832a50b085ea880063f": 1,
+    "7a8d6216ed934e3cbf442b1a826b1fb2": 1,
+    "b34d6e06b82542928618a3b5a0883868": 1,
+    "f346fd19436d4ed1adc2b32bab7ad598": 1,
+    "fabbb0c4f6834ad7a8447e9e60074c80": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Nomad Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-02T08:56:00.967Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-02T08:56:32.185Z",
+  "updatedAt": "2026-10-19T09:01:26.742Z"
+}

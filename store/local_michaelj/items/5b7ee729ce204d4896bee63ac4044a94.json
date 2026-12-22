@@ -1,0 +1,38 @@
+{
+  "itemId": "5b7ee729ce204d4896bee63ac4044a94",
+  "sku": "pd3_xbox_mod_thepunch_perk_fuchsia_vendor",
+  "name": "XBox MOD ThePunch Perk Fuchsia Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD ThePunch Perk Fuchsia Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-27T12:21:20.994Z",
+  "updatedAt": "2026-09-10T06:05:25.07Z"
+}

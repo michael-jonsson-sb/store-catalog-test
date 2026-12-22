@@ -1,0 +1,42 @@
+{
+  "itemId": "3974a27eceeb4df684610fbad438f740",
+  "sku": "pd3_xbox_heist_dema",
+  "name": "Heist DEMA Xbox",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "ReportingTelemetry",
+    "Xbox",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist DEMA Xbox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-10-23T11:39:34.39Z",
+        "discountPurchaseAt": "2025-10-23T11:39:34.39Z"
+      }
+    ]
+  },
+  "createdAt": "2025-10-23T11:39:41.52Z",
+  "updatedAt": "2026-05-07T09:22:29.529Z"
+}

@@ -1,0 +1,39 @@
+{
+  "itemId": "4c6d9703dfa04d21bc49a158cc055fc0",
+  "sku": "pd3_steam_mod_saw_barrel_silent_vendor",
+  "name": "Steam MOD SAW Barrel Silent Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD SAW Barrel Silent Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2026-08-27T12:23:10.782Z",
+  "updatedAt": "2026-10-01T08:34:00.288Z"
+}

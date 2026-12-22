@@ -1,0 +1,38 @@
+{
+  "itemId": "37189de2b1594c208dfc1d9ea44b967a",
+  "sku": "pd3_epic_cosmetics_suit_Construction_07_vendor",
+  "name": "Epic Construction Suit 07 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Construction Suit 07 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-25T11:23:18.97Z",
+  "updatedAt": "2026-09-01T13:44:30.534Z"
+}

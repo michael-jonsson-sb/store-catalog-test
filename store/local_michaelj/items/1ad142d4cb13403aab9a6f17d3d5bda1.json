@@ -1,0 +1,37 @@
+{
+  "itemId": "1ad142d4cb13403aab9a6f17d3d5bda1",
+  "sku": "pd3_preplanning_didi_4_consumer",
+  "name": "4 Didi Preplanning Asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "4 Didi Preplanning Asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 9,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 9,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:06.337Z",
+  "updatedAt": "2026-11-25T14:02:24.003Z"
+}

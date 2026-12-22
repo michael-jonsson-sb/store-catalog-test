@@ -1,0 +1,41 @@
+{
+  "itemId": "0dda4426a9b14e1f9bf46182744e9dee",
+  "sku": "pd3_steam_wpn_assaultrifle_chs3_vendor",
+  "name": "Steam AssaultRifle CHS3 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam AssaultRifle CHS3 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrl": "https://store.steampowered.com/app/2450697/PAYDAY_3_Houston_Breakout_Weapon_Pack/"
+  },
+  "createdAt": "2024-06-24T13:14:29.872Z",
+  "updatedAt": "2026-11-19T15:03:56.372Z"
+}

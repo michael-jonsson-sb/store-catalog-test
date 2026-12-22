@@ -1,0 +1,34 @@
+{
+  "itemId": "62bc2b010790440fbdadabe3eefa0931",
+  "sku": "pd3_cosmetic_mask_mould_wolf",
+  "name": "Wolf Mould",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Wolf Mould"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-02-10T14:59:11.181Z",
+  "updatedAt": "2026-11-27T09:44:49.31Z"
+}

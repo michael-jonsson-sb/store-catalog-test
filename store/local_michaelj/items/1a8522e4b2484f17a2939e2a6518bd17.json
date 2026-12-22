@@ -1,0 +1,40 @@
+{
+  "itemId": "1a8522e4b2484f17a2939e2a6518bd17",
+  "sku": "pd3_xbox_cosmetics_charm_pp03_01_vendor",
+  "name": "Xbox Star Weapon Charm Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Xbox Star Weapon Charm Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-28T12:37:39.407Z",
+        "discountPurchaseAt": "2024-08-28T12:37:39.407Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-28T12:37:38.166Z",
+  "updatedAt": "2024-09-25T12:20:25.79Z"
+}

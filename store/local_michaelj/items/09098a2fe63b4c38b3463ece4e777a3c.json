@@ -1,0 +1,39 @@
+{
+  "itemId": "09098a2fe63b4c38b3463ece4e777a3c",
+  "sku": "pd3_xbox_wpn_pistol_s40_partisan",
+  "name": "XBox Pistol S40 Partisan",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Pistol S40 Partisan"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 75000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 75000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-06-18T13:18:42.146Z",
+  "updatedAt": "2026-11-19T15:03:57.176Z"
+}

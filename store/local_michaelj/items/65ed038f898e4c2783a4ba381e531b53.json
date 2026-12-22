@@ -1,0 +1,39 @@
+{
+  "itemId": "65ed038f898e4c2783a4ba381e531b53",
+  "sku": "pd3_epic_cosmetic_weapon_sticker_dlc2",
+  "name": "Epic Weapon Sticker DLC2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Weapon Sticker DLC2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-02-14T16:54:34.668Z",
+  "updatedAt": "2026-11-19T12:56:44.158Z"
+}

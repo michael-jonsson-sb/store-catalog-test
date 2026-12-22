@@ -1,0 +1,41 @@
+{
+  "itemId": "c36afd55438e4cfabb2f90479ccdd052",
+  "sku": "pd3_steam_mod_sight_alphawolfscope",
+  "name": "Steam MOD Sight Alpha Wolf Scope",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD Sight Alpha Wolf Scope"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 760000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 760000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-14T13:53:31.856Z",
+  "updatedAt": "2026-11-04T13:01:07.536Z"
+}

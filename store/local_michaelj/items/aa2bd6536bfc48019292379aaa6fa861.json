@@ -1,0 +1,57 @@
+{
+  "itemId": "aa2bd6536bfc48019292379aaa6fa861",
+  "sku": "pd3_epic_crimebond_nomad",
+  "name": "Epic Crimebond Nomad",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "bde230e0a1c1409fadb97079dd9e731d",
+    "86404d3509f44c40ab497c15d6397f28",
+    "ad6390157a7546a18c9b538a197f94a3",
+    "60dbed34244e445ab57cc403d702a40c",
+    "d36b5c206c534884a608a523ce7055e7",
+    "e27a0261d486400bb3743f674883750b",
+    "ff4f977961314e9bb416b560ed502c91",
+    "2fb3f124b2b046ffbf1f14f969bfdeec",
+    "43bac1a2b48240a080717e71cab13bba"
+  ],
+  "itemQty": {
+    "2fb3f124b2b046ffbf1f14f969bfdeec": 1,
+    "43bac1a2b48240a080717e71cab13bba": 1,
+    "60dbed34244e445ab57cc403d702a40c": 1,
+    "86404d3509f44c40ab497c15d6397f28": 1,
+    "ad6390157a7546a18c9b538a197f94a3": 1,
+    "bde230e0a1c1409fadb97079dd9e731d": 1,
+    "d36b5c206c534884a608a523ce7055e7": 1,
+    "e27a0261d486400bb3743f674883750b": 1,
+    "ff4f977961314e9bb416b560ed502c91": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic Crimebond Nomad"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-11-02T14:03:00.502Z"
+      }
+    ]
+  },
+  "createdAt": "2026-11-02T14:03:31.127Z",
+  "updatedAt": "2026-11-02T14:03:41.65Z"
+}

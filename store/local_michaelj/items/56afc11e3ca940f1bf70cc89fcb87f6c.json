@@ -1,0 +1,41 @@
+{
+  "itemId": "56afc11e3ca940f1bf70cc89fcb87f6c",
+  "sku": "pd3_xbox_cosmetic_sticker_maverick",
+  "name": "XBox Sticker Maverick",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Sticker Maverick"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 240000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 240000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-13T13:14:31.523Z",
+  "updatedAt": "2026-11-19T12:56:43.66Z"
+}

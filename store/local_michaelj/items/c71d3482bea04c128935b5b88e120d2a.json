@@ -1,0 +1,37 @@
+{
+  "itemId": "c71d3482bea04c128935b5b88e120d2a",
+  "sku": "pd3_mod_KU-59_grip_tac",
+  "name": "MOD KU-59 Grip Tac",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD KU-59 Grip Tac"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T09:54:53.932Z",
+  "updatedAt": "2026-11-23T10:34:14.174Z"
+}

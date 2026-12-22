@@ -1,0 +1,38 @@
+{
+  "itemId": "5eb291667acd4b8d935f29fc48c0a6ef",
+  "sku": "pd3_xbox_cosmetics_weapon_charm_fool_01",
+  "name": "XBox Weapon Charm Fool  01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Weapon Charm Fool  01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-11-01T12:51:37.103Z",
+  "updatedAt": "2026-11-19T15:04:06.945Z"
+}

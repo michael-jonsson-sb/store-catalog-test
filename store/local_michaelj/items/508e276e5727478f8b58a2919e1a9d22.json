@@ -1,0 +1,44 @@
+{
+  "itemId": "508e276e5727478f8b58a2919e1a9d22",
+  "sku": "pd3_xbox_wpn_smg_atlantis",
+  "name": "XBox SMG Atlantis",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox SMG Atlantis"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1160000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1160000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-10-01T12:06:57.136Z",
+  "updatedAt": "2026-11-27T09:44:48.947Z"
+}

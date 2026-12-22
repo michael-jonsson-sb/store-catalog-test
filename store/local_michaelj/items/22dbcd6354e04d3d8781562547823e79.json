@@ -1,0 +1,40 @@
+{
+  "itemId": "22dbcd6354e04d3d8781562547823e79",
+  "sku": "pd3_xbox_cosmetics_gloves_Construction_02",
+  "name": "XBox Construction Gloves 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Construction Gloves 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 270000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 270000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-25T11:31:43.431Z",
+  "updatedAt": "2026-08-31T13:30:52.516Z"
+}

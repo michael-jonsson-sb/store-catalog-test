@@ -1,0 +1,39 @@
+{
+  "itemId": "073209dc80ff4552bc902e149082de16",
+  "sku": "pd3_epic_sticker_Egg_01",
+  "name": "Epic DLCPP0002 sticker Egg 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLCPP0002 sticker Egg 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:27:08.546Z",
+  "updatedAt": "2026-11-23T10:34:16.983Z"
+}

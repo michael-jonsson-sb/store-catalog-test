@@ -1,0 +1,49 @@
+{
+  "itemId": "24c938cd166b4ee5bd4c559c0810ebad",
+  "sku": "pd3_playstation_gold_edition_compensation_bundle",
+  "name": "Gold Edition Compensation Bundle PlayStation",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "2fe986fcb79840f7bb71bc2c398c1898",
+    "d8521d9e9ff84b2d8ca49403f4460a6c"
+  ],
+  "itemQty": {
+    "2fe986fcb79840f7bb71bc2c398c1898": 1,
+    "d8521d9e9ff84b2d8ca49403f4460a6c": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Gold Edition Compensation Bundle PlayStation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T11:11:40.629Z",
+        "discountPurchaseAt": "2024-06-10T11:11:40.629Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T11:11:40.206Z",
+  "updatedAt": "2026-06-02T08:17:08.844Z"
+}

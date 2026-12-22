@@ -1,0 +1,38 @@
+{
+  "itemId": "a841f218eafb4dc8a487e09249d12100",
+  "sku": "pd3_epic_cosmetics_mask_heist-bonus_02",
+  "name": "Epic heist-bonus Mask 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic heist-bonus Mask 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-20T13:29:02.704Z",
+  "updatedAt": "2026-11-19T15:04:02.086Z"
+}

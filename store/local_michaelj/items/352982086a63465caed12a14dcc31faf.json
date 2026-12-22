@@ -1,0 +1,40 @@
+{
+  "itemId": "352982086a63465caed12a14dcc31faf",
+  "sku": "pd3_epic_cosmetics_suit_nomad",
+  "name": "Epic Suit Nomad",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Suit Nomad"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 370000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 370000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-30T08:30:20.867Z",
+  "updatedAt": "2026-11-04T13:01:06.771Z"
+}

@@ -1,0 +1,41 @@
+{
+  "itemId": "fa2deae8742b4b48b704932dd4645046",
+  "sku": "pd3_cosmetic_mask_stpatch_05_twitch_drops_01",
+  "name": "Mask STPatch 05 Twitch Drops 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask STPatch 05 Twitch Drops 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 20
+  },
+  "createdAt": "2024-10-18T15:29:10.032Z",
+  "updatedAt": "2026-11-19T15:04:02.431Z"
+}

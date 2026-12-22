@@ -1,0 +1,38 @@
+{
+  "itemId": "c8bddb01027946abb5b2b9c4b42c79cb",
+  "sku": "pd3_cosmetic_levelup_reward_spct_graffiti_06",
+  "name": "SprayCan_DigitalGraffiti_06",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PaintVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "SprayCan_DigitalGraffiti_06"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-05-02T15:30:53.077Z",
+  "updatedAt": "2026-11-27T09:44:49.999Z"
+}

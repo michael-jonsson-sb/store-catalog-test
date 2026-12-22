@@ -1,0 +1,37 @@
+{
+  "itemId": "045d5f0300d34975b28dfdb7ca20ec0e",
+  "sku": "pd3_preplanning_fort_4_consumer",
+  "name": "4 Fort Preplanning Asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "4 Fort Preplanning Asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 2,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 2,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:06.976Z",
+  "updatedAt": "2026-11-25T14:37:14.926Z"
+}

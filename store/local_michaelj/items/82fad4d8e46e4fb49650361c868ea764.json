@@ -1,0 +1,38 @@
+{
+  "itemId": "82fad4d8e46e4fb49650361c868ea764",
+  "sku": "pd3_steam_wpn_assaultrifle_julius_vendor",
+  "name": "Steam AssaultRifle Julius Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam AssaultRifle Julius Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-04-02T08:09:21.179Z",
+  "updatedAt": "2026-11-19T15:03:56.466Z"
+}

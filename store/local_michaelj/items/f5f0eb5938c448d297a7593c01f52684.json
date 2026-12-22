@@ -1,0 +1,40 @@
+{
+  "itemId": "f5f0eb5938c448d297a7593c01f52684",
+  "sku": "pd3_steam_wpn_revolver_rapido",
+  "name": "Steam Rapido",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Rapido"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1260000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1260000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T20:51:49.493Z",
+  "updatedAt": "2026-09-30T19:34:09.173Z"
+}

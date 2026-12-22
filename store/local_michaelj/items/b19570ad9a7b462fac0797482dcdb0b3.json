@@ -1,0 +1,35 @@
+{
+  "itemId": "b19570ad9a7b462fac0797482dcdb0b3",
+  "sku": "pd3_slot_gloves_initial",
+  "name": "Gloves Inventory Slot",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Gloves Inventory Slot"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-07T09:20:10.693Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-07T09:20:10.729Z",
+  "updatedAt": "2024-09-25T12:20:02.802Z"
+}

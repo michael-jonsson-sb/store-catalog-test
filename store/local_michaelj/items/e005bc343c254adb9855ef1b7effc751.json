@@ -1,0 +1,49 @@
+{
+  "itemId": "e005bc343c254adb9855ef1b7effc751",
+  "sku": "pd3_bundle_test1",
+  "name": "Test Bundle 1",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "2ffc486c333348c298085b22c4712e5d",
+    "c8163c30542c49189bad79fc93f6f224",
+    "2776bcd2157342d08511b2755c46f8d4",
+    "87d0be7e55304e62b4993ea5de750671",
+    "9ca00d0869f54a31886c2bd909886a69"
+  ],
+  "itemQty": {
+    "2776bcd2157342d08511b2755c46f8d4": 2,
+    "2ffc486c333348c298085b22c4712e5d": 3,
+    "87d0be7e55304e62b4993ea5de750671": 1,
+    "9ca00d0869f54a31886c2bd909886a69": 1,
+    "c8163c30542c49189bad79fc93f6f224": 3
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Test Bundle 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-18T14:28:57.003Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-18T14:28:56.862Z",
+  "updatedAt": "2024-09-25T12:20:10.597Z"
+}

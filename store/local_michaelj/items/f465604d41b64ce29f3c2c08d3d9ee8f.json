@@ -1,0 +1,37 @@
+{
+  "itemId": "f465604d41b64ce29f3c2c08d3d9ee8f",
+  "sku": "pd3_preplanning_chus_1_consumer",
+  "name": "1 Chus Preplanning Asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets/ConsumingItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "1 Chus Preplanning Asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 9,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 9,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:03:47.612Z",
+  "updatedAt": "2026-11-25T14:02:23.501Z"
+}

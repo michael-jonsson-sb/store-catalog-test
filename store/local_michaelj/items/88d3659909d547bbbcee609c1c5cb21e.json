@@ -1,0 +1,38 @@
+{
+  "itemId": "88d3659909d547bbbcee609c1c5cb21e",
+  "sku": "pd3_preplanning_dema_1",
+  "name": "1 dema preplanning asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "1 dema preplanning asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 70000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 70000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-09-02T11:30:22.032Z"
+      }
+    ]
+  },
+  "createdAt": "2025-09-02T11:30:22.163Z",
+  "updatedAt": "2026-10-20T08:11:39.472Z"
+}

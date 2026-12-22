@@ -1,0 +1,38 @@
+{
+  "itemId": "e24b48b813fc47c28db401b6ca8907df",
+  "sku": "pd3_playstation_cosmetic_suit_PATCH3_4_02",
+  "name": "Playstation INVENTORY_PATCH3_4_SUIT_02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation INVENTORY_PATCH3_4_SUIT_02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-18T07:50:39.799Z",
+  "updatedAt": "2026-11-23T10:34:15.881Z"
+}

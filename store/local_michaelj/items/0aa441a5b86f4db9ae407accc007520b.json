@@ -1,0 +1,40 @@
+{
+  "itemId": "0aa441a5b86f4db9ae407accc007520b",
+  "sku": "pd3_steam_cosmetics_charm_pp03_01_vendor",
+  "name": "Steam Star Weapon Charm Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Star Weapon Charm Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-28T12:36:17.379Z",
+        "discountPurchaseAt": "2024-08-28T12:36:17.379Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-28T12:36:16.152Z",
+  "updatedAt": "2026-03-09T16:48:11.663Z"
+}

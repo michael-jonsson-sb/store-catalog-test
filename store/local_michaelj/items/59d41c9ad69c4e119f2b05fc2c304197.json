@@ -1,0 +1,40 @@
+{
+  "itemId": "59d41c9ad69c4e119f2b05fc2c304197",
+  "sku": "pd3_playstation_weapon_charm_Bacon_01",
+  "name": "Playstation DLCPP0002 weapon charm Bacon 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation DLCPP0002 weapon charm Bacon 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-15T08:51:11.742Z",
+        "discountPurchaseAt": "2024-05-15T08:51:11.742Z"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:51:08.113Z",
+  "updatedAt": "2026-05-12T12:45:29.399Z"
+}

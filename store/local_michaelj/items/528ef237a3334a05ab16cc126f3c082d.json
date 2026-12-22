@@ -1,0 +1,43 @@
+{
+  "itemId": "528ef237a3334a05ab16cc126f3c082d",
+  "sku": "pd3_xbox_cosmetics_suit_Construction_05",
+  "name": "XBox Construction Suit 05",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Construction Suit 05"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 270000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 270000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-08-25T11:23:07.463Z",
+  "updatedAt": "2026-08-31T13:51:00.195Z"
+}

@@ -1,0 +1,39 @@
+{
+  "itemId": "025a670a8ffc4345851e9531517871a9",
+  "sku": "pd3_playstation_cosmetics_weapon_sticker_dlc03_01",
+  "name": "Playstation DLC03 Weapon Sticker 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation DLC03 Weapon Sticker 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-09T08:11:27.359Z",
+  "updatedAt": "2026-11-19T12:56:43.751Z"
+}

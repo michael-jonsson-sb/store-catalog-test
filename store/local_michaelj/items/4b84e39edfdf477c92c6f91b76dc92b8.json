@@ -1,0 +1,44 @@
+{
+  "itemId": "4b84e39edfdf477c92c6f91b76dc92b8",
+  "sku": "pd3_xbox_cosmetic_weapon_pattern14",
+  "name": "XBox Weapon Pattern 14",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/WeaponPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Weapon Pattern 14"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 290000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 290000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-10-16T13:01:08.246Z",
+  "updatedAt": "2026-11-04T13:50:31.706Z"
+}

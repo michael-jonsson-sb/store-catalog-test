@@ -1,0 +1,40 @@
+{
+  "itemId": "a0686bc27f9e4c0bb3f4463a25f676c4",
+  "sku": "pd3_epic_gadgets_bolawrap",
+  "name": "Epic Bolawrap",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Tools",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Bolawrap"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 820000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 820000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T09:32:58.156Z",
+  "updatedAt": "2026-11-19T15:03:58.604Z"
+}

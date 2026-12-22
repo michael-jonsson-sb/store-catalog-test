@@ -1,0 +1,73 @@
+{
+  "itemId": "ac3e40298a394f20be5e2b58c7eb50e4",
+  "sku": "pd3_steam_dlc02_tailor_pack",
+  "name": "Steam DLC02 Tailor pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "c110d2deba4e49e8a736704d3d1dfeb0",
+    "eded28f88a254201b1f55de7a2cd10dc",
+    "3a8d636abad549868971565c8691b9eb",
+    "1eafebb0b65d4c649460a90262bcd3fe",
+    "e5ee7da8e25948e38dabbaea4203d8a7",
+    "a4f5a785f8cb44e180cb56d61094e63e",
+    "67e200a0d3694e09bf156e66e5e077be",
+    "ce37ccd285c74742990627588b4c7ae2",
+    "645100773a354327a2c15044bb60cbe7",
+    "0402d31000a04858a8a9ec0b2a924aa8",
+    "ad477ff2df844d68a152b738e62afc54",
+    "c369676ce93842ffafe9eac1d54abf5f"
+  ],
+  "itemQty": {
+    "0402d31000a04858a8a9ec0b2a924aa8": 1,
+    "1eafebb0b65d4c649460a90262bcd3fe": 1,
+    "3a8d636abad549868971565c8691b9eb": 1,
+    "645100773a354327a2c15044bb60cbe7": 1,
+    "67e200a0d3694e09bf156e66e5e077be": 1,
+    "a4f5a785f8cb44e180cb56d61094e63e": 1,
+    "ad477ff2df844d68a152b738e62afc54": 1,
+    "c110d2deba4e49e8a736704d3d1dfeb0": 1,
+    "c369676ce93842ffafe9eac1d54abf5f": 1,
+    "ce37ccd285c74742990627588b4c7ae2": 1,
+    "e5ee7da8e25948e38dabbaea4203d8a7": 1,
+    "eded28f88a254201b1f55de7a2cd10dc": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLC02 Tailor pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-03-06T14:02:19.464Z",
+        "discountPurchaseAt": "2024-03-06T14:02:19.464Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "2450695"
+  },
+  "createdAt": "2024-03-06T14:02:19.764Z",
+  "updatedAt": "2025-11-12T08:58:03.879Z"
+}

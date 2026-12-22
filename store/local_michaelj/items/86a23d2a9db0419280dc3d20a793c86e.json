@@ -1,0 +1,44 @@
+{
+  "itemId": "86a23d2a9db0419280dc3d20a793c86e",
+  "sku": "pd3_epic_skill_perk_relay_node",
+  "name": "Epic Skill Perk Relay Node",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Skills/Perk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlayerSkill",
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Skill Perk Relay Node"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 870000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 870000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 30
+  },
+  "createdAt": "2026-11-16T09:44:44.72Z",
+  "updatedAt": "2026-11-19T15:04:07.344Z"
+}

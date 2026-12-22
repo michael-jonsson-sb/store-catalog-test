@@ -1,0 +1,38 @@
+{
+  "itemId": "db78293dfc5046d9a6426da3afaee65d",
+  "sku": "pd3_steam_cosmetic_accessory_gloves_preorder",
+  "name": "Steam Gloves - Preorder",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Gloves - Preorder"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T13:04:52.918Z",
+  "updatedAt": "2026-11-23T10:34:16.858Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "66714e9cf5bc4130bd1e23a4b012073d",
+  "sku": "pd3_playstation_cosmetic_mask_premium_preorder",
+  "name": "Playstation Premium Mask - Preorder",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Premium Mask - Preorder"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T13:02:06.052Z",
+  "updatedAt": "2026-11-23T10:34:14.519Z"
+}

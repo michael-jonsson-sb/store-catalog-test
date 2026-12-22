@@ -1,0 +1,41 @@
+{
+  "itemId": "74313735d2ef44f9a7ea02184626689b",
+  "sku": "pd3_mould_Pig_01",
+  "name": "Twitch drops Mask mould Pig 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Twitch drops Mask mould Pig 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 20
+  },
+  "createdAt": "2024-05-24T12:20:12.202Z",
+  "updatedAt": "2026-11-19T15:04:02.507Z"
+}

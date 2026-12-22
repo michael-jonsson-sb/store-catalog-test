@@ -1,0 +1,40 @@
+{
+  "itemId": "2b107df5207746038fd5c8dc4c348a10",
+  "sku": "pd3_xbox_cosmetics_gloves_futuresoldier",
+  "name": "XBox Gloves FutureSoldier",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Gloves FutureSoldier"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 260000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 260000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-14T08:44:18.571Z",
+  "updatedAt": "2026-11-04T13:01:08.589Z"
+}

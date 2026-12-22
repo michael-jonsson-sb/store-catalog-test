@@ -1,0 +1,37 @@
+{
+  "itemId": "def93bb6649e4dcf86b6309b2dac7446",
+  "sku": "pd3_weaponmaterial_test_3",
+  "name": "WeaponMaterial Test 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "WeaponMaterial Test 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 80,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 80,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T13:53:42.58Z",
+  "updatedAt": "2024-09-25T12:20:01.871Z"
+}

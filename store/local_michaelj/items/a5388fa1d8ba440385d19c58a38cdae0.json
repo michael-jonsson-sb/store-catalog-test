@@ -1,0 +1,39 @@
+{
+  "itemId": "a5388fa1d8ba440385d19c58a38cdae0",
+  "sku": "pd3_xbox_wpn_preset_p4",
+  "name": "XBox Premium Preset 4",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "RenownVendor",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Premium Preset 4"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-06-04T15:49:53.02Z",
+  "updatedAt": "2026-11-27T09:44:49.149Z"
+}

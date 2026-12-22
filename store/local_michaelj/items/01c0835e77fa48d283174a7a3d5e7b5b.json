@@ -1,0 +1,41 @@
+{
+  "itemId": "01c0835e77fa48d283174a7a3d5e7b5b",
+  "sku": "pd3_epic_cosmetics_sticker_Construction_03",
+  "name": "Epic Construction Sticker 03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Construction Sticker 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 210000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 210000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-14T08:45:34.407Z",
+  "updatedAt": "2026-11-18T10:09:36.279Z"
+}

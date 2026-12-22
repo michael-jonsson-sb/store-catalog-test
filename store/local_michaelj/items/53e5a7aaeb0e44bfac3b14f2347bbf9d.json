@@ -1,0 +1,36 @@
+{
+  "itemId": "53e5a7aaeb0e44bfac3b14f2347bbf9d",
+  "sku": "pd3_slot_armor_initial",
+  "name": "Armor Inventory Slot",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Armor Inventory Slot"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-02-10T10:21:23.342Z",
+        "discountPurchaseAt": "2025-02-10T10:21:23.342Z"
+      }
+    ]
+  },
+  "createdAt": "2025-02-10T10:21:21.579Z",
+  "updatedAt": "2025-02-12T13:22:33.704Z"
+}

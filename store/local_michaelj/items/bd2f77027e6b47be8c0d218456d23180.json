@@ -1,0 +1,40 @@
+{
+  "itemId": "bd2f77027e6b47be8c0d218456d23180",
+  "sku": "pd3_epic_throwable_tomahawk",
+  "name": "Epic Tomahawk",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Throwables",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Tomahawk"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 920000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 920000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:09:05.639Z",
+  "updatedAt": "2026-09-30T19:34:09.687Z"
+}

@@ -1,0 +1,58 @@
+{
+  "itemId": "7ef062aea97b4215942640e37214c592",
+  "sku": "pd3_twitch_drops_bundle_02",
+  "name": "Twitch drops set 02",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "b31fe4ebe4b045a48bcde8c397b99e6c",
+    "fbd92bf6a0444d409f94710835fd233a",
+    "8efc979ab83041f69fd0569e27c706cc",
+    "ec2ba72cd3c04ada8b57722b4a8e2d01",
+    "869b6a48333c4947aa3848a42c90e6f1",
+    "b4d4c09c81ec490f95e705039773067c",
+    "a0d4319d1d1944329ee5adc4b5c66bad",
+    "1e577b7e2c0349efa2bdf7074d69bb4e",
+    "3cc52efe7aec499dad7879e065aab72c"
+  ],
+  "itemQty": {
+    "1e577b7e2c0349efa2bdf7074d69bb4e": 1,
+    "3cc52efe7aec499dad7879e065aab72c": 1,
+    "869b6a48333c4947aa3848a42c90e6f1": 1,
+    "8efc979ab83041f69fd0569e27c706cc": 1,
+    "a0d4319d1d1944329ee5adc4b5c66bad": 1,
+    "b31fe4ebe4b045a48bcde8c397b99e6c": 1,
+    "b4d4c09c81ec490f95e705039773067c": 1,
+    "ec2ba72cd3c04ada8b57722b4a8e2d01": 1,
+    "fbd92bf6a0444d409f94710835fd233a": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Twitch drops set 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-09T09:50:06.046Z",
+        "discountPurchaseAt": "2024-07-09T09:50:06.046Z"
+      }
+    ]
+  },
+  "createdAt": "2024-07-09T09:50:05.12Z",
+  "updatedAt": "2024-11-29T14:10:04.48Z"
+}

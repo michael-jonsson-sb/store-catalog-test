@@ -1,0 +1,43 @@
+{
+  "itemId": "c514b86d9c6849edb355c61d478697f9",
+  "sku": "pd3_steam_throwable_brick",
+  "name": "Steam Throwable Brick",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Throwables",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Throwable Brick"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 920000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 920000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 35
+  },
+  "createdAt": "2026-09-10T13:46:42.027Z",
+  "updatedAt": "2026-11-04T13:32:06.985Z"
+}

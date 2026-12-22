@@ -1,0 +1,38 @@
+{
+  "itemId": "93e64106ac1942328d3bfe5d96318ce1",
+  "sku": "pd3_xbox_cosmetic_mask_gunslinger_vendor",
+  "name": "XBox Mask Gunslinger Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Mask Gunslinger Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-22T10:09:37.597Z",
+  "updatedAt": "2026-10-01T11:19:15.848Z"
+}

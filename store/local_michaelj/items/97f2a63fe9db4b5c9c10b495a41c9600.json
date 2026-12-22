@@ -1,0 +1,37 @@
+{
+  "itemId": "97f2a63fe9db4b5c9c10b495a41c9600",
+  "sku": "pd3_cosmetics_mask_diamonds",
+  "name": "Mask Diamonds",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Challenge"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Diamonds"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-27T10:10:07.803Z",
+  "updatedAt": "2026-11-23T10:34:15.806Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "ed477be545ee4767a705ef8fde8b5cf5",
+  "sku": "pd3_coin_goldmedium0",
+  "name": "Gold Price Medium 0",
+  "itemType": "COINS",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 10,
+  "stackable": true,
+  "categoryPath": "/Coin",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PriceProgression0",
+    "GoldExchangeVendor"
+  ],
+  "maxCountPerUser": -1,
+  "targetCurrencyCode": "GOLD",
+  "localizations": {
+    "en-US": {
+      "title": "Gold Price Medium 0"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 90000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 90000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-12-20T09:51:15.072Z"
+      }
+    ]
+  },
+  "createdAt": "2022-12-20T09:51:15.277Z",
+  "updatedAt": "2026-11-27T08:18:17.338Z"
+}

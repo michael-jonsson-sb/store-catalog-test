@@ -1,0 +1,38 @@
+{
+  "itemId": "9114a02cb8824d3494a66cfcad221fed",
+  "sku": "pd3_steam_cosmetic_suit_PATCH3_4_03",
+  "name": "Steam INVENTORY_PATCH3_4_SUIT_03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam INVENTORY_PATCH3_4_SUIT_03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-18T07:52:15.47Z",
+  "updatedAt": "2026-11-23T10:34:16.035Z"
+}

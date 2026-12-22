@@ -1,0 +1,80 @@
+{
+  "itemId": "68930f24c4144a7ebbc0365a32f1e795",
+  "sku": "qa_dlc04_playstation",
+  "name": "QA - DLC04 Playstation",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "b33f3cdd8a5445d5b386efcaa311380d",
+    "891a0dd5d95b49eab71908cf18968a5b",
+    "548e977ae1df4d9eb25709c4108a0562",
+    "d66e3ae762ed4fcf820f642207741c6b",
+    "28a174b8ecbb44ae971f2a365aea075b",
+    "6f844e7394fe43eba6cdce43c619e733",
+    "ff2b140d73294504b6abd611f27ae501",
+    "41afdfebe33a47b7963da3015c6a12bc",
+    "83385b7526714586b2fa9fd7f9a160c5",
+    "edc7b645de2446a0981eb9f4f81ec604",
+    "37b79b1e686a47aca8517b2f62b3fd5e",
+    "93be056b2e4544ec8e90afcfc1a6683b",
+    "b61668a08d994ab3a35f951f4bedda52",
+    "75d66277d7184cf3a4d0afcf39372b9e",
+    "374fdc6e50f9489987fc57a7c9b10058",
+    "b7021ba731b34d529faacb018d3bcac6",
+    "8bf26d0f703a47c19c53ca14213c0571",
+    "84c0662b00c746fc89346c63e131f1f9"
+  ],
+  "itemQty": {
+    "28a174b8ecbb44ae971f2a365aea075b": 1,
+    "374fdc6e50f9489987fc57a7c9b10058": 1,
+    "37b79b1e686a47aca8517b2f62b3fd5e": 1,
+    "41afdfebe33a47b7963da3015c6a12bc": 1,
+    "548e977ae1df4d9eb25709c4108a0562": 1,
+    "6f844e7394fe43eba6cdce43c619e733": 1,
+    "75d66277d7184cf3a4d0afcf39372b9e": 1,
+    "83385b7526714586b2fa9fd7f9a160c5": 1,
+    "84c0662b00c746fc89346c63e131f1f9": 1,
+    "891a0dd5d95b49eab71908cf18968a5b": 1,
+    "8bf26d0f703a47c19c53ca14213c0571": 1,
+    "93be056b2e4544ec8e90afcfc1a6683b": 1,
+    "b33f3cdd8a5445d5b386efcaa311380d": 1,
+    "b61668a08d994ab3a35f951f4bedda52": 1,
+    "b7021ba731b34d529faacb018d3bcac6": 1,
+    "d66e3ae762ed4fcf820f642207741c6b": 1,
+    "edc7b645de2446a0981eb9f4f81ec604": 1,
+    "ff2b140d73294504b6abd611f27ae501": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "QA - DLC04 Playstation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-22T13:39:03.372Z",
+        "discountPurchaseAt": "2024-08-22T13:39:03.372Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-22T13:39:04.848Z",
+  "updatedAt": "2026-06-02T08:17:08.059Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "9f3e437cec374085ad8b64889c0020b4",
+  "sku": "pd3_mod_fik22_barrel_cqc",
+  "name": "MOD FIK22 Barrel CQC",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD FIK22 Barrel CQC"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-08T17:46:44.247Z",
+  "updatedAt": "2026-08-20T10:32:35.231Z"
+}

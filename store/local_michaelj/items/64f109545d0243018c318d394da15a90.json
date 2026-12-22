@@ -1,0 +1,43 @@
+{
+  "itemId": "64f109545d0243018c318d394da15a90",
+  "sku": "pd3_steam_cosmetic_suit_premiumsuit1",
+  "name": "Premium Suit 1 Steam",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumSuit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Compensation",
+    "Steam",
+    "Premium",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Suit 1 Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T09:28:33.583Z",
+        "discountPurchaseAt": "2024-06-10T09:28:33.583Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T09:28:33.457Z",
+  "updatedAt": "2026-05-29T13:10:43.307Z"
+}

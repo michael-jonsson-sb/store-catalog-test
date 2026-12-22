@@ -1,0 +1,59 @@
+{
+  "itemId": "461a2fb8977f41cea1e117e6e42bf96a",
+  "sku": "pd3_xbox_crimebond_kozak",
+  "name": "XBox Crimebond Kozak",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "0897018d358247bca9b2be4826742fd5",
+    "768379fbc9d048238db809b8739040ae",
+    "b1509033436646b4bb120faa995dfbea",
+    "4916cb914e514459b0920c564c8ab0d7",
+    "3e82a3b7cb634ebd8c3169a5c60fa4bc",
+    "f414aaeaf779448da3c5ef46443b22ff",
+    "4599c1b5d91a468a913d5b0ce834c153",
+    "da875dcffd7d41709211864cb18fcf48",
+    "dba53b151db64cd08a25aa20a2969c7f",
+    "938b0ece0c264ee2a99920435a2e8ab3"
+  ],
+  "itemQty": {
+    "0897018d358247bca9b2be4826742fd5": 1,
+    "3e82a3b7cb634ebd8c3169a5c60fa4bc": 1,
+    "4599c1b5d91a468a913d5b0ce834c153": 1,
+    "4916cb914e514459b0920c564c8ab0d7": 1,
+    "768379fbc9d048238db809b8739040ae": 1,
+    "938b0ece0c264ee2a99920435a2e8ab3": 1,
+    "b1509033436646b4bb120faa995dfbea": 1,
+    "da875dcffd7d41709211864cb18fcf48": 1,
+    "dba53b151db64cd08a25aa20a2969c7f": 1,
+    "f414aaeaf779448da3c5ef46443b22ff": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox Crimebond Kozak"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-11-02T13:50:00.408Z"
+      }
+    ]
+  },
+  "createdAt": "2026-11-02T13:50:57.887Z",
+  "updatedAt": "2026-11-02T13:51:20.417Z"
+}

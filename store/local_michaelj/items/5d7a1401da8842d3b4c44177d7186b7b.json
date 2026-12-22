@@ -1,0 +1,40 @@
+{
+  "itemId": "5d7a1401da8842d3b4c44177d7186b7b",
+  "sku": "pd3_xbox_placeable_support",
+  "name": "XBox Support Drone",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Placeable",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Support Drone"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 790000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 790000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T09:33:40.067Z",
+  "updatedAt": "2026-11-19T15:03:58.483Z"
+}

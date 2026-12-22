@@ -1,0 +1,52 @@
+{
+  "itemId": "05dbe465661e4f8e997c4487c6bd6c76",
+  "sku": "pd3_steam_dlcshiya_heist_pack",
+  "name": "Steam DLCshiya Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Secondrow",
+    "PlatformOnly",
+    "Steam",
+    "MarketDealVendor"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "bf764284fbce4eb99d9ed86e01c87f3d"
+  ],
+  "itemQty": {
+    "bf764284fbce4eb99d9ed86e01c87f3d": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLCshiya Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-08-07T13:55:40.986Z",
+        "discountPurchaseAt": "2025-08-07T13:55:40.986Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "3858460",
+    "FirstPlatformPurchaseUrl": "https://store.steampowered.com/app/3858460/PAYDAY_3_Delivery_Charge_Heist/"
+  },
+  "createdAt": "2025-08-07T13:55:40.902Z",
+  "updatedAt": "2025-12-04T10:21:59.991Z"
+}

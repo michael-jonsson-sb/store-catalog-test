@@ -1,0 +1,38 @@
+{
+  "itemId": "424560d24afc48e28b5a8f795e045f86",
+  "sku": "pd3_playstation_cosmetics_spraycan_Construction_01_vendor",
+  "name": "Playstation Construction Saw Marks SprayCan 01 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Construction Saw Marks SprayCan 01 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-25T12:55:58.749Z",
+  "updatedAt": "2026-09-08T13:26:58.346Z"
+}

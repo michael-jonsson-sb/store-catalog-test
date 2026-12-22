@@ -1,0 +1,40 @@
+{
+  "itemId": "91a2a64b84e04619acf8d73c04f74f23",
+  "sku": "pd3_xbox_throwable_tomahawk",
+  "name": "XBox Tomahawk",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Throwables",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Tomahawk"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 920000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 920000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:09:05.334Z",
+  "updatedAt": "2026-09-30T19:34:09.677Z"
+}

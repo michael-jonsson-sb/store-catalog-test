@@ -1,0 +1,67 @@
+{
+  "itemId": "c7e1723649ac4b9997545e7b2b43647a",
+  "sku": "pd3_epic_dlc03_weapon_pack",
+  "name": "Epic DLC03 Weapon pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "MarketDealVendor",
+    "ReportsTelemetry",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "837074df0937492cb544c697915b6249",
+    "1bfd923d58b54429b94b6a67efcccc75",
+    "92022ac14afa4069b4006bc0de8fc6f3",
+    "912059ac26914aa4bf0d2b8d61495cb4",
+    "6212b9264da84d23b1256fc1593b43fc",
+    "e936402df39d458d8855e5c01a1bc79b",
+    "b3de00e992f64241911d58683d6f8564",
+    "19ddf146aa5f4e669063cfee4ae9e674"
+  ],
+  "itemQty": {
+    "19ddf146aa5f4e669063cfee4ae9e674": 1,
+    "1bfd923d58b54429b94b6a67efcccc75": 1,
+    "6212b9264da84d23b1256fc1593b43fc": 1,
+    "837074df0937492cb544c697915b6249": 1,
+    "912059ac26914aa4bf0d2b8d61495cb4": 1,
+    "92022ac14afa4069b4006bc0de8fc6f3": 1,
+    "b3de00e992f64241911d58683d6f8564": 1,
+    "e936402df39d458d8855e5c01a1bc79b": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLC03 Weapon pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-01T12:19:41.497Z",
+        "discountPurchaseAt": "2024-07-01T12:19:41.497Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--houston-breakout-weapon-pack",
+    "FirstPartyProductId": "6ee3151062c340ec8694c6677e08d14f"
+  },
+  "createdAt": "2024-07-01T12:19:12.679Z",
+  "updatedAt": "2026-08-27T14:58:01.537Z"
+}

@@ -1,0 +1,41 @@
+{
+  "itemId": "31c8ebe8200948129c87f2f30ee82b41",
+  "sku": "pd3_steam_emotes_shush_vendor",
+  "name": "Steam Emote Shush vendor item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "CrimeBondDlcItem"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Emote Shush vendor item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-07-16T11:22:21.896Z",
+        "discountPurchaseAt": "2026-07-16T11:22:21.896Z"
+      }
+    ]
+  },
+  "createdAt": "2026-07-16T11:22:22.744Z",
+  "updatedAt": "2026-08-27T08:34:38.461Z"
+}

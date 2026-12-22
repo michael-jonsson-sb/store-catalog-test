@@ -1,0 +1,38 @@
+{
+  "itemId": "7b5547e6a09e4d9e834994354233e186",
+  "sku": "pd3_steam_cosmetics_pattern_Construction_02_vendor",
+  "name": "Steam Construction SawedOff Pattern 02 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Construction SawedOff Pattern 02 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-25T12:07:09.589Z",
+  "updatedAt": "2026-09-17T09:04:59.716Z"
+}

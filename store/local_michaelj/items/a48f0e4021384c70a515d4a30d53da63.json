@@ -1,0 +1,41 @@
+{
+  "itemId": "a48f0e4021384c70a515d4a30d53da63",
+  "sku": "pd3_preplanning_fort_4",
+  "name": "4 Fort Preplanning Asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PreplanningAsset",
+    "Inexhaustible",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "4 Fort Preplanning Asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-01-17T12:37:42.342Z",
+        "discountPurchaseAt": "2024-01-17T12:37:42.342Z"
+      }
+    ]
+  },
+  "createdAt": "2024-01-17T12:37:42.388Z",
+  "updatedAt": "2026-10-06T12:53:52.471Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "9a8b27bc293c405d89ca62197286ba55",
+  "sku": "pd3_cosmetics_gloves_patch3_5_01",
+  "name": "Patch3_5 Apocalypse Gloves 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Challenge"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Patch3_5 Apocalypse Gloves 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-05T08:36:20.374Z",
+  "updatedAt": "2026-11-26T08:51:53.014Z"
+}

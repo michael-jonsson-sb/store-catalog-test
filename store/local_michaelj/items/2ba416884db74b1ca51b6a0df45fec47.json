@@ -1,0 +1,41 @@
+{
+  "itemId": "2ba416884db74b1ca51b6a0df45fec47",
+  "sku": "pd3_xbox_mod_barrelext_waywardwrapsilencer",
+  "name": "XBox MOD BarrelExt WaywardWrapSilencer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD BarrelExt WaywardWrapSilencer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 680000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 680000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-30T13:14:02.704Z",
+  "updatedAt": "2026-11-04T13:01:07.29Z"
+}

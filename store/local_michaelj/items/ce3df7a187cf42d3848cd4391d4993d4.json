@@ -1,0 +1,59 @@
+{
+  "itemId": "ce3df7a187cf42d3848cd4391d4993d4",
+  "sku": "pd3_steam_crimebond_punk",
+  "name": "Steam Crimebond Punk",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "9096620d20b64cceba6f6153c5cdc313",
+    "894df7f8169b4394a724cc9faf325d07",
+    "4f0bcdc0db664f82a0dc5504d2c9db83",
+    "3d3521acd05d476e986d624f11322adc",
+    "adf6817f54f146cc80f467f424f9c8b3",
+    "8ab790e1670d4c67a678faaec0e3044e",
+    "0f33a21c465349998b1e6b62d0ef6f36",
+    "e4bdbfe6a52d4d7caf05b814a0f2ae1e",
+    "8d0455b8ceda476d93c70d87152e1c20",
+    "05771d0c2b7d441e90009c911e6c59fc"
+  ],
+  "itemQty": {
+    "05771d0c2b7d441e90009c911e6c59fc": 1,
+    "0f33a21c465349998b1e6b62d0ef6f36": 1,
+    "3d3521acd05d476e986d624f11322adc": 1,
+    "4f0bcdc0db664f82a0dc5504d2c9db83": 1,
+    "894df7f8169b4394a724cc9faf325d07": 1,
+    "8ab790e1670d4c67a678faaec0e3044e": 1,
+    "8d0455b8ceda476d93c70d87152e1c20": 1,
+    "9096620d20b64cceba6f6153c5cdc313": 1,
+    "adf6817f54f146cc80f467f424f9c8b3": 1,
+    "e4bdbfe6a52d4d7caf05b814a0f2ae1e": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Crimebond Punk"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-08-14T11:08:00.095Z"
+      }
+    ]
+  },
+  "createdAt": "2026-08-14T11:08:48.349Z",
+  "updatedAt": "2026-09-29T14:17:38.639Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "37f9ffbfbd4643118736bd4270a6c840",
+  "sku": "pd3_steam_mask_pattern_Prison_01",
+  "name": "Steam DLCPP0002 mask pattern Prison 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLCPP0002 mask pattern Prison 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-15T08:03:38.755Z",
+        "discountPurchaseAt": "2024-05-15T08:03:38.755Z"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:03:35.098Z",
+  "updatedAt": "2026-05-12T12:45:29.073Z"
+}

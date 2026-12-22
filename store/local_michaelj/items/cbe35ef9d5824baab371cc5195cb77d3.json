@@ -1,0 +1,38 @@
+{
+  "itemId": "cbe35ef9d5824baab371cc5195cb77d3",
+  "sku": "pd3_xbox_wpn_assaultrifle_chs3_vendor",
+  "name": "XBox AssaultRifle CHS3 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox AssaultRifle CHS3 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-06-24T13:17:02.081Z",
+  "updatedAt": "2026-11-19T15:03:56.35Z"
+}

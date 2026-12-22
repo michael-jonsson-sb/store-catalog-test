@@ -1,0 +1,40 @@
+{
+  "itemId": "521985abad114dd7a1913878bdd19884",
+  "sku": "pd3_xbox_cosmetic_emote_crackknuckles",
+  "name": "XBox Emote Crack Knuckles",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Emote Crack Knuckles"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 340000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 340000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-13T13:01:34.267Z",
+  "updatedAt": "2026-11-19T15:04:06.193Z"
+}

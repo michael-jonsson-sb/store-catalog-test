@@ -1,0 +1,43 @@
+{
+  "itemId": "ca56826f98e640c2a72f1d8b13c1468e",
+  "sku": "pd3_steam_cosmetics_charm_construction_cashgrab",
+  "name": "Steam Construction Charm Cash Grab",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Construction Charm Cash Grab"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 270000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 270000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-07-16T12:03:36.691Z",
+  "updatedAt": "2026-11-19T15:26:32.51Z"
+}

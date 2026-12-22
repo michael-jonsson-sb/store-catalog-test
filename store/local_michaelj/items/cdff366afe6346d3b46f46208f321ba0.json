@@ -1,0 +1,41 @@
+{
+  "itemId": "cdff366afe6346d3b46f46208f321ba0",
+  "sku": "pd3_steam_wpn_preset_fool_vendor",
+  "name": "Steam Fool Preset Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Fool Preset Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrl": "https://store.steampowered.com/app/3450550/PAYDAY_3_Jacket_Character_Pack/"
+  },
+  "createdAt": "2024-10-30T15:12:17.17Z",
+  "updatedAt": "2026-11-23T10:34:13.406Z"
+}

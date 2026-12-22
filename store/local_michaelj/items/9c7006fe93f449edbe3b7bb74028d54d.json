@@ -1,0 +1,42 @@
+{
+  "itemId": "9c7006fe93f449edbe3b7bb74028d54d",
+  "sku": "pd3_playstation_heist_dema",
+  "name": "Heist DEMA Playstation",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "ReportingTelemetry",
+    "Playstation",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist DEMA Playstation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-10-23T11:40:15.26Z",
+        "discountPurchaseAt": "2025-10-23T11:40:15.26Z"
+      }
+    ]
+  },
+  "createdAt": "2025-10-23T11:40:22.376Z",
+  "updatedAt": "2026-05-07T09:22:29.513Z"
+}

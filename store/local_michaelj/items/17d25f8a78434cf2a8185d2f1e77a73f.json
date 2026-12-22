@@ -1,0 +1,40 @@
+{
+  "itemId": "17d25f8a78434cf2a8185d2f1e77a73f",
+  "sku": "pd3_steam_mod_m606_perk_white_vendor",
+  "name": "Steam MOD M606 Perk White Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD M606 Perk White Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-08-26T11:41:22.035Z",
+        "discountPurchaseAt": "2026-08-26T11:41:22.035Z"
+      }
+    ]
+  },
+  "createdAt": "2026-08-26T11:41:21.755Z",
+  "updatedAt": "2026-09-10T06:05:20.17Z"
+}

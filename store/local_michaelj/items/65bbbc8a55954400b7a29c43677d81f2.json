@@ -1,0 +1,41 @@
+{
+  "itemId": "65bbbc8a55954400b7a29c43677d81f2",
+  "sku": "pd3_cosmetics_twitch_drops_07_mask_mould_01",
+  "name": "Twitch Drops 07 Mask Mould01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Twitch Drops 07 Mask Mould01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 20
+  },
+  "createdAt": "2024-12-10T13:39:47.541Z",
+  "updatedAt": "2026-11-19T15:04:02.463Z"
+}

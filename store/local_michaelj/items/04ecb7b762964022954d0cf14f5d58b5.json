@@ -1,0 +1,55 @@
+{
+  "itemId": "04ecb7b762964022954d0cf14f5d58b5",
+  "sku": "pd3_steam_crimebond_captor",
+  "name": "Steam Crimebond Captor",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "dce34104cb0243618ff3c75b92ff3cd0",
+    "082591dc8c774731b86d6f259a3ada14",
+    "ef8c506ee4c14739baeaeab570dc94e7",
+    "fc79d0e87e55436abc2761483a2f3c97",
+    "4fb053a0593946948b69dbc9048e6adf",
+    "b9b52e3eabfa4d3d88fb11e497d46813",
+    "d93328ac3d1a4ed99192fc84c0e16cc5",
+    "cc68c33406cf455a88f5058512995920"
+  ],
+  "itemQty": {
+    "082591dc8c774731b86d6f259a3ada14": 1,
+    "4fb053a0593946948b69dbc9048e6adf": 1,
+    "b9b52e3eabfa4d3d88fb11e497d46813": 1,
+    "cc68c33406cf455a88f5058512995920": 1,
+    "d93328ac3d1a4ed99192fc84c0e16cc5": 1,
+    "dce34104cb0243618ff3c75b92ff3cd0": 1,
+    "ef8c506ee4c14739baeaeab570dc94e7": 1,
+    "fc79d0e87e55436abc2761483a2f3c97": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Crimebond Captor"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-11-06T14:07:00.295Z"
+      }
+    ]
+  },
+  "createdAt": "2026-11-06T14:07:16.296Z",
+  "updatedAt": "2026-11-16T09:51:52.893Z"
+}

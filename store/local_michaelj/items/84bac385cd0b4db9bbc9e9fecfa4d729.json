@@ -1,0 +1,38 @@
+{
+  "itemId": "84bac385cd0b4db9bbc9e9fecfa4d729",
+  "sku": "pd3_playstation_cosmetic_emote_crackknuckles_vendor",
+  "name": "Playstation Emote Crack Knuckles Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Emote Crack Knuckles Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-13T13:01:35.03Z",
+  "updatedAt": "2026-11-13T13:02:49.663Z"
+}

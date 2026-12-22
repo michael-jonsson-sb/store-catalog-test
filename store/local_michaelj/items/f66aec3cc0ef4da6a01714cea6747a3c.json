@@ -1,0 +1,41 @@
+{
+  "itemId": "f66aec3cc0ef4da6a01714cea6747a3c",
+  "sku": "pd3_playstation_mod_sight_alphawolfscope",
+  "name": "Playstation MOD Sight Alpha Wolf Scope",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation MOD Sight Alpha Wolf Scope"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 760000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 760000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-14T13:53:30.703Z",
+  "updatedAt": "2026-11-04T13:01:07.479Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "e7e284474aee49ccb3fac3567dbeb67c",
+  "sku": "pd3_playstation_wpn_assaultrifle_rg5_vendor",
+  "name": "Playstation AssaultRifle RG5 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation AssaultRifle RG5 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-02-14T12:57:15.727Z",
+  "updatedAt": "2026-11-19T15:03:56.52Z"
+}

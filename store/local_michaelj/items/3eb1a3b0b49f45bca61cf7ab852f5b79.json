@@ -1,0 +1,40 @@
+{
+  "itemId": "3eb1a3b0b49f45bca61cf7ab852f5b79",
+  "sku": "pd3_playstation_cosmetics_gloves_nomad",
+  "name": "Playstation Gloves Nomad",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Gloves Nomad"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 210000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 210000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-30T08:30:58.895Z",
+  "updatedAt": "2026-11-04T13:01:08.371Z"
+}

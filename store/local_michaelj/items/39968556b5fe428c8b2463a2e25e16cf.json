@@ -1,0 +1,73 @@
+{
+  "itemId": "39968556b5fe428c8b2463a2e25e16cf",
+  "sku": "pd3_steam_dlc04_tailor_pack",
+  "name": "Steam DLC04 Tailor pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "350d645117604b19b43faeca8613d39c",
+    "5a554773d10c4dec9345ee1be2ee1fb7",
+    "a665ff1ebee542f2adf9bed692a96591",
+    "881bb47a1bd64b3ab475741658573c87",
+    "784119fdbfaa4bcd8741a1e51346badf",
+    "aab3deb72f054d0989602fba347cab2b",
+    "3de5f6d7d3864c06abc129da8e39b184",
+    "8e62f63499a548388c956a0a71361e5c",
+    "3e1307a7a4ec4129997108fc31796612",
+    "058c103fb1ee4b92ad30e7d58b5a7679",
+    "63dbec80dacf454eab3b7219add70820",
+    "3fdf7e73de09473b8ec5a45c8667d5ab"
+  ],
+  "itemQty": {
+    "058c103fb1ee4b92ad30e7d58b5a7679": 1,
+    "350d645117604b19b43faeca8613d39c": 1,
+    "3de5f6d7d3864c06abc129da8e39b184": 1,
+    "3e1307a7a4ec4129997108fc31796612": 1,
+    "3fdf7e73de09473b8ec5a45c8667d5ab": 1,
+    "5a554773d10c4dec9345ee1be2ee1fb7": 1,
+    "63dbec80dacf454eab3b7219add70820": 1,
+    "784119fdbfaa4bcd8741a1e51346badf": 1,
+    "881bb47a1bd64b3ab475741658573c87": 1,
+    "8e62f63499a548388c956a0a71361e5c": 1,
+    "a665ff1ebee542f2adf9bed692a96591": 1,
+    "aab3deb72f054d0989602fba347cab2b": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLC04 Tailor pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 123,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 123,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-07T19:35:54.505Z",
+        "discountPurchaseAt": "2024-08-07T19:35:54.505Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "3172010"
+  },
+  "createdAt": "2024-08-07T19:35:54.554Z",
+  "updatedAt": "2025-11-12T08:58:03.56Z"
+}

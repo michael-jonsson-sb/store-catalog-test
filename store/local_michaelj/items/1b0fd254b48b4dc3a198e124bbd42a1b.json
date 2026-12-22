@@ -1,0 +1,38 @@
+{
+  "itemId": "1b0fd254b48b4dc3a198e124bbd42a1b",
+  "sku": "pd3_playstation_wpn_shotgun_fsa12_vendor",
+  "name": "Playstation Shotgun FSA12 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Shotgun FSA12 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-09T13:26:02.656Z",
+  "updatedAt": "2026-11-23T10:34:13.707Z"
+}

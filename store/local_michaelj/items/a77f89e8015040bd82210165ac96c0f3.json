@@ -1,0 +1,84 @@
+{
+  "itemId": "a77f89e8015040bd82210165ac96c0f3",
+  "sku": "pd3_xbox_dlc04_complete_pack",
+  "name": "DLC04 Complete Pack Xbox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Xbox",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "15ed636e5f5c49518c220d8f22b89610",
+    "79cb1bd023fa4fa9bf246cd15d9759bf",
+    "936a2db980e74e5587b414ed6149d733",
+    "9a085fc26d454b10ba34aa00e92f2bad",
+    "ac24bfe027a74904bbea7ede35d9f9eb",
+    "cf328f0d026e4c74963058aa79748e25",
+    "3d05df53157d4106a2ae88b1d4c3c9f3",
+    "7f062b53afeb4c9d884a51b258d2791f",
+    "70990b22cb4d4091bf3b1532597e24ed",
+    "4386d637e5334653a9d70049869a4083",
+    "f335cc27f0d94597bf608f447e8c6e79",
+    "2a06251097cb41be8f5b0c44440d81f7",
+    "cd89682249384346b0dcce254bd52f7f",
+    "27cfe567d8274b439f143d601834a07e",
+    "dea62a84febf42988063831157e1d337",
+    "c5428014736c46798a8fe2a0fa67c931",
+    "e2ee8bfc74bb4ffab2845fdcb03d8de4",
+    "d9d5a9bbbb0a4f09979186dc94382777"
+  ],
+  "itemQty": {
+    "15ed636e5f5c49518c220d8f22b89610": 1,
+    "27cfe567d8274b439f143d601834a07e": 1,
+    "2a06251097cb41be8f5b0c44440d81f7": 1,
+    "3d05df53157d4106a2ae88b1d4c3c9f3": 1,
+    "4386d637e5334653a9d70049869a4083": 1,
+    "70990b22cb4d4091bf3b1532597e24ed": 1,
+    "79cb1bd023fa4fa9bf246cd15d9759bf": 1,
+    "7f062b53afeb4c9d884a51b258d2791f": 1,
+    "936a2db980e74e5587b414ed6149d733": 1,
+    "9a085fc26d454b10ba34aa00e92f2bad": 1,
+    "ac24bfe027a74904bbea7ede35d9f9eb": 1,
+    "c5428014736c46798a8fe2a0fa67c931": 1,
+    "cd89682249384346b0dcce254bd52f7f": 1,
+    "cf328f0d026e4c74963058aa79748e25": 1,
+    "d9d5a9bbbb0a4f09979186dc94382777": 1,
+    "dea62a84febf42988063831157e1d337": 1,
+    "e2ee8bfc74bb4ffab2845fdcb03d8de4": 1,
+    "f335cc27f0d94597bf608f447e8c6e79": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC04 Complete Pack Xbox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-01-20T10:27:17.11Z",
+        "discountPurchaseAt": "2026-01-20T10:27:17.11Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9N6ZQSLXTVD9"
+  },
+  "createdAt": "2026-01-20T10:27:17.017Z",
+  "updatedAt": "2026-06-02T08:17:07.922Z"
+}

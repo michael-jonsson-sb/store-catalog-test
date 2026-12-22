@@ -1,0 +1,41 @@
+{
+  "itemId": "57c4fe2bd8d649ec845adf72941e4c35",
+  "sku": "pd3_xbox_cosmetics_weaponskin_saw_libertine",
+  "name": "XBox Construction WeaponSkin SAW Libertine",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSkin",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Construction WeaponSkin SAW Libertine"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-16T12:57:56.295Z",
+  "updatedAt": "2026-08-31T13:30:51.762Z"
+}

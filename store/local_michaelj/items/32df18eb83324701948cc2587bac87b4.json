@@ -1,0 +1,40 @@
+{
+  "itemId": "32df18eb83324701948cc2587bac87b4",
+  "sku": "pd3_xbox_cosmetic_mask_regulator",
+  "name": "XBox Mask Regulator",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Mask Regulator"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 530000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 530000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-28T15:47:01.296Z",
+  "updatedAt": "2026-09-30T19:34:08.948Z"
+}

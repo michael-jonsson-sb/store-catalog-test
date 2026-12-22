@@ -1,0 +1,40 @@
+{
+  "itemId": "1bb72e24f8604361bd0d70368598fb79",
+  "sku": "pd3_epic_cosmetics_charm_pp03_01_vendor",
+  "name": "Epic Star Weapon Charm Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Star Weapon Charm Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-28T12:36:49.807Z",
+        "discountPurchaseAt": "2024-08-28T12:36:49.807Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-28T12:36:48.567Z",
+  "updatedAt": "2024-09-25T12:20:25.814Z"
+}

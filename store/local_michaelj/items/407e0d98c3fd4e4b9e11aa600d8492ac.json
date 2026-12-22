@@ -1,0 +1,43 @@
+{
+  "itemId": "407e0d98c3fd4e4b9e11aa600d8492ac",
+  "sku": "pd3_playstation_cosmetic_mask_gunslinger",
+  "name": "Playstation Mask Gunslinger",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Mask Gunslinger"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 530000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 530000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 20
+  },
+  "createdAt": "2026-09-22T10:09:35.508Z",
+  "updatedAt": "2026-10-01T08:42:14.182Z"
+}

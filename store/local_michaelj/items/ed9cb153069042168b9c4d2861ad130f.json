@@ -1,0 +1,39 @@
+{
+  "itemId": "ed9cb153069042168b9c4d2861ad130f",
+  "sku": "pd3_mod_perk_stalker",
+  "name": "MOD Perk Stalker",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Perk Stalker"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-07-16T11:12:40.459Z",
+        "discountPurchaseAt": "2026-07-16T11:12:40.459Z"
+      }
+    ]
+  },
+  "createdAt": "2026-07-16T11:12:39.732Z",
+  "updatedAt": "2026-07-16T11:23:12.308Z"
+}

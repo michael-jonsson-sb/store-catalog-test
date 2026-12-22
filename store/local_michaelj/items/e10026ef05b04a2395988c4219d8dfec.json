@@ -1,0 +1,44 @@
+{
+  "itemId": "e10026ef05b04a2395988c4219d8dfec",
+  "sku": "pd3_xbox_mod_barrelext_torqued",
+  "name": "XBox MOD BarrelExt Torqued",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD BarrelExt Torqued"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 700000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 700000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 25
+  },
+  "createdAt": "2026-07-31T11:15:37.837Z",
+  "updatedAt": "2026-08-31T13:39:09.539Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "68fd02d424f447ac8f4e680f44a7c09a",
+  "sku": "pd3_preplanning_cargodock_2_consumer",
+  "name": "Degradation Time Cargo Dock Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Degradation Time Cargo Dock Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 14,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 14,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:14.924Z",
+  "updatedAt": "2026-11-25T14:02:24.179Z"
+}

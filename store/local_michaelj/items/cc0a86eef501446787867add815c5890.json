@@ -1,0 +1,38 @@
+{
+  "itemId": "cc0a86eef501446787867add815c5890",
+  "sku": "pd3_playstation_mod_grip_revenant_vendor",
+  "name": "Playstation MOD Grip Revenant Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 0,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation MOD Grip Revenant Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T12:12:50.013Z",
+  "updatedAt": "2026-08-27T11:08:20.228Z"
+}

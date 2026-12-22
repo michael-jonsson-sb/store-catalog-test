@@ -1,0 +1,44 @@
+{
+  "itemId": "f50a751e76f44de69393a0e328cc3c08",
+  "sku": "pd3_playstation_mod_sight_waywardoptic",
+  "name": "Playstation MOD Sight WaywardOptic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation MOD Sight WaywardOptic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 840000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 840000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 30
+  },
+  "createdAt": "2026-09-30T13:14:07.129Z",
+  "updatedAt": "2026-11-04T13:32:07.079Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "8460ae65531f49408017d6f2c317af70",
+  "sku": "pd3_cosmetic_weapon_sticker_nebula2",
+  "name": "Weapon Sticker - Nebula 2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Sticker - Nebula 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-03-17T15:18:32.305Z",
+  "updatedAt": "2026-11-18T10:09:36.51Z"
+}

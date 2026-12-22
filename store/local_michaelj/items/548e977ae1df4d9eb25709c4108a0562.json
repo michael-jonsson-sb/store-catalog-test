@@ -1,0 +1,38 @@
+{
+  "itemId": "548e977ae1df4d9eb25709c4108a0562",
+  "sku": "pd3_playstation_cosmetics_gloves_dlc04_02",
+  "name": "Playstation Tailor Pack 04 Gloves 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Tailor Pack 04 Gloves 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T15:50:59.295Z",
+  "updatedAt": "2026-11-19T15:04:04.954Z"
+}

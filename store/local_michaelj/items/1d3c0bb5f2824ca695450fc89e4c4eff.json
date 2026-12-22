@@ -1,0 +1,59 @@
+{
+  "itemId": "1d3c0bb5f2824ca695450fc89e4c4eff",
+  "sku": "pd3_steam_crimebond_kozak",
+  "name": "Steam Crimebond Kozak",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "d64984decb7342a1aa6cb316e9eb96ce",
+    "e8e7856a9f8a4494a7f7e1fe40ca9562",
+    "772c6d11abde42f081857b7238f62920",
+    "9a2bf0775ed94829b066e8d8d65e3516",
+    "ef8bb5bed4414e6ca8bc5bd7f0f03755",
+    "288d063ebbfc4f3c8c2737bed10c880d",
+    "21b5daf8669743e280a8eb7a48f40d26",
+    "adab054029eb4942bc9daf9902b5135e",
+    "4e00f292aea44348b925cf86d84feb85",
+    "5148c4ed9e3842b38c3da9a390e4a415"
+  ],
+  "itemQty": {
+    "21b5daf8669743e280a8eb7a48f40d26": 1,
+    "288d063ebbfc4f3c8c2737bed10c880d": 1,
+    "4e00f292aea44348b925cf86d84feb85": 1,
+    "5148c4ed9e3842b38c3da9a390e4a415": 1,
+    "772c6d11abde42f081857b7238f62920": 1,
+    "9a2bf0775ed94829b066e8d8d65e3516": 1,
+    "adab054029eb4942bc9daf9902b5135e": 1,
+    "d64984decb7342a1aa6cb316e9eb96ce": 1,
+    "e8e7856a9f8a4494a7f7e1fe40ca9562": 1,
+    "ef8bb5bed4414e6ca8bc5bd7f0f03755": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Crimebond Kozak"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-02T08:58:00.358Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-02T08:58:27.601Z",
+  "updatedAt": "2026-10-19T09:01:26.818Z"
+}

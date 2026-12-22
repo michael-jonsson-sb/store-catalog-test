@@ -1,0 +1,38 @@
+{
+  "itemId": "f569d3eb80a84f9d9ab745d3baf84a23",
+  "sku": "pd3_wpn_preset_p10",
+  "name": "Premium Preset 10",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Preset 10"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200,
+        "currencyCode": "CRED",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-01-17T14:43:10.991Z"
+      }
+    ]
+  },
+  "createdAt": "2023-01-17T14:43:10.832Z",
+  "updatedAt": "2024-09-25T12:20:00.832Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "7d2711c7013242218e1d3281d3d91ea0",
+  "sku": "pd3_xbox_cosmetic_weapon_sticker_helmetpop",
+  "name": "XBox Weapon Sticker HelmetPop",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "Inexhaustible",
+    "XBox"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Weapon Sticker HelmetPop"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-03-19T16:49:28.323Z",
+  "updatedAt": "2026-11-23T10:34:17.166Z"
+}

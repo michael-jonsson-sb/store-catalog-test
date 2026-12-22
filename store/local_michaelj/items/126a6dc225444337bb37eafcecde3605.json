@@ -1,0 +1,37 @@
+{
+  "itemId": "126a6dc225444337bb37eafcecde3605",
+  "sku": "pd3_suit_material_metal",
+  "name": "Suit Material Metal",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "TailorVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit Material Metal"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 60,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 60,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-10-17T10:09:39.329Z",
+  "updatedAt": "2024-09-25T12:20:02.054Z"
+}

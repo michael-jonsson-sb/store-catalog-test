@@ -1,0 +1,41 @@
+{
+  "itemId": "d51d1ff9aa4a4fa59b63bff327b33b4f",
+  "sku": "pd3_steam_cosmetics_gloves_Construction_01_vendor",
+  "name": "Steam Construction Gloves 01 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Construction Gloves 01 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 50
+  },
+  "createdAt": "2026-08-25T11:31:39.639Z",
+  "updatedAt": "2026-08-27T12:28:49.816Z"
+}

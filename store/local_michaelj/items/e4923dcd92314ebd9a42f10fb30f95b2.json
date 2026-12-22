@@ -1,0 +1,100 @@
+{
+  "itemId": "e4923dcd92314ebd9a42f10fb30f95b2",
+  "sku": "pd3_steam_western_frost_bundle",
+  "name": "Western Bundle Frost Steam",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "2d4667039fff42768753ba2f8d119c6b",
+    "798e3520029e42e197a25a023da0bc16",
+    "619b6bb7f6c540758b8cc5cd0722730a",
+    "7b63366706d24a3384de34cb7a2d9986",
+    "9bcedc2fb95046dc82658f2ba1a3ba96",
+    "d903add8cd124b4998dbe5470e30a85f",
+    "eb50fe9cc27a4f18baf7ad03040ce440",
+    "a0ef27d96624419aae9ef9fd6f996c3b",
+    "538a294939e6454786a7f4e8eec849e1",
+    "18221ce52c294638ab31de11b20f848d",
+    "4bbf95ebffa3496e8432e72433bf4254",
+    "76c9e578eacf49e0bac1342c657c92e4",
+    "f388c5380ed44cfa924458b59c32267c",
+    "efe352812d504074a7968043ee435fa4",
+    "02d9d62756524cdca54161d225f8e625",
+    "2aa2157a0aa24b52857b4eb03182deec",
+    "ff2fa02ab5dd45039d135e03b0b35d35",
+    "07c46d0c51364c3f8679b2042fd79d76",
+    "f993ca5bf5294cfc847be1f49225e2df",
+    "323126bd70d44718879bde535245284c",
+    "14fed995ceae46dca51a9eb4b5c1a6a2",
+    "4d997882358246b787ea3473b3236b4e",
+    "ca5f885703b34d84a456463fc2ca2db6",
+    "132e4d2db21f44dfb8685328a21de7d5",
+    "0e5823b5714e47068cf1550f341a3ed5",
+    "8cb4740a25e34dc9a92757c6bfbdb397",
+    "a37e7e080a4e4fb48ff1db62a655de96"
+  ],
+  "itemQty": {
+    "02d9d62756524cdca54161d225f8e625": 1,
+    "07c46d0c51364c3f8679b2042fd79d76": 1,
+    "0e5823b5714e47068cf1550f341a3ed5": 1,
+    "132e4d2db21f44dfb8685328a21de7d5": 1,
+    "14fed995ceae46dca51a9eb4b5c1a6a2": 1,
+    "18221ce52c294638ab31de11b20f848d": 1,
+    "2aa2157a0aa24b52857b4eb03182deec": 1,
+    "2d4667039fff42768753ba2f8d119c6b": 1,
+    "323126bd70d44718879bde535245284c": 1,
+    "4bbf95ebffa3496e8432e72433bf4254": 1,
+    "4d997882358246b787ea3473b3236b4e": 1,
+    "538a294939e6454786a7f4e8eec849e1": 1,
+    "619b6bb7f6c540758b8cc5cd0722730a": 1,
+    "76c9e578eacf49e0bac1342c657c92e4": 1,
+    "798e3520029e42e197a25a023da0bc16": 1,
+    "7b63366706d24a3384de34cb7a2d9986": 1,
+    "8cb4740a25e34dc9a92757c6bfbdb397": 1,
+    "9bcedc2fb95046dc82658f2ba1a3ba96": 1,
+    "a0ef27d96624419aae9ef9fd6f996c3b": 1,
+    "a37e7e080a4e4fb48ff1db62a655de96": 1,
+    "ca5f885703b34d84a456463fc2ca2db6": 1,
+    "d903add8cd124b4998dbe5470e30a85f": 1,
+    "eb50fe9cc27a4f18baf7ad03040ce440": 1,
+    "efe352812d504074a7968043ee435fa4": 1,
+    "f388c5380ed44cfa924458b59c32267c": 1,
+    "f993ca5bf5294cfc847be1f49225e2df": 1,
+    "ff2fa02ab5dd45039d135e03b0b35d35": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Western Bundle Frost Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 696969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 696969,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:16:00.696Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "5367280"
+  },
+  "createdAt": "2026-10-01T09:16:43.142Z",
+  "updatedAt": "2026-11-05T13:23:44.181Z"
+}

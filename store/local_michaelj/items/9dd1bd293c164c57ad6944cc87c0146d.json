@@ -1,0 +1,103 @@
+{
+  "itemId": "9dd1bd293c164c57ad6944cc87c0146d",
+  "sku": "pd3_epic_ghostrecon_crimebond_nitro_bundle",
+  "name": "GhostRecon Crimebond Nitro Epic",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "bde230e0a1c1409fadb97079dd9e731d",
+    "86404d3509f44c40ab497c15d6397f28",
+    "ad6390157a7546a18c9b538a197f94a3",
+    "60dbed34244e445ab57cc403d702a40c",
+    "d36b5c206c534884a608a523ce7055e7",
+    "e27a0261d486400bb3743f674883750b",
+    "ff4f977961314e9bb416b560ed502c91",
+    "2fb3f124b2b046ffbf1f14f969bfdeec",
+    "43bac1a2b48240a080717e71cab13bba",
+    "004728a8e3bb40ec892675c9f0771066",
+    "aa619da7bf35487c8c9c2e42ec31ba28",
+    "6d9b2a5d6f5e4749b0c826456467a80a",
+    "f54d677d0df846c98c2f23c1296d483d",
+    "0a26751d57084adcb4ba6ebcd3a7b7d7",
+    "9d3bdae84c8e48779247b10eda85ed0e",
+    "43170518f7b9427c94d28ffe27423fad",
+    "1a6aa921fefb43edb1cdf9a5d149e35c",
+    "86ad1a0e4dbb4e0da66b8a23c56a6a1d",
+    "b480cfeed5444464bca9fc5844fb4d4f",
+    "b53aa381eb30427cafb6b3982b2e1f68",
+    "10a6da5f712a42a999e8f3cd41eb0d43",
+    "57e643cab9e143af90e1fc67bcd2fe99",
+    "da933c6ff3114ba2821d795973105a96",
+    "49ce197d0bcb424da0b37707935be16f",
+    "dbdb3367bf4e4149aa66aaa2fcdc7554",
+    "c06a6dcc0d504438b55420333f173958",
+    "88d3f1e07c614329899957f62f70a731",
+    "68699f897076415183edeada6b8c315f"
+  ],
+  "itemQty": {
+    "004728a8e3bb40ec892675c9f0771066": 1,
+    "0a26751d57084adcb4ba6ebcd3a7b7d7": 1,
+    "10a6da5f712a42a999e8f3cd41eb0d43": 1,
+    "1a6aa921fefb43edb1cdf9a5d149e35c": 1,
+    "2fb3f124b2b046ffbf1f14f969bfdeec": 1,
+    "43170518f7b9427c94d28ffe27423fad": 1,
+    "43bac1a2b48240a080717e71cab13bba": 1,
+    "49ce197d0bcb424da0b37707935be16f": 1,
+    "57e643cab9e143af90e1fc67bcd2fe99": 1,
+    "60dbed34244e445ab57cc403d702a40c": 1,
+    "68699f897076415183edeada6b8c315f": 1,
+    "6d9b2a5d6f5e4749b0c826456467a80a": 1,
+    "86404d3509f44c40ab497c15d6397f28": 1,
+    "86ad1a0e4dbb4e0da66b8a23c56a6a1d": 1,
+    "88d3f1e07c614329899957f62f70a731": 1,
+    "9d3bdae84c8e48779247b10eda85ed0e": 1,
+    "aa619da7bf35487c8c9c2e42ec31ba28": 1,
+    "ad6390157a7546a18c9b538a197f94a3": 1,
+    "b480cfeed5444464bca9fc5844fb4d4f": 1,
+    "b53aa381eb30427cafb6b3982b2e1f68": 1,
+    "bde230e0a1c1409fadb97079dd9e731d": 1,
+    "c06a6dcc0d504438b55420333f173958": 1,
+    "d36b5c206c534884a608a523ce7055e7": 1,
+    "da933c6ff3114ba2821d795973105a96": 1,
+    "dbdb3367bf4e4149aa66aaa2fcdc7554": 1,
+    "e27a0261d486400bb3743f674883750b": 1,
+    "f54d677d0df846c98c2f23c1296d483d": 1,
+    "ff4f977961314e9bb416b560ed502c91": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "GhostRecon Crimebond Nitro Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 696969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 696969,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:16:00.696Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3-payday-3-tom-clancys-ghost-recon-crimebond-3dfd26",
+    "FirstPartyProductId": "5c7fa0b568af4071b33b6889279ee0a6"
+  },
+  "createdAt": "2026-11-02T15:16:46.88Z",
+  "updatedAt": "2026-11-03T12:33:25.169Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "794fc2d9bfe340ebbcfab63dda99ff22",
+  "sku": "pd3_playstation_cosmetics_mask_heist-bonus_05",
+  "name": "Playstation heist-bonus Mask 05",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation heist-bonus Mask 05"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-20T13:29:09.993Z",
+  "updatedAt": "2026-11-19T15:04:02.199Z"
+}

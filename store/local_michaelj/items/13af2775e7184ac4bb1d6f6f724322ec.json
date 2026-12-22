@@ -1,0 +1,43 @@
+{
+  "itemId": "13af2775e7184ac4bb1d6f6f724322ec",
+  "sku": "pd3_playstation_overskill_the_punch",
+  "name": "Playstation Overskill The Punch",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Overkill",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Overskill The Punch"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrlSku": "https://store.steampowered.com/app/3172010/PAYDAY_3_Fear__Greed_Tailor_Pack/",
+    "VendorPermissionOverrideSku": "pd3_playstation_wpn_preset_fool_vendor"
+  },
+  "createdAt": "2024-11-11T08:38:44.838Z",
+  "updatedAt": "2026-11-19T15:03:56.892Z"
+}

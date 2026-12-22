@@ -1,0 +1,41 @@
+{
+  "itemId": "848148607dff45108f054523c25d5144",
+  "sku": "pd3_xbox_mod_sight_slimwaywardoptic",
+  "name": "XBox MOD Sight SlimWaywardOptic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD Sight SlimWaywardOptic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 630000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 630000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-13T12:37:53.859Z",
+  "updatedAt": "2026-11-04T13:01:07.434Z"
+}

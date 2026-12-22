@@ -1,0 +1,70 @@
+{
+  "itemId": "7c42da8eb7ec4262a5d9f59b67c199f9",
+  "sku": "pd3_stpatch_05_renown_pack_bundle",
+  "name": "STPatch 05 Renown pack Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "9c12f932495847949e5ec5e706c8d5b1",
+    "9a96971d9b714d7f9df8d719af2895e4",
+    "5d073a15160b4e76acfc929236b3c8b0",
+    "3f8bcff1fff348baba24646b7dccd1cc",
+    "af53ea4995544b6fb0b84116469601ee",
+    "f4d8195e56a049969d832049d3b5fef2",
+    "8e20f725ed104a569f483d9a13f46052",
+    "7ed9d4ce3da348e18acd8f88e4425f71",
+    "53570385b23f48fbb128b1472e19ceb7",
+    "41f2ea20522b4edf9fed676126b8fef0",
+    "6aa222a0b306412ba62fbb474dd64faa",
+    "40aff1628a1b41c7865949543c239d6c",
+    "57136a2cb877414d93326ab6fc7459f5",
+    "af0831bbd610481c8aba02a9cfc3a17a",
+    "dd839bce40f447b3987929d1adcdf5e5"
+  ],
+  "itemQty": {
+    "3f8bcff1fff348baba24646b7dccd1cc": 1,
+    "40aff1628a1b41c7865949543c239d6c": 1,
+    "41f2ea20522b4edf9fed676126b8fef0": 1,
+    "53570385b23f48fbb128b1472e19ceb7": 1,
+    "57136a2cb877414d93326ab6fc7459f5": 1,
+    "5d073a15160b4e76acfc929236b3c8b0": 1,
+    "6aa222a0b306412ba62fbb474dd64faa": 1,
+    "7ed9d4ce3da348e18acd8f88e4425f71": 1,
+    "8e20f725ed104a569f483d9a13f46052": 1,
+    "9a96971d9b714d7f9df8d719af2895e4": 1,
+    "9c12f932495847949e5ec5e706c8d5b1": 1,
+    "af0831bbd610481c8aba02a9cfc3a17a": 1,
+    "af53ea4995544b6fb0b84116469601ee": 1,
+    "dd839bce40f447b3987929d1adcdf5e5": 1,
+    "f4d8195e56a049969d832049d3b5fef2": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "STPatch 05 Renown pack Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-21T11:22:19.021Z",
+        "discountPurchaseAt": "2024-10-21T11:22:19.021Z"
+      }
+    ]
+  },
+  "createdAt": "2024-10-21T11:22:19.045Z",
+  "updatedAt": "2024-10-21T11:22:27.728Z"
+}

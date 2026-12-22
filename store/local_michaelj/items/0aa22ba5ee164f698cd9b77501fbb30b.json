@@ -1,0 +1,38 @@
+{
+  "itemId": "0aa22ba5ee164f698cd9b77501fbb30b",
+  "sku": "pd3_slot_overkill_variant",
+  "name": "Overkill Weapon Variant Slot",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Variant"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Overkill Weapon Variant Slot"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 300000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 300000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-08T12:51:31.195Z"
+      }
+    ]
+  },
+  "createdAt": "2026-04-08T12:51:38.67Z",
+  "updatedAt": "2026-05-08T08:07:02.47Z"
+}

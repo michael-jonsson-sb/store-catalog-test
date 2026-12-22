@@ -1,0 +1,34 @@
+{
+  "itemId": "869b6a48333c4947aa3848a42c90e6f1",
+  "sku": "pd3_cosmetics_mask_event_01",
+  "name": "Event Mask 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Event Mask 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-05T13:41:44.189Z",
+  "updatedAt": "2026-11-19T15:04:02.383Z"
+}

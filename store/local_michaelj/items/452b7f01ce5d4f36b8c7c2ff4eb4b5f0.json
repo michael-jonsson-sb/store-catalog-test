@@ -1,0 +1,37 @@
+{
+  "itemId": "452b7f01ce5d4f36b8c7c2ff4eb4b5f0",
+  "sku": "pd3_mod_justicar_grip_tac",
+  "name": "MOD Justicar Grip Gorge",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Justicar Grip Gorge"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T14:09:34.899Z",
+  "updatedAt": "2026-08-20T10:32:36.53Z"
+}

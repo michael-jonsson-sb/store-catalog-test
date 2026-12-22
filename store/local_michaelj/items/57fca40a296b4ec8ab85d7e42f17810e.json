@@ -1,0 +1,43 @@
+{
+  "itemId": "57fca40a296b4ec8ab85d7e42f17810e",
+  "sku": "pd3_epic_wpn_assaultrifle_chs3",
+  "name": "Epic AssaultRifle CHS3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic AssaultRifle CHS3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrl": "https://store.epicgames.com/en-US/p/payday-3--houston-breakout-weapon-pack"
+  },
+  "createdAt": "2024-06-24T13:07:35.046Z",
+  "updatedAt": "2026-11-19T15:03:56.314Z"
+}

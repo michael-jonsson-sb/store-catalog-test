@@ -1,0 +1,40 @@
+{
+  "itemId": "6fb7f60490b24943ba6237029f7f6fe9",
+  "sku": "pd3_coin_goldlarge5",
+  "name": "Gold Price Large 5",
+  "itemType": "COINS",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 10,
+  "stackable": true,
+  "categoryPath": "/Coin",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PriceProgression5",
+    "GoldExchangeVendor"
+  ],
+  "maxCountPerUser": -1,
+  "targetCurrencyCode": "GOLD",
+  "localizations": {
+    "en-US": {
+      "title": "Gold Price Large 5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1350000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1350000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-12-20T14:00:46.397Z"
+      }
+    ]
+  },
+  "createdAt": "2022-12-20T14:00:46.413Z",
+  "updatedAt": "2026-11-27T07:57:50.283Z"
+}

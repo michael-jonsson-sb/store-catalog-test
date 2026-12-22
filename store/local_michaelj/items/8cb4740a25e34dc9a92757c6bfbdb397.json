@@ -1,0 +1,38 @@
+{
+  "itemId": "8cb4740a25e34dc9a92757c6bfbdb397",
+  "sku": "pd3_steam_mod_barrelext_brutecompensator_vendor",
+  "name": "Steam MOD BarrelExt Brute Compensator Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD BarrelExt Brute Compensator Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-06T12:24:53.302Z",
+  "updatedAt": "2026-11-05T13:15:26.714Z"
+}

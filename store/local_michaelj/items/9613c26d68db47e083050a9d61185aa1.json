@@ -1,0 +1,37 @@
+{
+  "itemId": "9613c26d68db47e083050a9d61185aa1",
+  "sku": "pd3_preplanning_artgallery_4_consumer",
+  "name": "Helicopter Pilot Art Gallery Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Helicopter Pilot Art Gallery Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 8,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 8,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:18.007Z",
+  "updatedAt": "2026-11-25T14:02:24.261Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "a6250d4d1ee74a1fb11bc16cb5c14a64",
+  "sku": "pd3_steam_cosmetic_mask_dotd",
+  "name": "Steam Mask Dotd",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Mask Dotd"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 470000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 470000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-22T10:07:20.645Z",
+  "updatedAt": "2026-09-30T19:34:08.825Z"
+}

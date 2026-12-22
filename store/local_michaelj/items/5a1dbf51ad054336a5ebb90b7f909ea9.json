@@ -1,0 +1,36 @@
+{
+  "itemId": "5a1dbf51ad054336a5ebb90b7f909ea9",
+  "sku": "pd3_risk_ultra_fast_fashion",
+  "name": "RISK Ultra-fast fashion Tier 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Ultra-fast fashion Tier 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-15T16:57:57.209Z",
+        "discountPurchaseAt": "2026-10-15T16:57:57.209Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T16:57:57.31Z",
+  "updatedAt": "2026-11-12T08:18:25.725Z"
+}

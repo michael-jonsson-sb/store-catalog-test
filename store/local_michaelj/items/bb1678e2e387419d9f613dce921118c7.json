@@ -1,0 +1,41 @@
+{
+  "itemId": "bb1678e2e387419d9f613dce921118c7",
+  "sku": "pd3_slot_gloves2",
+  "name": "Gloves Inventory Slot: Price Progression 2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TailorVendor",
+    "PriceProgression2",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Gloves Inventory Slot: Price Progression 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-07T09:28:09.734Z",
+        "discountPurchaseAt": "2023-02-07T09:28:09.734Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-07T09:28:09.76Z",
+  "updatedAt": "2024-09-25T12:20:07.337Z"
+}

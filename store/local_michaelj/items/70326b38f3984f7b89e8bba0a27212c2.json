@@ -1,0 +1,43 @@
+{
+  "itemId": "70326b38f3984f7b89e8bba0a27212c2",
+  "sku": "pd3_steam_cosmetics_mask_captor",
+  "name": "Steam Mask Captor",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Mask Captor"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 470000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 470000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 20
+  },
+  "createdAt": "2026-11-12T04:24:28.124Z",
+  "updatedAt": "2026-11-19T15:04:02.589Z"
+}

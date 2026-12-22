@@ -1,0 +1,40 @@
+{
+  "itemId": "73bfa1534418452ebd05f694bf2a3ca3",
+  "sku": "pd3_epic_cosmetics_mask_CorazonMould",
+  "name": "Epic Corazon Mould Mask",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Corazon Mould Mask"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 450000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 450000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T10:04:10.319Z",
+  "updatedAt": "2026-11-19T15:04:02.62Z"
+}

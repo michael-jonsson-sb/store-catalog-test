@@ -1,0 +1,36 @@
+{
+  "itemId": "d1501565c6c14802a8c522399db820bb",
+  "sku": "pd3_risk_shrinkflation",
+  "name": "Risk Shrinkflation",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Risk Shrinkflation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-06T12:44:10.047Z",
+        "discountPurchaseAt": "2026-10-06T12:44:10.047Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-06T12:44:08.731Z",
+  "updatedAt": "2026-11-12T08:18:25.937Z"
+}

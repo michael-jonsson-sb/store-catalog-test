@@ -1,0 +1,41 @@
+{
+  "itemId": "bde0e7f1ebf84784a0489ea3d16ec1ab",
+  "sku": "pd3_preplanning_didi_1",
+  "name": "1 Didi Preplanning Asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PreplanningAsset",
+    "Inexhaustible",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "1 Didi Preplanning Asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-22T11:30:07.803Z",
+        "discountPurchaseAt": "2024-05-22T11:30:07.803Z"
+      }
+    ]
+  },
+  "createdAt": "2024-05-22T11:30:06.559Z",
+  "updatedAt": "2026-10-06T12:53:52.323Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "577aaaf2ad8c47cca94c279f0c01d8cb",
+  "sku": "pd3_mod_ku59_barrel_tradgrip",
+  "name": "MOD KU59 Barrel TradGrip",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD KU59 Barrel TradGrip"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T08:45:27.216Z",
+  "updatedAt": "2026-09-04T13:26:25.033Z"
+}

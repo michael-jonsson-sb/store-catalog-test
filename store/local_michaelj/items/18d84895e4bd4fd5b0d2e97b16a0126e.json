@@ -1,0 +1,42 @@
+{
+  "itemId": "18d84895e4bd4fd5b0d2e97b16a0126e",
+  "sku": "pd3_xbox_cosmetic_accessory_gloves_pd2promo",
+  "name": "PD2 XBox Promo Gloves",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "RarityRare",
+    "XBox",
+    "Premium"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD2 XBox Promo Gloves"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-09-06T06:17:29.636Z",
+        "discountPurchaseAt": "2023-09-06T06:17:29.636Z"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T06:17:25.856Z",
+  "updatedAt": "2026-04-21T13:37:55.163Z"
+}

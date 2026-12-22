@@ -1,0 +1,56 @@
+{
+  "itemId": "2c3c4a764e6043c8a14994486e064ffe",
+  "sku": "pd3_epic_character_bundle_star",
+  "name": "Epic Star Character Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Character",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "epic"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "b7d18eee96ca43fa9cacd436e68aef22",
+    "971dbc7392a847bf9a10adf6216bc8b4",
+    "2281b6edf54549c5bb2cf9d44e6822a1",
+    "f9c636678a464a55acc85c3677dc71f9"
+  ],
+  "itemQty": {
+    "2281b6edf54549c5bb2cf9d44e6822a1": 1,
+    "971dbc7392a847bf9a10adf6216bc8b4": 1,
+    "b7d18eee96ca43fa9cacd436e68aef22": 1,
+    "f9c636678a464a55acc85c3677dc71f9": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic Star Character Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 993,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 993,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-26T14:10:15.376Z",
+        "discountPurchaseAt": "2024-08-26T14:10:15.376Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--houston-character-pack",
+    "FirstPartyProductId": "3acf837eb09d436a9b9adc2067cbe069"
+  },
+  "createdAt": "2024-08-26T14:10:14.375Z",
+  "updatedAt": "2026-05-08T06:44:46.041Z"
+}

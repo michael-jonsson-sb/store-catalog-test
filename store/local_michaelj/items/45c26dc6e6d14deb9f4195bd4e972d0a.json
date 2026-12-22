@@ -1,0 +1,38 @@
+{
+  "itemId": "45c26dc6e6d14deb9f4195bd4e972d0a",
+  "sku": "pd3_cosmetic_suit_stpatch_05_teddy_moo_01",
+  "name": "Suit STPatch 05 Teddy Moo 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumSuit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TailorVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit STPatch 05 Teddy Moo 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-17T14:17:01.864Z"
+      }
+    ]
+  },
+  "createdAt": "2024-10-17T14:17:00.713Z",
+  "updatedAt": "2024-11-05T13:18:10.192Z"
+}

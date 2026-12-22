@@ -1,0 +1,40 @@
+{
+  "itemId": "d1928e5ee73a44a0a43e0d22ac19a817",
+  "sku": "pd3_steam_cosmetics_mask_futuresoldier",
+  "name": "Steam Mask FutureSoldier",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Mask FutureSoldier"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 420000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 420000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-14T08:43:13.618Z",
+  "updatedAt": "2026-11-04T13:01:08.33Z"
+}

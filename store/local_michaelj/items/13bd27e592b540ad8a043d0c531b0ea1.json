@@ -1,0 +1,43 @@
+{
+  "itemId": "13bd27e592b540ad8a043d0c531b0ea1",
+  "sku": "pd3_playstation_cosmetic_emote_watchingyou",
+  "name": "Playstation Emote Watching You",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Emote Watching You"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 340000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 340000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-10-19T08:54:10.568Z",
+  "updatedAt": "2026-11-04T13:52:07.039Z"
+}

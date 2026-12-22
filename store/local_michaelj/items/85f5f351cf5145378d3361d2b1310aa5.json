@@ -1,0 +1,84 @@
+{
+  "itemId": "85f5f351cf5145378d3361d2b1310aa5",
+  "sku": "pd3_xbox_dlc03_complete_pack",
+  "name": "DLC03 Complete Pack Xbox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Xbox",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "05aa7fc28c90489c80b266463a8c3572",
+    "e1517072e6f945dcbcc28b783d4a5dbd",
+    "6876407721044a73b8aa6bd6dcc395fc",
+    "491d7cca5f1045709d2aa64b10db35a3",
+    "93486abeaea343dc924b783367871453",
+    "8e885125762a43b6a89f43c266ac34dc",
+    "8b78f4f4f96042fba7efb1ae77f692ea",
+    "5241da44bb32467590700c3862037699",
+    "68a7b81ba54f42919021c3445e7514b1",
+    "f383012cffb44b8c8a6f568a8b4a2cd4",
+    "daa46a7c72c7415382485d8a27f86248",
+    "0c1dd7d6cc164b119f8806d89d4b4383",
+    "fa982fb8fdde49878666bbc9c9004859",
+    "7b12258d79fd4ff397072338f2330c9a",
+    "47a8bbc1729844f0809903c8d375422b",
+    "cbe35ef9d5824baab371cc5195cb77d3",
+    "d12658538dae49beb6f842720491bbe7",
+    "c962424434064d0baa4a55a5663d1da7"
+  ],
+  "itemQty": {
+    "05aa7fc28c90489c80b266463a8c3572": 1,
+    "0c1dd7d6cc164b119f8806d89d4b4383": 1,
+    "47a8bbc1729844f0809903c8d375422b": 1,
+    "491d7cca5f1045709d2aa64b10db35a3": 1,
+    "5241da44bb32467590700c3862037699": 1,
+    "6876407721044a73b8aa6bd6dcc395fc": 1,
+    "68a7b81ba54f42919021c3445e7514b1": 1,
+    "7b12258d79fd4ff397072338f2330c9a": 1,
+    "8b78f4f4f96042fba7efb1ae77f692ea": 1,
+    "8e885125762a43b6a89f43c266ac34dc": 1,
+    "93486abeaea343dc924b783367871453": 1,
+    "c962424434064d0baa4a55a5663d1da7": 1,
+    "cbe35ef9d5824baab371cc5195cb77d3": 1,
+    "d12658538dae49beb6f842720491bbe7": 1,
+    "daa46a7c72c7415382485d8a27f86248": 1,
+    "e1517072e6f945dcbcc28b783d4a5dbd": 1,
+    "f383012cffb44b8c8a6f568a8b4a2cd4": 1,
+    "fa982fb8fdde49878666bbc9c9004859": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC03 Complete Pack Xbox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-01-20T10:31:38.277Z",
+        "discountPurchaseAt": "2026-01-20T10:31:38.277Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9MZSTRJ5C2GG"
+  },
+  "createdAt": "2026-01-20T10:31:38.195Z",
+  "updatedAt": "2026-06-02T08:17:07.821Z"
+}

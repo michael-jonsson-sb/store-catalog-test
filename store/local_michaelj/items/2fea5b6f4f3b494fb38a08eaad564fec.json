@@ -1,0 +1,37 @@
+{
+  "itemId": "2fea5b6f4f3b494fb38a08eaad564fec",
+  "sku": "pd3_mod_bullkick500_grip_tac",
+  "name": "MOD Bullkick500 Grip Tac",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Bullkick500 Grip Tac"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-02-14T14:25:25.086Z",
+  "updatedAt": "2026-08-20T10:32:35.634Z"
+}

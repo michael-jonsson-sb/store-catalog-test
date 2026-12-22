@@ -1,0 +1,37 @@
+{
+  "itemId": "acdf79f413284eb5ad6168c1291a9794",
+  "sku": "pd3_cosmetic_mask_prebundled9",
+  "name": "Pre-Bundled Mask 9",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskPreconfig",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Pre-Bundled Mask 9"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 3000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 3000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-05-29T08:43:14.073Z",
+  "updatedAt": "2026-11-19T15:03:59.048Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "e2cf286814324f61a8d0408a00843d74",
+  "sku": "pd3_cosmetic_weapon_sticker_flag_011",
+  "name": "Weapon Sticker Flag 011",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Sticker Flag 011"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 30000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 30000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-04-30T09:42:14.346Z",
+  "updatedAt": "2026-11-18T10:09:36.797Z"
+}

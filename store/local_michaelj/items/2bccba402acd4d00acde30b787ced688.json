@@ -1,0 +1,37 @@
+{
+  "itemId": "2bccba402acd4d00acde30b787ced688",
+  "sku": "pd3_mod_bullkick500_mag_unfluted",
+  "name": "MOD Bullkick500 Mag Unfluted",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Mag",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Bullkick500 Mag Unfluted"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-02-14T14:27:01.113Z",
+  "updatedAt": "2026-08-20T10:32:35.673Z"
+}

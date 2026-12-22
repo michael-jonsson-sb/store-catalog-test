@@ -1,0 +1,44 @@
+{
+  "itemId": "4a0f6828b6c143d2974d64a6f1a71f67",
+  "sku": "pd3_epic_wpn_dual_grimshot",
+  "name": "Epic Dual Grimshot",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Dual Grimshot"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1450000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1450000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 55
+  },
+  "createdAt": "2026-09-17T15:33:36.319Z",
+  "updatedAt": "2026-10-01T11:38:46.954Z"
+}

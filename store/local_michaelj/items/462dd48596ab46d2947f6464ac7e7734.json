@@ -1,0 +1,38 @@
+{
+  "itemId": "462dd48596ab46d2947f6464ac7e7734",
+  "sku": "pd3_xbox_cosmetic_suit_PATCH3_4_02",
+  "name": "XBox INVENTORY_PATCH3_4_SUIT_02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox INVENTORY_PATCH3_4_SUIT_02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-03-18T07:49:08.441Z",
+  "updatedAt": "2026-11-23T10:34:15.894Z"
+}

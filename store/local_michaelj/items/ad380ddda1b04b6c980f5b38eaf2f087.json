@@ -1,0 +1,37 @@
+{
+  "itemId": "ad380ddda1b04b6c980f5b38eaf2f087",
+  "sku": "pd3_mod_gv50_barrel_forceventcut",
+  "name": "MOD GV50 Barrel ForceVentCut",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD GV50 Barrel ForceVentCut"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T13:17:48.666Z",
+  "updatedAt": "2026-08-20T10:32:36.211Z"
+}

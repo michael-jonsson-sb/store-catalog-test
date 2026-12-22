@@ -1,0 +1,38 @@
+{
+  "itemId": "33b7c85319704a8fa97feb4cc81e0b2e",
+  "sku": "pd3_steam_cosmetic_emote_letitsnow_vendor",
+  "name": "Steam Emote Let it Snow Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Emote Let it Snow Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-13T13:01:28.23Z",
+  "updatedAt": "2026-11-16T09:07:47.668Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "efec06b00c084504b9b479848fe44bc8",
+  "sku": "pd3_mod_tas12_stock_widenedbreach",
+  "name": "MOD TAS12 Stock WidenedBreach",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Stock",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD TAS12 Stock WidenedBreach"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T14:12:29.896Z",
+  "updatedAt": "2026-08-20T10:32:36.386Z"
+}

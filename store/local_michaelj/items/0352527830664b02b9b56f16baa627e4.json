@@ -1,0 +1,38 @@
+{
+  "itemId": "0352527830664b02b9b56f16baa627e4",
+  "sku": "pd3_slot_primary_variant",
+  "name": "Primary Weapon Variant Slot ",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Variant"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Primary Weapon Variant Slot "
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 225000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 225000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-03-31T16:41:37.089Z"
+      }
+    ]
+  },
+  "createdAt": "2026-03-31T16:41:38.694Z",
+  "updatedAt": "2026-05-08T08:07:02.517Z"
+}

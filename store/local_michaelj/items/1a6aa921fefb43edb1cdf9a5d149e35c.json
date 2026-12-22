@@ -1,0 +1,38 @@
+{
+  "itemId": "1a6aa921fefb43edb1cdf9a5d149e35c",
+  "sku": "pd3_epic_cosmetics_mask_futuresoldier_vendor",
+  "name": "Epic Mask FutureSoldier Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Mask FutureSoldier Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-14T08:43:14.385Z",
+  "updatedAt": "2026-11-02T15:36:36.049Z"
+}

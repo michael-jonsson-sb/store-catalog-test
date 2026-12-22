@@ -1,0 +1,38 @@
+{
+  "itemId": "4f48bda7d5a744d699c0f7e34d6eb618",
+  "sku": "pd3_steam_cosmetic_tailorpack_01_gloves_01",
+  "name": "Steam Tailor pack 01 gloves 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Tailor pack 01 gloves 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-15T13:17:20.968Z",
+  "updatedAt": "2026-11-23T10:34:16.561Z"
+}

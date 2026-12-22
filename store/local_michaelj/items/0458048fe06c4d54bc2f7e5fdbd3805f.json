@@ -1,0 +1,44 @@
+{
+  "itemId": "0458048fe06c4d54bc2f7e5fdbd3805f",
+  "sku": "pd3_xbox_cosmetic_mask_pattern_lemuerte",
+  "name": "XBox Mask Pattern Le Muerte",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Inexhaustible",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Mask Pattern Le Muerte"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 260000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 260000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2026-09-21T21:21:23.939Z",
+  "updatedAt": "2026-10-01T08:42:14.322Z"
+}

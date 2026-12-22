@@ -1,0 +1,38 @@
+{
+  "itemId": "f4d8195e56a049969d832049d3b5fef2",
+  "sku": "pd3_cosmetic_mask_pattern_renown_inkbot_01",
+  "name": "Mask Pattern Renown reward Inkblot 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Pattern Renown reward Inkblot 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-10-17T14:06:01.084Z",
+  "updatedAt": "2026-11-27T10:11:46.619Z"
+}

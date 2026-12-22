@@ -1,0 +1,36 @@
+{
+  "itemId": "2c146d9c431b4bbb971dd337d47f122c",
+  "sku": "pd3_character_pearl",
+  "name": "Character Pearl",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Character",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Character Pearl"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-03-27T14:23:15.018Z",
+        "discountPurchaseAt": "2023-03-27T14:23:15.018Z"
+      }
+    ]
+  },
+  "createdAt": "2023-03-27T14:23:14.146Z",
+  "updatedAt": "2024-09-25T12:20:03.585Z"
+}

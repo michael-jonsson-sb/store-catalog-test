@@ -1,0 +1,44 @@
+{
+  "itemId": "293d9e5364154153bc3181c7c8059028",
+  "sku": "pd3_epic_mod_sight_waywardoptic",
+  "name": "Epic MOD Sight WaywardOptic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic MOD Sight WaywardOptic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 840000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 840000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 30
+  },
+  "createdAt": "2026-09-30T13:14:07.878Z",
+  "updatedAt": "2026-11-04T13:32:07.05Z"
+}

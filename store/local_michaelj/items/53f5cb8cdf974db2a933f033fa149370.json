@@ -1,0 +1,38 @@
+{
+  "itemId": "53f5cb8cdf974db2a933f033fa149370",
+  "sku": "pd3_steam_cosmetics_sticker_Construction_02_vendor",
+  "name": "Steam Construction Sticker 02 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Construction Sticker 02 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-16T12:18:40.088Z",
+  "updatedAt": "2026-11-18T10:09:36.238Z"
+}

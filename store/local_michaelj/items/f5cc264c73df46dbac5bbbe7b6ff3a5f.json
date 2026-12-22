@@ -1,0 +1,37 @@
+{
+  "itemId": "f5cc264c73df46dbac5bbbe7b6ff3a5f",
+  "sku": "pd3_mod_pocket_verticalgrip_biofit",
+  "name": "MOD Pocket VerticalGrip Biofit",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/VerticalGrip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Pocket VerticalGrip Biofit"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-06-18T09:00:45.18Z",
+  "updatedAt": "2026-08-20T10:32:35.16Z"
+}

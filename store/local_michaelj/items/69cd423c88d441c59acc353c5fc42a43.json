@@ -1,0 +1,43 @@
+{
+  "itemId": "69cd423c88d441c59acc353c5fc42a43",
+  "sku": "pd3_steam_wpn_pistol_se5",
+  "name": "Steam Pistol SE5",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Pistol SE5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrl": "https://store.steampowered.com/app/3172010/PAYDAY_3_Fear__Greed_Tailor_Pack/"
+  },
+  "createdAt": "2024-07-25T11:46:25.02Z",
+  "updatedAt": "2026-11-19T15:03:57.241Z"
+}

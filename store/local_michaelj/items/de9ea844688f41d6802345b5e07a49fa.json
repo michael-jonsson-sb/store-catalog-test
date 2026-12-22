@@ -1,0 +1,38 @@
+{
+  "itemId": "de9ea844688f41d6802345b5e07a49fa",
+  "sku": "pd3_epic_cosmetics_weaponskin_het5_operator_vendor",
+  "name": "Epic CB4 WeaponSkin HET5 Operator Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic CB4 WeaponSkin HET5 Operator Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T11:59:17.578Z",
+  "updatedAt": "2026-11-12T11:59:43.233Z"
+}

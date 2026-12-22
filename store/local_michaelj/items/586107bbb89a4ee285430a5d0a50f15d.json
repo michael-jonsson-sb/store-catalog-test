@@ -1,0 +1,39 @@
+{
+  "itemId": "586107bbb89a4ee285430a5d0a50f15d",
+  "sku": "pd3_playstation_wpn_pistol_s40_partisan",
+  "name": "Playstation Pistol S40 Partisan",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Pistol S40 Partisan"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 75000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 75000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-06-18T13:17:41.224Z",
+  "updatedAt": "2026-11-19T15:03:57.166Z"
+}

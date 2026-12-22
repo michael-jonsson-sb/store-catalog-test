@@ -1,0 +1,36 @@
+{
+  "itemId": "2ce9e9c6bfe14d129f480555d59a4f4c",
+  "sku": "pd3_heist_pent_house",
+  "name": "Heist Pent House",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Pent House"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-02T12:25:06.126Z",
+        "discountPurchaseAt": "2023-11-02T12:25:06.126Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-02T12:25:05.743Z",
+  "updatedAt": "2024-09-25T12:20:17.541Z"
+}

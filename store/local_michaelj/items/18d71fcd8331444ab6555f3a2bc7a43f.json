@@ -1,0 +1,39 @@
+{
+  "itemId": "18d71fcd8331444ab6555f3a2bc7a43f",
+  "sku": "pd3_coin_goldsmall9",
+  "name": "Gold Price 9",
+  "itemType": "COINS",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Coin",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "GoldExchangeVendor",
+    "PriceProgression9"
+  ],
+  "maxCountPerUser": -1,
+  "targetCurrencyCode": "GOLD",
+  "localizations": {
+    "en-US": {
+      "title": "Gold Price 9"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 800000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 800000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-03T15:09:40.73Z",
+  "updatedAt": "2026-11-27T07:57:50.413Z"
+}

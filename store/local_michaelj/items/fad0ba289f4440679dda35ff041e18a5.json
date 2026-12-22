@@ -1,0 +1,37 @@
+{
+  "itemId": "fad0ba289f4440679dda35ff041e18a5",
+  "sku": "pd3_mod_tas12_grip_patternedfriction",
+  "name": "MOD TAS12 Grip PatternedFriction",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD TAS12 Grip PatternedFriction"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T14:11:08.233Z",
+  "updatedAt": "2026-08-20T10:32:36.375Z"
+}

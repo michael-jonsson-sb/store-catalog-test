@@ -1,0 +1,37 @@
+{
+  "itemId": "4512104c55ef41069e642a6f0ce41a69",
+  "sku": "pd3_mod_spm11_grip_embossed",
+  "name": "MOD SPM11 Grip Embossed",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD SPM11 Grip Embossed"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T11:48:05.637Z",
+  "updatedAt": "2026-09-04T13:26:25.433Z"
+}

@@ -1,0 +1,103 @@
+{
+  "itemId": "8ed6a2c9326e47cbb5a04dc1d92e80b0",
+  "sku": "pd3_playstation_western_frost_bundle",
+  "name": "Western Bundle Frost Playstation",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "3af000b60fbe4811ada2283c76850c9a",
+    "03a56020e574490d82ba6854659e325f",
+    "2e40ffa46df647058b355c3769f1c180",
+    "6eabb169332d4bcc95870d6ea2c14f0e",
+    "77189dad7ebd468ca1aa50209b0bb981",
+    "cef89e6ef7644b879de0101dafea3d8e",
+    "04f4fb915af344b1ab5f45f44ab1a55c",
+    "25709bcec9904f01b2773fbed3c2af87",
+    "202f4e7254ac4de3b9d082ce5d5081e1",
+    "13a9d42118314c978fd09f5e4f2fdf30",
+    "6773507c85b04caaab8ecd858a0c8f21",
+    "b5063f8b59fa4b7fb55b5296f68a80df",
+    "e3e88627168648acab0274a86bae67ed",
+    "79e404f6f7e04940859c1fd5f7ec27fb",
+    "0161a9ec7922456185a2884a2562019f",
+    "c4ad54c4fcbb4774a304266b59503b31",
+    "6d388860f07447e480484ee84e855ed0",
+    "90a711461d2d4ef0bf18bfd679edb1f4",
+    "98ee9f83eb1545b099a5db72e691aa2d",
+    "ad8eb1c262c94164ad37e923511e6444",
+    "6300eb2247ce4a64b9e9de80062905ab",
+    "33e2402c738243f5837b9d8ec069f774",
+    "efcff22d5a9e469c915579598b2a71c0",
+    "27b9af2dc7c54d7baf4d71602a676d2b",
+    "8ea5da718f774b049d97d36886fb3025",
+    "cfd34c7c7fc14fdaaba019ed1d238c08",
+    "9bdeebd06b03423295601026c96ef3d3"
+  ],
+  "itemQty": {
+    "0161a9ec7922456185a2884a2562019f": 1,
+    "03a56020e574490d82ba6854659e325f": 1,
+    "04f4fb915af344b1ab5f45f44ab1a55c": 1,
+    "13a9d42118314c978fd09f5e4f2fdf30": 1,
+    "202f4e7254ac4de3b9d082ce5d5081e1": 1,
+    "25709bcec9904f01b2773fbed3c2af87": 1,
+    "27b9af2dc7c54d7baf4d71602a676d2b": 1,
+    "2e40ffa46df647058b355c3769f1c180": 1,
+    "33e2402c738243f5837b9d8ec069f774": 1,
+    "3af000b60fbe4811ada2283c76850c9a": 1,
+    "6300eb2247ce4a64b9e9de80062905ab": 1,
+    "6773507c85b04caaab8ecd858a0c8f21": 1,
+    "6d388860f07447e480484ee84e855ed0": 1,
+    "6eabb169332d4bcc95870d6ea2c14f0e": 1,
+    "77189dad7ebd468ca1aa50209b0bb981": 1,
+    "79e404f6f7e04940859c1fd5f7ec27fb": 1,
+    "8ea5da718f774b049d97d36886fb3025": 1,
+    "90a711461d2d4ef0bf18bfd679edb1f4": 1,
+    "98ee9f83eb1545b099a5db72e691aa2d": 1,
+    "9bdeebd06b03423295601026c96ef3d3": 1,
+    "ad8eb1c262c94164ad37e923511e6444": 1,
+    "b5063f8b59fa4b7fb55b5296f68a80df": 1,
+    "c4ad54c4fcbb4774a304266b59503b31": 1,
+    "cef89e6ef7644b879de0101dafea3d8e": 1,
+    "cfd34c7c7fc14fdaaba019ed1d238c08": 1,
+    "e3e88627168648acab0274a86bae67ed": 1,
+    "efcff22d5a9e469c915579598b2a71c0": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Western Bundle Frost Playstation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 696969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 696969,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:16:00.696Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PAYDAY3CRIME02AS",
+    "FirstPartyProductId-EU": "PAYDAY3CRIME02EU",
+    "FirstPartyProductId-JP": "PAYDAY3CRIME02JP",
+    "FirstPartyProductId-US": "PAYDAY3CRIME02NA"
+  },
+  "createdAt": "2026-10-01T11:18:30.599Z",
+  "updatedAt": "2026-11-05T13:23:44.158Z"
+}

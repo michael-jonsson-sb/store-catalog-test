@@ -1,0 +1,38 @@
+{
+  "itemId": "f9a13e6c2a0f4e6d9251347bc63634c7",
+  "sku": "pd3_slot_primary_initial",
+  "name": "Primary Weapon Inventory Slot",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "ReportsTelemetry",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Primary Weapon Slot - Initial"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2021-10-01T13:52:34.536Z",
+  "updatedAt": "2026-06-02T08:17:08.828Z"
+}

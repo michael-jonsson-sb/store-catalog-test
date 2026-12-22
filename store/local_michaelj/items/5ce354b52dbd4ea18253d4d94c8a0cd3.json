@@ -1,0 +1,59 @@
+{
+  "itemId": "5ce354b52dbd4ea18253d4d94c8a0cd3",
+  "sku": "pd3_epic_crimebond_master_thief",
+  "name": "Epic Crimebond Master Thief",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "4a0be4d004e446768fa9dbc0b942282e",
+    "1bfaff7dc1c14631b21f20e90fa39704",
+    "6d03ac10844040dba0dfd873a2f23896",
+    "72909d5f0c3e43a9b321d7f52de0a356",
+    "1c25314c182b443baa8b1b9440c0a33d",
+    "87c2d9e22eee4d7d8841ea8ccdca40ca",
+    "c06cd6fc315346c0a123f82992bc61cc",
+    "fc03a09272724485b58a42e1d57a04a1",
+    "8c5016e0c89f4da8a9aaf4910267991c",
+    "8c8d782c1f9f4bcc90e298ed45f1b887"
+  ],
+  "itemQty": {
+    "1bfaff7dc1c14631b21f20e90fa39704": 1,
+    "1c25314c182b443baa8b1b9440c0a33d": 1,
+    "4a0be4d004e446768fa9dbc0b942282e": 1,
+    "6d03ac10844040dba0dfd873a2f23896": 1,
+    "72909d5f0c3e43a9b321d7f52de0a356": 1,
+    "87c2d9e22eee4d7d8841ea8ccdca40ca": 1,
+    "8c5016e0c89f4da8a9aaf4910267991c": 1,
+    "8c8d782c1f9f4bcc90e298ed45f1b887": 1,
+    "c06cd6fc315346c0a123f82992bc61cc": 1,
+    "fc03a09272724485b58a42e1d57a04a1": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic Crimebond Master Thief"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-01T13:24:00.694Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-01T13:25:08.401Z",
+  "updatedAt": "2026-09-29T14:14:52.524Z"
+}

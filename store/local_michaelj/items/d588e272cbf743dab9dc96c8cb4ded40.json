@@ -1,0 +1,36 @@
+{
+  "itemId": "d588e272cbf743dab9dc96c8cb4ded40",
+  "sku": "pd3_risk_shrinkflation_tier_3",
+  "name": "RISK Shrinkflation - Tier 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "RISK Shrinkflation - Tier 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-07T03:32:03.112Z",
+        "discountPurchaseAt": "2026-10-07T03:32:03.112Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-07T03:32:03.121Z",
+  "updatedAt": "2026-11-12T08:18:25.71Z"
+}

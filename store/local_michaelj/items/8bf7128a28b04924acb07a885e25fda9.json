@@ -1,0 +1,43 @@
+{
+  "itemId": "8bf7128a28b04924acb07a885e25fda9",
+  "sku": "pd3_steam_heist_fort",
+  "name": "Heist Fort Steam",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "ReportsTelemetry",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Fort Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-02T12:30:37.773Z",
+        "discountPurchaseAt": "2023-11-02T12:30:37.773Z"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2023-11-02T12:30:37.357Z",
+  "updatedAt": "2026-05-07T09:22:29.001Z"
+}

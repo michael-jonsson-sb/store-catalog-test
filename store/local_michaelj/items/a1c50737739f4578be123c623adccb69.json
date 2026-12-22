@@ -1,0 +1,40 @@
+{
+  "itemId": "a1c50737739f4578be123c623adccb69",
+  "sku": "pd3_playstation_mod_barrelext_silentkiller",
+  "name": "Playstation MOD BarrelExt SilentKiller",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "PlayStation",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 0,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation MOD BarrelExt SilentKiller"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T09:40:59.838Z",
+  "updatedAt": "2026-08-27T11:08:20.319Z"
+}

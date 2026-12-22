@@ -1,0 +1,36 @@
+{
+  "itemId": "5d7a4607146c474a82719857601df738",
+  "sku": "pd3_heist_station",
+  "name": "Heist Station",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Station"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-02T12:27:51.488Z",
+        "discountPurchaseAt": "2023-11-02T12:27:51.489Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-02T12:27:51.076Z",
+  "updatedAt": "2024-09-25T12:20:17.377Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "ac2ed906cb284a6aaaa8be9fef9eb573",
+  "sku": "pd3_mod_barrelext_beveledsilencer_low",
+  "name": "MOD BarrelExt BeveledSilencer Low",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD BarrelExt BeveledSilencer Low"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T13:33:15.136Z",
+  "updatedAt": "2026-08-20T10:32:36.722Z"
+}

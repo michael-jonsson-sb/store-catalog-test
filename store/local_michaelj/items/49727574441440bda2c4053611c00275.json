@@ -1,0 +1,37 @@
+{
+  "itemId": "49727574441440bda2c4053611c00275",
+  "sku": "pd3_cosmetics_mask_pdstore_12",
+  "name": "PD Store Long Face Mask 12",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD Store Long Face Mask 12"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 4000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 4000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-08-12T12:06:52.905Z",
+  "updatedAt": "2026-11-19T15:03:59.725Z"
+}

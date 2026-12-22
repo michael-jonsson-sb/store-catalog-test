@@ -1,0 +1,55 @@
+{
+  "itemId": "122d23128a3b4c2094960c69f1273962",
+  "sku": "pd3_steam_dlc01_edition_compensation_bundle",
+  "name": "DLC01 Compensation Bundle Steam",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "64f109545d0243018c318d394da15a90",
+    "7dcaa65ee8514726866f3abdfdbdb566",
+    "9b7b789b1ea248c48016993883ad48fa",
+    "140384fd9c774f3d90baadffcf9c2ce2",
+    "c953c68178be4407a702ce3bcf9de71e"
+  ],
+  "itemQty": {
+    "140384fd9c774f3d90baadffcf9c2ce2": 1,
+    "64f109545d0243018c318d394da15a90": 1,
+    "7dcaa65ee8514726866f3abdfdbdb566": 1,
+    "9b7b789b1ea248c48016993883ad48fa": 1,
+    "c953c68178be4407a702ce3bcf9de71e": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC01 Compensation Bundle Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T11:31:34.816Z",
+        "discountPurchaseAt": "2024-06-10T11:31:34.816Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T11:31:34.356Z",
+  "updatedAt": "2026-06-02T08:17:08.497Z"
+}

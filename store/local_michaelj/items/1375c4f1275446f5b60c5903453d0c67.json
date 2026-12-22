@@ -1,0 +1,36 @@
+{
+  "itemId": "1375c4f1275446f5b60c5903453d0c67",
+  "sku": "pd3_character_star",
+  "name": "Character Star",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Character",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Character Star"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-18T13:01:47.486Z",
+        "discountPurchaseAt": "2024-06-18T13:01:47.486Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-18T13:01:49.73Z",
+  "updatedAt": "2026-05-07T09:22:28.769Z"
+}

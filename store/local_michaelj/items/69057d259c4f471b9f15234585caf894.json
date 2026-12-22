@@ -1,0 +1,49 @@
+{
+  "itemId": "69057d259c4f471b9f15234585caf894",
+  "sku": "pd3_xbox_crimebond_saw",
+  "name": "XBox Crimebond Saw",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "12a958513acc46329a6ffacc9d170a17",
+    "0067236bec3a4ee5a54cbab00842f01b",
+    "aa72eeb508c44717ac59614fdc7b96b5",
+    "cfa2930d41f946e8af4f93844ad9bf30",
+    "0009fd658b5f4007ac901cbc8ec4b39d"
+  ],
+  "itemQty": {
+    "0009fd658b5f4007ac901cbc8ec4b39d": 1,
+    "0067236bec3a4ee5a54cbab00842f01b": 1,
+    "12a958513acc46329a6ffacc9d170a17": 1,
+    "aa72eeb508c44717ac59614fdc7b96b5": 1,
+    "cfa2930d41f946e8af4f93844ad9bf30": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox Crimebond Saw"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-01T12:51:00.538Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-01T12:52:28.129Z",
+  "updatedAt": "2026-09-01T12:59:56.42Z"
+}

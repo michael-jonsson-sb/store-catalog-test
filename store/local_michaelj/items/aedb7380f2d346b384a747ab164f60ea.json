@@ -1,0 +1,37 @@
+{
+  "itemId": "aedb7380f2d346b384a747ab164f60ea",
+  "sku": "pd3_mod_m7p_stock_bolstered",
+  "name": "MOD M7P Stock Bolstered",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Stock",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD M7P Stock Bolstered"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-06-27T10:56:42.108Z",
+  "updatedAt": "2026-08-20T10:32:35.849Z"
+}

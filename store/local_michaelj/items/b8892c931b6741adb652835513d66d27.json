@@ -1,0 +1,75 @@
+{
+  "itemId": "b8892c931b6741adb652835513d66d27",
+  "sku": "pd3_epic_dlc03_tailor_pack",
+  "name": "Epic DLC03 Tailor pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "MarketDealVendor",
+    "ReportsTelemetry",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "8a88c498235c4e9d804feaeae079779c",
+    "9348de95450d4c8cbce27b29a3fd78b8",
+    "e8669f758f4d48ebbd7c7262b5d7e59a",
+    "d4dca0b16e234b18b68546443e7353ca",
+    "9499c7252dc54d88bf73cfbef51b6713",
+    "fb7e9bfca5f749968351001816dbf2a4",
+    "4fdb70b9cd5b4348a9bf356d12e789f2",
+    "bb920e5109dd474883705069ff51e3a2",
+    "6f61beb0e2c641dea4f129dea6cf97b6",
+    "56462beddc2a40d192d092c2cc7b85a5",
+    "974a9c3aba2b46e39e0137036d0ff801",
+    "02dbc9e794a04b099882f18cf40f491b"
+  ],
+  "itemQty": {
+    "02dbc9e794a04b099882f18cf40f491b": 1,
+    "4fdb70b9cd5b4348a9bf356d12e789f2": 1,
+    "56462beddc2a40d192d092c2cc7b85a5": 1,
+    "6f61beb0e2c641dea4f129dea6cf97b6": 1,
+    "8a88c498235c4e9d804feaeae079779c": 1,
+    "9348de95450d4c8cbce27b29a3fd78b8": 1,
+    "9499c7252dc54d88bf73cfbef51b6713": 1,
+    "974a9c3aba2b46e39e0137036d0ff801": 1,
+    "bb920e5109dd474883705069ff51e3a2": 1,
+    "d4dca0b16e234b18b68546443e7353ca": 1,
+    "e8669f758f4d48ebbd7c7262b5d7e59a": 1,
+    "fb7e9bfca5f749968351001816dbf2a4": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLC03 Tailor pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-09T09:57:56.636Z",
+        "discountPurchaseAt": "2024-07-09T09:57:56.636Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--houston-breakout-tailor-pack",
+    "FirstPartyProductId": "c6924d3b485d486b886801d5e7cbe503"
+  },
+  "createdAt": "2024-07-09T09:57:55.693Z",
+  "updatedAt": "2026-05-08T06:44:46.098Z"
+}

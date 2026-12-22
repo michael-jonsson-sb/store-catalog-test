@@ -1,0 +1,38 @@
+{
+  "itemId": "bc505d77f7454ec78ab8c2d1d653c5df",
+  "sku": "pd3_playstation_wpn_smg_atlantis_vendor",
+  "name": "Playstation SMG Atlantis Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation SMG Atlantis Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-01T12:06:58.582Z",
+  "updatedAt": "2026-10-01T12:07:54.181Z"
+}

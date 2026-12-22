@@ -1,0 +1,49 @@
+{
+  "itemId": "c22b08fb70444661bc69de5e5a84c321",
+  "sku": "pd3_playstation_crimebond_saw",
+  "name": "Playstation Crimebond Saw",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "95990b2401ad484c988057828babb32d",
+    "0b6e2b4487f948599f7a0000bed5b19f",
+    "c6501b02754e40af98c49ebf1db4d4ae",
+    "ee500e85556a4be7b04fd5795ff4cd08",
+    "fe794489d2544c9ba62cbca8be0e3783"
+  ],
+  "itemQty": {
+    "0b6e2b4487f948599f7a0000bed5b19f": 1,
+    "95990b2401ad484c988057828babb32d": 1,
+    "c6501b02754e40af98c49ebf1db4d4ae": 1,
+    "ee500e85556a4be7b04fd5795ff4cd08": 1,
+    "fe794489d2544c9ba62cbca8be0e3783": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Saw Crimebond"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-01T12:59:00.495Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-01T12:59:47.555Z",
+  "updatedAt": "2026-09-30T17:53:44.035Z"
+}

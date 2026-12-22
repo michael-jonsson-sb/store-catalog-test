@@ -1,0 +1,37 @@
+{
+  "itemId": "a46d88ccc3df45698d2c8c3244085dc5",
+  "sku": "pd3_mod_castigo44_barrel_cqc",
+  "name": "MOD Castigo44 Barrel CQC",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Castigo44 Barrel CQC"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 200000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 200000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T09:15:50.445Z",
+  "updatedAt": "2026-09-04T13:26:25.183Z"
+}

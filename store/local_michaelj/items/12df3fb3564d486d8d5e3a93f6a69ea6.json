@@ -1,0 +1,39 @@
+{
+  "itemId": "12df3fb3564d486d8d5e3a93f6a69ea6",
+  "sku": "pd3_epic_wpn_pistol_s40_partisan",
+  "name": "Epic Pistol S40 Partisan",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Pistol S40 Partisan"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 75000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 75000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-06-18T13:19:40.28Z",
+  "updatedAt": "2026-11-19T15:03:57.187Z"
+}

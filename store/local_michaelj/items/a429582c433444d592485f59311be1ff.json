@@ -1,0 +1,42 @@
+{
+  "itemId": "a429582c433444d592485f59311be1ff",
+  "sku": "pd3_coin_paydaycredits",
+  "name": "PayDay Credits",
+  "itemType": "COINS",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Coin",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "GoldExchangeVendor",
+    "InitialItem"
+  ],
+  "features": [
+    "iap-sync-steam"
+  ],
+  "maxCountPerUser": -1,
+  "targetCurrencyCode": "CRED",
+  "localizations": {
+    "en-US": {
+      "title": "PayDay Credits"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-15T15:02:09.009Z",
+  "updatedAt": "2024-09-25T12:20:03.645Z"
+}

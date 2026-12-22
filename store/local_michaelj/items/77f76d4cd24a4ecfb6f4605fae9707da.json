@@ -1,0 +1,37 @@
+{
+  "itemId": "77f76d4cd24a4ecfb6f4605fae9707da",
+  "sku": "pd3_mod_r900s_stock_lightweight",
+  "name": "MOD R900S Stock Lightweight",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Stock",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD R900S Stock Lightweight"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T13:24:45.29Z",
+  "updatedAt": "2026-08-20T10:32:34.819Z"
+}

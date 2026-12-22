@@ -1,0 +1,38 @@
+{
+  "itemId": "c035f9fe01a74cc28670b24d41667895",
+  "sku": "pd3_playstation_skill_perk_the_good_stuff_vendor",
+  "name": "Playstation Skill Perk The Good Stuff Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Skill Perk The Good Stuff Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-16T09:44:52.891Z",
+  "updatedAt": "2026-11-16T09:45:11.192Z"
+}

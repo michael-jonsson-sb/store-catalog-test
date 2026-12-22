@@ -1,0 +1,41 @@
+{
+  "itemId": "94d9475ef8e34819938f78161b041db6",
+  "sku": "pd3_cosmetic_mask_premium_collectoredition",
+  "name": "Premium Mask - Collector's Edition",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Premium",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Mask - Collector's Edition"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-03-17T15:31:21.813Z",
+        "discountPurchaseAt": "2023-03-17T15:31:21.813Z"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2023-03-17T15:31:21.721Z",
+  "updatedAt": "2026-09-16T11:39:33.217Z"
+}

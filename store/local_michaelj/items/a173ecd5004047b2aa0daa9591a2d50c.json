@@ -1,0 +1,82 @@
+{
+  "itemId": "a173ecd5004047b2aa0daa9591a2d50c",
+  "sku": "PD3_playstation_silver_jp_edition",
+  "name": "PlayStation JP Silver Edition Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "547aaabe3d0748eebaf60c2509b2e900",
+    "32216b82c3514391861ef15d44b5b720",
+    "39764881f4ab45d990867b9489762601",
+    "e0b5290a1a324c80833298c957842c27",
+    "26e4197d36734ceb8bb7f258a150e6be",
+    "4521d85f32ef4d5aa4113be084d14bb5",
+    "e4bcf09f84f44b49b292e6b3d9359b46",
+    "e05d81149dba4099a01e221d31ded820",
+    "236feec3484d49d29a1ee6ce57712102",
+    "a907cb848cb24e3aa17939ff111df9b0",
+    "7e58527ed33e4afe83ce0ff8c314199d",
+    "d3ead41d8a58483e8ab1331c5f8d932a",
+    "c01c9fb0cfd143d2af8532427a2dd02d",
+    "27d6cef9783e4be5a32c89900cee0d19",
+    "a8da22c0b6384b818ff176c676061c96",
+    "1b0fd254b48b4dc3a198e124bbd42a1b",
+    "a95396bad74540e3b64dcd55cae41f3a",
+    "f9a13e6c2a0f4e6d9251347bc63634c7",
+    "7fb9929c1bad45529d7432dc1d60168c"
+  ],
+  "itemQty": {
+    "1b0fd254b48b4dc3a198e124bbd42a1b": 1,
+    "236feec3484d49d29a1ee6ce57712102": 1,
+    "26e4197d36734ceb8bb7f258a150e6be": 1,
+    "27d6cef9783e4be5a32c89900cee0d19": 1,
+    "32216b82c3514391861ef15d44b5b720": 1,
+    "39764881f4ab45d990867b9489762601": 1,
+    "4521d85f32ef4d5aa4113be084d14bb5": 1,
+    "547aaabe3d0748eebaf60c2509b2e900": 1,
+    "7e58527ed33e4afe83ce0ff8c314199d": 1,
+    "7fb9929c1bad45529d7432dc1d60168c": 1,
+    "a8da22c0b6384b818ff176c676061c96": 1,
+    "a907cb848cb24e3aa17939ff111df9b0": 1,
+    "a95396bad74540e3b64dcd55cae41f3a": 1,
+    "c01c9fb0cfd143d2af8532427a2dd02d": 1,
+    "d3ead41d8a58483e8ab1331c5f8d932a": 1,
+    "e05d81149dba4099a01e221d31ded820": 1,
+    "e0b5290a1a324c80833298c957842c27": 1,
+    "e4bcf09f84f44b49b292e6b3d9359b46": 1,
+    "f9a13e6c2a0f4e6d9251347bc63634c7": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "PlayStation JP Silver Edition Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-03-15T10:36:22.747Z",
+        "discountPurchaseAt": "2024-03-15T10:36:22.747Z"
+      }
+    ]
+  },
+  "createdAt": "2024-03-15T10:36:22.948Z",
+  "updatedAt": "2024-12-17T15:45:03.546Z"
+}

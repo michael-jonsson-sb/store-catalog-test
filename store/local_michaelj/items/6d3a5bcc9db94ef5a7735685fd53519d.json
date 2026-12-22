@@ -1,0 +1,38 @@
+{
+  "itemId": "6d3a5bcc9db94ef5a7735685fd53519d",
+  "sku": "pd3_xbox_cosmetic_tailorpack_01_suit_03",
+  "name": "XBox Tailor pack 01 suit 03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumSuit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Tailor pack 01 suit 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-15T13:48:47.772Z",
+  "updatedAt": "2026-11-23T10:34:16.371Z"
+}

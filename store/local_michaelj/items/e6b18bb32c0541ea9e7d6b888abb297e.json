@@ -1,0 +1,37 @@
+{
+  "itemId": "e6b18bb32c0541ea9e7d6b888abb297e",
+  "sku": "pd3_mod_se5_grip_strafedhandle",
+  "name": "MOD SE5 Grip StrafedHandle",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD SE5 Grip StrafedHandle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T13:47:24.112Z",
+  "updatedAt": "2026-08-20T10:32:36.283Z"
+}

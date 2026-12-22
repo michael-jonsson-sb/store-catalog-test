@@ -1,0 +1,44 @@
+{
+  "itemId": "91db6b8e1ed94f0ca416ab56349e6f7f",
+  "sku": "pd3_playstation_wpn_assaultrifle_pilum",
+  "name": "Playstation AssaultRifle Pilum",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation AssaultRifle Pilum"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1160000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1160000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-07-24T15:26:04.953Z",
+  "updatedAt": "2026-11-04T13:53:17Z"
+}

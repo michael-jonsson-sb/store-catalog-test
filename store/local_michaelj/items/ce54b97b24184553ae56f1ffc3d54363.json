@@ -1,0 +1,46 @@
+{
+  "itemId": "ce54b97b24184553ae56f1ffc3d54363",
+  "sku": "PD3_trifecta_lootbag",
+  "name": "Trifecta Lootbag Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "5b65aab6f6354c66aea0da248e9452d6",
+    "e8a13085ff9543cd9976c6e275197cbd",
+    "175b6b75241e42e4b023c4d4b1950e99"
+  ],
+  "itemQty": {
+    "175b6b75241e42e4b023c4d4b1950e99": 1,
+    "5b65aab6f6354c66aea0da248e9452d6": 1,
+    "e8a13085ff9543cd9976c6e275197cbd": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Trifecta Lootbag Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-05-31T09:54:18.063Z",
+        "discountPurchaseAt": "2023-05-31T09:54:18.063Z"
+      }
+    ]
+  },
+  "createdAt": "2023-05-31T09:54:20.858Z",
+  "updatedAt": "2026-05-07T09:22:29.078Z"
+}

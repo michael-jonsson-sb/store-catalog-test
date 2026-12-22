@@ -1,0 +1,37 @@
+{
+  "itemId": "f88fb0798186405388ce96c738967f39",
+  "sku": "pd3_cosmetics_questline03_weapon_sticker_02",
+  "name": "Questline03 Weapon Sticker 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Questline03 Weapon Sticker 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-01-30T12:56:20.879Z",
+  "updatedAt": "2026-11-23T10:34:17.315Z"
+}

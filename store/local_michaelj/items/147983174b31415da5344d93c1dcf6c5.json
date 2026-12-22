@@ -1,0 +1,44 @@
+{
+  "itemId": "147983174b31415da5344d93c1dcf6c5",
+  "sku": "pd3_xbox_wpn_dual_grimshot",
+  "name": "XBox Dual Grimshot",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Dual Grimshot"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1450000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1450000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 55
+  },
+  "createdAt": "2026-09-17T15:33:35.99Z",
+  "updatedAt": "2026-10-01T11:38:46.944Z"
+}

@@ -1,0 +1,45 @@
+{
+  "itemId": "d8cbc729bf674500aa62f5b8ca9408b7",
+  "sku": "pd3_steam_wpn_preset_westwood",
+  "name": "Steam Westwood Preset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Westwood Preset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-06-15T13:37:50.943Z",
+        "discountPurchaseAt": "2026-06-15T13:37:50.943Z"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-06-15T13:38:03.659Z",
+  "updatedAt": "2026-08-31T13:52:11.891Z"
+}

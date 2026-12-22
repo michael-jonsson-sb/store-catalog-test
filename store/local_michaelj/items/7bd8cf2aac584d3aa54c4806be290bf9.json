@@ -1,0 +1,37 @@
+{
+  "itemId": "7bd8cf2aac584d3aa54c4806be290bf9",
+  "sku": "pd3_mod_se5_grip_shockpanel",
+  "name": "MOD SE5 Grip ShockPanel",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD SE5 Grip ShockPanel"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T13:48:12.47Z",
+  "updatedAt": "2026-08-20T10:32:36.299Z"
+}

@@ -1,0 +1,42 @@
+{
+  "itemId": "995619ddfd7e42dfb895cc2326ac334f",
+  "sku": "pd3_playstation_cosmetic_suit_pd2promo",
+  "name": "PD2 PlayStation Promo Suit",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "RarityRare",
+    "Premium"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD2 PlayStation Promo Suit"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-09-06T06:32:59.669Z",
+        "discountPurchaseAt": "2023-09-06T06:32:59.669Z"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T06:32:55.888Z",
+  "updatedAt": "2026-04-21T13:37:55.315Z"
+}

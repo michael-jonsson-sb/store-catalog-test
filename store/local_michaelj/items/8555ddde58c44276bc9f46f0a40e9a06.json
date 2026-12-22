@@ -1,0 +1,52 @@
+{
+  "itemId": "8555ddde58c44276bc9f46f0a40e9a06",
+  "sku": "pd3_Motw_bundle2",
+  "name": "QA - MOTW bundle 2",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "1a4ce30ce2704d3fadb3f8c36f08ea31",
+    "2851d1316a9c4f0c8097a15bd581c9eb",
+    "49727574441440bda2c4053611c00275",
+    "851dd4fa5a134f0b9c07f4364176fa0a",
+    "6649fd2f9b244f3eb4e394b47a72dfaf",
+    "5afc6f37650b4458b495835057ec0d4d"
+  ],
+  "itemQty": {
+    "1a4ce30ce2704d3fadb3f8c36f08ea31": 1,
+    "2851d1316a9c4f0c8097a15bd581c9eb": 1,
+    "49727574441440bda2c4053611c00275": 1,
+    "5afc6f37650b4458b495835057ec0d4d": 1,
+    "6649fd2f9b244f3eb4e394b47a72dfaf": 1,
+    "851dd4fa5a134f0b9c07f4364176fa0a": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "QA - MOTW bundle 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-27T11:24:09.706Z",
+        "discountPurchaseAt": "2024-08-27T11:24:09.706Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-27T11:24:11.049Z",
+  "updatedAt": "2024-09-25T12:20:26.089Z"
+}

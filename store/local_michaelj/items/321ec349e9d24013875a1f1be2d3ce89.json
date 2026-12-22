@@ -1,0 +1,38 @@
+{
+  "itemId": "321ec349e9d24013875a1f1be2d3ce89",
+  "sku": "pd3_xbox_cosmetic_weapon_charm_dlc2",
+  "name": "XBox Weapon Charm DLC2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Weapon Charm DLC2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-02-14T16:41:45.239Z",
+  "updatedAt": "2026-11-19T15:04:06.871Z"
+}

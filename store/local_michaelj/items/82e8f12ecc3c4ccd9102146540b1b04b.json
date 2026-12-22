@@ -1,0 +1,41 @@
+{
+  "itemId": "82e8f12ecc3c4ccd9102146540b1b04b",
+  "sku": "pd3_steam_cosmetics_mask_fool_vendor",
+  "name": "Steam Fool Mask Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Mask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Fool Mask Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-11-01T09:23:58.588Z",
+        "discountPurchaseAt": "2024-11-01T09:23:58.588Z"
+      }
+    ]
+  },
+  "ext": {},
+  "createdAt": "2024-11-01T09:23:57.449Z",
+  "updatedAt": "2026-09-10T06:05:19.805Z"
+}

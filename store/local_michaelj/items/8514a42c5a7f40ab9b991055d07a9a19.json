@@ -1,0 +1,37 @@
+{
+  "itemId": "8514a42c5a7f40ab9b991055d07a9a19",
+  "sku": "pd3_preplanning_shiya_4_consumer",
+  "name": "4 shiya preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "4 shiya preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 3,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 3,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:09.958Z",
+  "updatedAt": "2026-11-25T14:37:14.959Z"
+}

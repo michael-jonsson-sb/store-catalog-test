@@ -1,0 +1,37 @@
+{
+  "itemId": "9bb36c620fe7426093aa580797c9de5e",
+  "sku": "pd3_preplanning_jewelrystore_1_consumer",
+  "name": "Manager Cake Jewelry Store Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Manager Cake Jewelry Store Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 8,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 8,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:21.806Z",
+  "updatedAt": "2026-11-25T14:02:24.331Z"
+}

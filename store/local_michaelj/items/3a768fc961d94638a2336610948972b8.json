@@ -1,0 +1,34 @@
+{
+  "itemId": "3a768fc961d94638a2336610948972b8",
+  "sku": "pd3_cosmetics_questline03_weapon_charm_01",
+  "name": "Questline03 Weapon Charm01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Questline03 Weapon Charm01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-01-19T13:44:53.255Z",
+  "updatedAt": "2026-11-19T15:04:07.241Z"
+}

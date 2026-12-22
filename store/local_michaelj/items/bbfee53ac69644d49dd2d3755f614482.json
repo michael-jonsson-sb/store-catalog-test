@@ -1,0 +1,39 @@
+{
+  "itemId": "bbfee53ac69644d49dd2d3755f614482",
+  "sku": "pd3_mod_perk_perk1",
+  "name": "MOD Mamba Perk1 TEST",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Mamba Perk1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-03-12T12:49:26.559Z",
+        "discountPurchaseAt": "2026-03-12T12:49:26.559Z"
+      }
+    ]
+  },
+  "createdAt": "2026-03-12T12:49:15.031Z",
+  "updatedAt": "2026-03-12T14:04:44.987Z"
+}

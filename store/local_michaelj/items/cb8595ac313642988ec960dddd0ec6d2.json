@@ -1,0 +1,84 @@
+{
+  "itemId": "cb8595ac313642988ec960dddd0ec6d2",
+  "sku": "pd3_xbox_dlc02_complete_pack",
+  "name": "DLC02 Complete Pack Xbox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Xbox",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "175c5826eab54e3aa4cc5f6b72a2b4e8",
+    "1a8b8c0a6d2546c5aec442a2e2fd2ae5",
+    "5585f3c01ccf4da6a47d4c6c55541eb1",
+    "d827ebfc6dd14cf08dff8418fe70fae8",
+    "31ad464c3fae4ccdbb39a78792d87f5a",
+    "044b7df83a4943ebbe4dcd91f08a1294",
+    "4b62048336164f2197f6e311fe5c0e6a",
+    "98173c048f0241c4ad637ffd046ac5c0",
+    "0480c7e3aef84ea09993c3f4c39f89c7",
+    "dc229c97fc134710a8e3cca36b72a8a9",
+    "6c1b3c78ecab481fba9ee237103c0d63",
+    "3bef97623d584ebab168aee3b6e377ec",
+    "2e7b3cf42a9f4c7faad30d60a76a6594",
+    "b63f614126c64b08ae19eed79a91b4c2",
+    "14c368842a3a438bb96cd2ea28b137e5",
+    "e640214084684ca69efd55f48d7969e3",
+    "321ec349e9d24013875a1f1be2d3ce89",
+    "4ebf17fe320b45ddb2d1c0afedb86217"
+  ],
+  "itemQty": {
+    "044b7df83a4943ebbe4dcd91f08a1294": 1,
+    "0480c7e3aef84ea09993c3f4c39f89c7": 1,
+    "14c368842a3a438bb96cd2ea28b137e5": 1,
+    "175c5826eab54e3aa4cc5f6b72a2b4e8": 1,
+    "1a8b8c0a6d2546c5aec442a2e2fd2ae5": 1,
+    "2e7b3cf42a9f4c7faad30d60a76a6594": 1,
+    "31ad464c3fae4ccdbb39a78792d87f5a": 1,
+    "321ec349e9d24013875a1f1be2d3ce89": 1,
+    "3bef97623d584ebab168aee3b6e377ec": 1,
+    "4b62048336164f2197f6e311fe5c0e6a": 1,
+    "4ebf17fe320b45ddb2d1c0afedb86217": 1,
+    "5585f3c01ccf4da6a47d4c6c55541eb1": 1,
+    "6c1b3c78ecab481fba9ee237103c0d63": 1,
+    "98173c048f0241c4ad637ffd046ac5c0": 1,
+    "b63f614126c64b08ae19eed79a91b4c2": 1,
+    "d827ebfc6dd14cf08dff8418fe70fae8": 1,
+    "dc229c97fc134710a8e3cca36b72a8a9": 1,
+    "e640214084684ca69efd55f48d7969e3": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC02 Complete Pack Xbox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-01-20T10:44:50.661Z",
+        "discountPurchaseAt": "2026-01-20T10:44:50.661Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9MSXQXPFG0GS"
+  },
+  "createdAt": "2026-01-20T10:44:50.613Z",
+  "updatedAt": "2026-06-02T08:17:07.762Z"
+}

@@ -1,0 +1,65 @@
+{
+  "itemId": "d29b575c71174ca0befa4bd96c8b48ff",
+  "sku": "pd3_steam_dlc01_weapon_pack",
+  "name": "Steam DLC01 Weapon pack ",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "94b8f9a6227d4ac0875fa9af3041372b",
+    "3ce979435d454197bf6d293324815edc",
+    "29c3adcb32a343e79befabea51690146",
+    "a4bb63f7cf1a47f99306c68fdc379b06",
+    "9f1b251df8724a52b9e25eec9e660f43",
+    "e2513e8250b9408c84bf351d891510cf",
+    "15171fa8897f42f1abfb9f6d4fdf6aa8",
+    "8bffe74c2cbe4d21aabba7122b9cd308"
+  ],
+  "itemQty": {
+    "15171fa8897f42f1abfb9f6d4fdf6aa8": 1,
+    "29c3adcb32a343e79befabea51690146": 1,
+    "3ce979435d454197bf6d293324815edc": 1,
+    "8bffe74c2cbe4d21aabba7122b9cd308": 1,
+    "94b8f9a6227d4ac0875fa9af3041372b": 1,
+    "9f1b251df8724a52b9e25eec9e660f43": 1,
+    "a4bb63f7cf1a47f99306c68fdc379b06": 1,
+    "e2513e8250b9408c84bf351d891510cf": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLC01 Weapon pack "
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-10T13:15:17.788Z",
+        "discountPurchaseAt": "2023-11-10T13:15:17.788Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "2450691"
+  },
+  "createdAt": "2023-11-10T13:15:13.247Z",
+  "updatedAt": "2026-09-03T13:48:16.469Z"
+}

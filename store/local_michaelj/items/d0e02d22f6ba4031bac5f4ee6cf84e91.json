@@ -1,0 +1,40 @@
+{
+  "itemId": "d0e02d22f6ba4031bac5f4ee6cf84e91",
+  "sku": "pd3_xbox_mod_grip_revenant",
+  "name": "XBox MOD Grip Revenant",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 0,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD Grip Revenant"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-07-31T12:12:49.193Z",
+  "updatedAt": "2026-08-27T11:08:20.268Z"
+}

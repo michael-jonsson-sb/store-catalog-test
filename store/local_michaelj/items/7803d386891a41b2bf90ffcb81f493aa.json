@@ -1,0 +1,37 @@
+{
+  "itemId": "7803d386891a41b2bf90ffcb81f493aa",
+  "sku": "pd3_preplanning_sharkebank_2_consumer",
+  "name": "Cafe Celebration Sharke Bank Preplanning Asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Cafe Celebration Sharke Bank Preplanning Asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 11,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 11,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:13.972Z",
+  "updatedAt": "2026-11-25T14:02:24.15Z"
+}

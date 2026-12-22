@@ -1,0 +1,40 @@
+{
+  "itemId": "b22ef871533c4511aa052c40b99007a0",
+  "sku": "pd3_epic_weapon_charm_Bacon_01",
+  "name": "Epic DLCPP0002 weapon charm Bacon 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLCPP0002 weapon charm Bacon 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-15T08:24:30.947Z",
+        "discountPurchaseAt": "2024-05-15T08:24:30.947Z"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:24:27.289Z",
+  "updatedAt": "2026-05-12T12:45:29.449Z"
+}

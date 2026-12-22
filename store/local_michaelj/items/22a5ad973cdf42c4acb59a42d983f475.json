@@ -1,0 +1,36 @@
+{
+  "itemId": "22a5ad973cdf42c4acb59a42d983f475",
+  "sku": "pd3_cosmetic_suit_PATCH3_4_05",
+  "name": "INVENTORY_PATCH3_4_SUIT_05",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "INVENTORY_PATCH3_4_SUIT_05"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 676767,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 676767,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-02-17T12:26:24.746Z",
+        "discountPurchaseAt": "2026-02-17T12:26:24.746Z"
+      }
+    ]
+  },
+  "createdAt": "2026-02-17T12:26:04.185Z",
+  "updatedAt": "2026-05-07T09:22:28.1Z"
+}

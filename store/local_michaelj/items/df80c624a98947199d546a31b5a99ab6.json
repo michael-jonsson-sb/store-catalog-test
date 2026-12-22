@@ -1,0 +1,35 @@
+{
+  "itemId": "df80c624a98947199d546a31b5a99ab6",
+  "sku": "pd3_armor_frame_survivalist",
+  "name": "Armor Frame Survivalist",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Armor",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Armor Frame Survivalist"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 150000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 150000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-29T07:45:57.486Z"
+      }
+    ]
+  },
+  "createdAt": "2026-04-29T07:45:57.633Z",
+  "updatedAt": "2026-08-25T09:10:44.485Z"
+}

@@ -1,0 +1,36 @@
+{
+  "itemId": "129f5f2c9df543a89ff27a23771736db",
+  "sku": "pd3_slot_armor1",
+  "name": "Armor Inventory Slot: Price Progression 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Armor Inventory Slot: Price Progression 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-02-09T20:41:44.421Z",
+        "discountPurchaseAt": "2025-02-09T20:41:44.421Z"
+      }
+    ]
+  },
+  "createdAt": "2025-02-09T20:41:44.209Z",
+  "updatedAt": "2025-02-09T20:44:38.361Z"
+}

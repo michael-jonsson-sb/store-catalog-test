@@ -1,0 +1,40 @@
+{
+  "itemId": "9d5ab3aaebe346e8b722cc640b0ead45",
+  "sku": "pd3_wpn_preset_p4",
+  "name": "Premium Preset 4",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "RenownVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Preset 4"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 50
+  },
+  "createdAt": "2023-01-17T14:22:22.423Z",
+  "updatedAt": "2026-11-18T14:05:29.351Z"
+}

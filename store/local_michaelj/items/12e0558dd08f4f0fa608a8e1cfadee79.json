@@ -1,0 +1,37 @@
+{
+  "itemId": "12e0558dd08f4f0fa608a8e1cfadee79",
+  "sku": "pd3_preplanning_dema_1_consumer",
+  "name": "1 dema preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets/ConsumingItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "1 dema preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 7,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 7,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:03:52.337Z",
+  "updatedAt": "2026-11-25T14:37:14.813Z"
+}

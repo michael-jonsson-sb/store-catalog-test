@@ -1,0 +1,102 @@
+{
+  "itemId": "3d8f5a0ed00b4e27b9d9eef5325d8820",
+  "sku": "pd3_steam_ghostrecon_crimebond_nitro_bundle",
+  "name": "GhostRecon Crimebond Nitro Steam",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "f346fd19436d4ed1adc2b32bab7ad598",
+    "79cc905996454832a50b085ea880063f",
+    "0345ee16fe8d4e61a47d5daf7433e4e8",
+    "217f8600ff924481bc4c8ea82caa7101",
+    "7a8d6216ed934e3cbf442b1a826b1fb2",
+    "0dfbbbd311334617a0e0c708a306c587",
+    "b34d6e06b82542928618a3b5a0883868",
+    "fabbb0c4f6834ad7a8447e9e60074c80",
+    "02a027b703bd4d6896476660e4bf368e",
+    "d64984decb7342a1aa6cb316e9eb96ce",
+    "e8e7856a9f8a4494a7f7e1fe40ca9562",
+    "772c6d11abde42f081857b7238f62920",
+    "9a2bf0775ed94829b066e8d8d65e3516",
+    "ef8bb5bed4414e6ca8bc5bd7f0f03755",
+    "288d063ebbfc4f3c8c2737bed10c880d",
+    "21b5daf8669743e280a8eb7a48f40d26",
+    "adab054029eb4942bc9daf9902b5135e",
+    "4e00f292aea44348b925cf86d84feb85",
+    "5148c4ed9e3842b38c3da9a390e4a415",
+    "77e389e34c2a4756be863c506d32dbff",
+    "ab9177befd11457695890fd34c4eb552",
+    "0cc7e36f66324d4bbc043232f4b4c25d",
+    "73b1d83feef84860906cf0494af6a923",
+    "92287186fb1e4f3b9c562cd512e12498",
+    "47cca20adc3d46c6bf4d24ac3936f73e",
+    "c5a5556b7fab491da5e9a5347b8e4c56",
+    "66c3ea7d43194ecd848e57b62fb961d8",
+    "6c4caaa8bace4bde93a40c7509fe0d59"
+  ],
+  "itemQty": {
+    "02a027b703bd4d6896476660e4bf368e": 1,
+    "0345ee16fe8d4e61a47d5daf7433e4e8": 1,
+    "0cc7e36f66324d4bbc043232f4b4c25d": 1,
+    "0dfbbbd311334617a0e0c708a306c587": 1,
+    "217f8600ff924481bc4c8ea82caa7101": 1,
+    "21b5daf8669743e280a8eb7a48f40d26": 1,
+    "288d063ebbfc4f3c8c2737bed10c880d": 1,
+    "47cca20adc3d46c6bf4d24ac3936f73e": 1,
+    "4e00f292aea44348b925cf86d84feb85": 1,
+    "5148c4ed9e3842b38c3da9a390e4a415": 1,
+    "66c3ea7d43194ecd848e57b62fb961d8": 1,
+    "6c4caaa8bace4bde93a40c7509fe0d59": 1,
+    "73b1d83feef84860906cf0494af6a923": 1,
+    "772c6d11abde42f081857b7238f62920": 1,
+    "77e389e34c2a4756be863c506d32dbff": 1,
+    "79cc905996454832a50b085ea880063f": 1,
+    "7a8d6216ed934e3cbf442b1a826b1fb2": 1,
+    "92287186fb1e4f3b9c562cd512e12498": 1,
+    "9a2bf0775ed94829b066e8d8d65e3516": 1,
+    "ab9177befd11457695890fd34c4eb552": 1,
+    "adab054029eb4942bc9daf9902b5135e": 1,
+    "b34d6e06b82542928618a3b5a0883868": 1,
+    "c5a5556b7fab491da5e9a5347b8e4c56": 1,
+    "d64984decb7342a1aa6cb316e9eb96ce": 1,
+    "e8e7856a9f8a4494a7f7e1fe40ca9562": 1,
+    "ef8bb5bed4414e6ca8bc5bd7f0f03755": 1,
+    "f346fd19436d4ed1adc2b32bab7ad598": 1,
+    "fabbb0c4f6834ad7a8447e9e60074c80": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "GhostRecon Crimebond Nitro Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 696969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 696969,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:16:00.696Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "5548450"
+  },
+  "createdAt": "2026-11-02T15:16:45.091Z",
+  "updatedAt": "2026-11-03T12:33:25.115Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "9b37c21dc7114ee48880e6936e404950",
+  "sku": "pd3_preplanning_stonk_1_consumer",
+  "name": "1 Stonk Preplanning Asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets/ConsumingItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "1 Stonk Preplanning Asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 15,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 15,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:03:51.325Z",
+  "updatedAt": "2026-11-25T14:02:23.594Z"
+}

@@ -1,0 +1,43 @@
+{
+  "itemId": "f9c77feeaa0d462e9abb33266ad8172a",
+  "sku": "pd3_steam_wpn_smg_atk7",
+  "name": "Steam SMG ATK7",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam SMG ATK7"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrl": "https://store.steampowered.com/app/2450694/PAYDAY_3_Boys_in_Blue_Weapon_Pack/"
+  },
+  "createdAt": "2024-02-14T11:51:39.062Z",
+  "updatedAt": "2026-11-19T15:03:57.419Z"
+}

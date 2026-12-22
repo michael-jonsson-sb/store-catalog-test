@@ -1,0 +1,37 @@
+{
+  "itemId": "1d950bf7fc5d47c5875a107f9afe61a3",
+  "sku": "pd3_mod_spearfish_foregrip_slitted",
+  "name": "MOD Spearfish Foregrip Slitted",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Foregrip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Spearfish Foregrip Slitted"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T09:24:53.494Z",
+  "updatedAt": "2026-08-20T10:32:36.431Z"
+}

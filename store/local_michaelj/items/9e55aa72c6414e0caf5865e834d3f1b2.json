@@ -1,0 +1,37 @@
+{
+  "itemId": "9e55aa72c6414e0caf5865e834d3f1b2",
+  "sku": "pd3_mod_mosconi12c_stock_fortified",
+  "name": "MOD Mosconi12C Stock Fortified",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Stock",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Mosconi12C Stock Fortified"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-17T13:20:58.622Z",
+  "updatedAt": "2026-08-20T10:32:34.796Z"
+}

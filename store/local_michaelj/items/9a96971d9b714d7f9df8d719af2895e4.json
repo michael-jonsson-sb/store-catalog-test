@@ -1,0 +1,38 @@
+{
+  "itemId": "9a96971d9b714d7f9df8d719af2895e4",
+  "sku": "pd3_cosmetic_mask_pattern_renown_yakuza_friend_01",
+  "name": "Mask Pattern Renown reward Yakuza Friend 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Pattern Renown reward Yakuza Friend 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-10-17T14:02:34.126Z",
+  "updatedAt": "2026-11-27T10:11:46.717Z"
+}

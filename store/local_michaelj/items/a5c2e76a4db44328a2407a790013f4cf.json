@@ -1,0 +1,36 @@
+{
+  "itemId": "a5c2e76a4db44328a2407a790013f4cf",
+  "sku": "pd3_cosmetic_suit_suit6_base",
+  "name": "Suit 6: Base",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit 6: Base"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-08T09:03:58.417Z",
+        "discountPurchaseAt": "2023-02-08T09:03:58.417Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-08T09:03:58.276Z",
+  "updatedAt": "2024-09-25T12:20:15.095Z"
+}

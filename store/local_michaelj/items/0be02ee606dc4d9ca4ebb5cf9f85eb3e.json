@@ -1,0 +1,45 @@
+{
+  "itemId": "0be02ee606dc4d9ca4ebb5cf9f85eb3e",
+  "sku": "pd3_bundle_collectorsedition",
+  "name": "Collector's Edition Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "94d9475ef8e34819938f78161b041db6"
+  ],
+  "itemQty": {
+    "94d9475ef8e34819938f78161b041db6": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Collector's Edition Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-09T16:29:11.676Z",
+        "discountPurchaseAt": "2023-11-09T16:29:11.676Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-09T16:29:11.615Z",
+  "updatedAt": "2024-09-25T12:20:18.418Z"
+}

@@ -1,0 +1,39 @@
+{
+  "itemId": "c6b139b215e94d698b8e7b7b1c6e351d",
+  "sku": "pd3_xbox_cosmetic_weapon_charm_pd2promo1",
+  "name": "XBox PD2 Promo Charm 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Compensation",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox PD2 Promo Charm 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-05T18:41:27.52Z",
+  "updatedAt": "2026-11-19T15:04:07.287Z"
+}

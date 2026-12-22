@@ -1,0 +1,41 @@
+{
+  "itemId": "057e9bd8e1eb4787b11e07f7d0728547",
+  "sku": "pd3_wpn_shotgun_fsa12",
+  "name": "Shotgun FSA12",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "DLC1Category",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Shotgun FSA12"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 12,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 12,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-10-26T11:23:10.967Z",
+        "discountPurchaseAt": "2023-10-26T11:23:10.967Z"
+      }
+    ]
+  },
+  "createdAt": "2023-10-26T11:23:11.655Z",
+  "updatedAt": "2026-05-07T09:22:36.549Z"
+}

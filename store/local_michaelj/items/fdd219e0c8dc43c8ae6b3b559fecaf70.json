@@ -1,0 +1,41 @@
+{
+  "itemId": "fdd219e0c8dc43c8ae6b3b559fecaf70",
+  "sku": "pd3_steam_mod_car4_mag_compact_vendor",
+  "name": "Steam MOD CAR4 Mag Compact Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD CAR4 Mag Compact Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-08-05T07:08:28.643Z",
+        "discountPurchaseAt": "2026-08-05T07:08:28.643Z"
+      }
+    ]
+  },
+  "createdAt": "2026-08-05T07:08:28.197Z",
+  "updatedAt": "2026-08-21T08:11:39.914Z"
+}

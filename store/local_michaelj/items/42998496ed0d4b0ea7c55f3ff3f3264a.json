@@ -1,0 +1,38 @@
+{
+  "itemId": "42998496ed0d4b0ea7c55f3ff3f3264a",
+  "sku": "pd3_steam_overskill_the_punch_vendor",
+  "name": "Steam Overskill The Punch Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Overskill The Punch Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-11-08T10:37:19.964Z",
+  "updatedAt": "2026-11-19T15:03:56.97Z"
+}

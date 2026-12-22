@@ -1,0 +1,38 @@
+{
+  "itemId": "c1ef9e725e784ea2bc9cda4a0e75aa8b",
+  "sku": "pd3_xbox_cosmetic_emote_quickdraw_vendor",
+  "name": "XBox Emote Quickdraw Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Emote Quickdraw Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:18:36.643Z",
+  "updatedAt": "2026-10-01T11:19:16.057Z"
+}

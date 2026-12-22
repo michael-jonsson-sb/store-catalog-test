@@ -1,0 +1,37 @@
+{
+  "itemId": "cfe38a93a46b4bd9a8e2cc20379ff515",
+  "sku": "pd3_suit_pattern_test_1",
+  "name": "Suit Pattern Test 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "TailorVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit Pattern Test 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-10-17T09:43:53.43Z",
+  "updatedAt": "2024-09-25T12:20:02.095Z"
+}

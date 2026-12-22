@@ -1,0 +1,94 @@
+{
+  "itemId": "add785ae5fc3499e8f74c4c2ce5415b7",
+  "sku": "pd3_epic_dlc01_complete_pack",
+  "name": "DLC01 Complete Pack Epic",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "93857e9d9afa42fd8125e606aafa29dd",
+    "3e72bca3f6e84e328613586fb79d0645",
+    "ec89f45e1525406186418a8f7c5dac9d",
+    "e291495569d54a57805f2d969c8a37ef",
+    "b6ddf9fa98d6414cb0c4c7aba525a658",
+    "113a3c2236764f5e860340e8a458d6af",
+    "c6f35565a7544ebfa8ded930f947fa7a",
+    "73d53ca45b4d435f9c30064375617f9b",
+    "87199b170c76477a94c0c0a4155c91fe",
+    "d54bc18058ad4bd39bcf9dadf55cc41b",
+    "ef7b4ba798a546629b612c66491a143b",
+    "91464fb46e5540b1882764448d932496",
+    "155fe12535c44cfe8d722050e4c0344c",
+    "f402a493d4ba4580b8729bc7cecf1573",
+    "6e3d405c69284da2b3e737a61e1bd774",
+    "9fb63428d3ab4e5d88149a17e5b3d907",
+    "4d67941287824a959340924ba12510ad",
+    "7977fb93a881485c8ecf3f30928a2f65",
+    "a918bd2bae6b4c0dbbf20d94cd4a1449",
+    "3aa5144e2ff447f78e02abff60e42118",
+    "be8b3cd034f445d5a9d4630b93bf9e0d",
+    "83bf20395569411a9089bdf4340d6028",
+    "04291aca2de04887bd8c20cb1aca96be"
+  ],
+  "itemQty": {
+    "04291aca2de04887bd8c20cb1aca96be": 1,
+    "113a3c2236764f5e860340e8a458d6af": 1,
+    "155fe12535c44cfe8d722050e4c0344c": 1,
+    "3aa5144e2ff447f78e02abff60e42118": 1,
+    "3e72bca3f6e84e328613586fb79d0645": 1,
+    "4d67941287824a959340924ba12510ad": 1,
+    "6e3d405c69284da2b3e737a61e1bd774": 1,
+    "73d53ca45b4d435f9c30064375617f9b": 1,
+    "7977fb93a881485c8ecf3f30928a2f65": 1,
+    "83bf20395569411a9089bdf4340d6028": 1,
+    "87199b170c76477a94c0c0a4155c91fe": 1,
+    "91464fb46e5540b1882764448d932496": 1,
+    "93857e9d9afa42fd8125e606aafa29dd": 1,
+    "9fb63428d3ab4e5d88149a17e5b3d907": 1,
+    "a918bd2bae6b4c0dbbf20d94cd4a1449": 1,
+    "b6ddf9fa98d6414cb0c4c7aba525a658": 1,
+    "be8b3cd034f445d5a9d4630b93bf9e0d": 1,
+    "c6f35565a7544ebfa8ded930f947fa7a": 1,
+    "d54bc18058ad4bd39bcf9dadf55cc41b": 1,
+    "e291495569d54a57805f2d969c8a37ef": 1,
+    "ec89f45e1525406186418a8f7c5dac9d": 1,
+    "ef7b4ba798a546629b612c66491a143b": 1,
+    "f402a493d4ba4580b8729bc7cecf1573": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC01 Complete Pack Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-01-20T11:47:29.547Z",
+        "discountPurchaseAt": "2026-01-20T11:47:29.547Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "b585f7ba5c394e4b84f31b5e7cc6d3d2"
+  },
+  "createdAt": "2026-01-20T11:47:29.588Z",
+  "updatedAt": "2026-06-02T08:17:07.46Z"
+}

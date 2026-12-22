@@ -1,0 +1,38 @@
+{
+  "itemId": "a28d7289baee485fa056e09f8d91ea23",
+  "sku": "pd3_cosmetic_weapon_sticker_helmetpop",
+  "name": "Weapon Sticker HelmetPop",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Sticker HelmetPop"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 3000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 3000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-03-19T16:54:00.346Z"
+      }
+    ]
+  },
+  "createdAt": "2024-03-19T16:54:01.378Z",
+  "updatedAt": "2024-09-25T12:20:20.956Z"
+}

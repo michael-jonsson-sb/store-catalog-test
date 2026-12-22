@@ -1,0 +1,38 @@
+{
+  "itemId": "3d05df53157d4106a2ae88b1d4c3c9f3",
+  "sku": "pd3_xbox_cosmetics_gloves_dlc04_04",
+  "name": "XBox Tailor Pack 04 Gloves 04",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Tailor Pack 04 Gloves 04"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T16:01:45.194Z",
+  "updatedAt": "2026-11-19T15:04:05.053Z"
+}

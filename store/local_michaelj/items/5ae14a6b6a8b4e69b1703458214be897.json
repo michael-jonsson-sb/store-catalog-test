@@ -1,0 +1,37 @@
+{
+  "itemId": "5ae14a6b6a8b4e69b1703458214be897",
+  "sku": "pd3_mod_gv50_grip_redwoodclassic",
+  "name": "MOD GV50 Grip RedwoodClassic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD GV50 Grip RedwoodClassic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T13:25:30.748Z",
+  "updatedAt": "2026-08-20T10:32:36.244Z"
+}

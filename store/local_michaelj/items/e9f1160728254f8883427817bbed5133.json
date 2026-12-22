@@ -1,0 +1,66 @@
+{
+  "itemId": "e9f1160728254f8883427817bbed5133",
+  "sku": "pd3_epic_dlc02_weapon_pack",
+  "name": "Epic DLC02 Weapon pack ",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "65eddb468096463c8342d4ca034272f6",
+    "fc772bd69eed4a97aaf1f37b3380d803",
+    "3fb835554c2a41c38d39d8f355b9ee80",
+    "c32370b40163473081ba51f8fe7c766f",
+    "65ed038f898e4c2783a4ba381e531b53",
+    "afd0310cb2d64cbbaed18487b7463e15",
+    "0d01130744ca4fafb9332bf4eccd6e76",
+    "9c219e6095264b5f81f3c669726fa585"
+  ],
+  "itemQty": {
+    "0d01130744ca4fafb9332bf4eccd6e76": 1,
+    "3fb835554c2a41c38d39d8f355b9ee80": 1,
+    "65ed038f898e4c2783a4ba381e531b53": 1,
+    "65eddb468096463c8342d4ca034272f6": 1,
+    "9c219e6095264b5f81f3c669726fa585": 1,
+    "afd0310cb2d64cbbaed18487b7463e15": 1,
+    "c32370b40163473081ba51f8fe7c766f": 1,
+    "fc772bd69eed4a97aaf1f37b3380d803": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLC02 Weapon pack "
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-02-14T15:45:28.989Z",
+        "discountPurchaseAt": "2024-02-14T15:45:28.989Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--boys-in-blue-weapon-pack",
+    "FirstPartyProductId": "bca92fd33a4840dd97a21098878560e9"
+  },
+  "createdAt": "2024-02-14T15:45:30.06Z",
+  "updatedAt": "2026-08-27T15:03:12.368Z"
+}

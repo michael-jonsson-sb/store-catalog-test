@@ -1,0 +1,38 @@
+{
+  "itemId": "ce37ccd285c74742990627588b4c7ae2",
+  "sku": "pd3_steam_cosmetic_tailorpack_02_mask_04",
+  "name": "Steam Tailor pack 02 mask 04",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Tailor pack 02 mask 04"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-03-06T10:35:45.38Z",
+  "updatedAt": "2026-11-19T15:04:01.737Z"
+}

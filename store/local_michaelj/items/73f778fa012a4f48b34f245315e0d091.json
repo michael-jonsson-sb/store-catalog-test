@@ -1,0 +1,49 @@
+{
+  "itemId": "73f778fa012a4f48b34f245315e0d091",
+  "sku": "PD3_xbox_collectors_edition_masks",
+  "name": "Collectors Edition Masks XBox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Platform",
+    "Premium",
+    "XBox",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "4a46260108cb45d787e2bc6fefce743b"
+  ],
+  "itemQty": {
+    "4a46260108cb45d787e2bc6fefce743b": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Collectors Edition Masks XBox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-09-19T12:21:14.441Z",
+        "discountPurchaseAt": "2023-09-19T12:21:14.441Z"
+      }
+    ]
+  },
+  "createdAt": "2023-09-19T12:21:14.134Z",
+  "updatedAt": "2024-12-17T15:21:52.022Z"
+}

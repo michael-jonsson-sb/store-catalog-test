@@ -1,0 +1,44 @@
+{
+  "itemId": "ecb22b50601a468f80cdf4f22663967e",
+  "sku": "pd3_playstation_mod_saw_barrel_diamond",
+  "name": "Playstation MOD SAW Barrel Diamond",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk/SAW",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation MOD SAW Barrel Diamond"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 5
+  },
+  "createdAt": "2026-08-27T12:23:19.495Z",
+  "updatedAt": "2026-10-01T08:34:00.511Z"
+}

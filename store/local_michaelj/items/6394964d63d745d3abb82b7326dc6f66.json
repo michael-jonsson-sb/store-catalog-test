@@ -1,0 +1,38 @@
+{
+  "itemId": "6394964d63d745d3abb82b7326dc6f66",
+  "sku": "pd3_xbox_cosmetics_weaponskin_saw_masterthief_vendor",
+  "name": "XBox Construction WeaponSkin SAW MasterThief Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Construction WeaponSkin SAW MasterThief Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-10T11:07:25.98Z",
+  "updatedAt": "2026-09-01T13:27:55.808Z"
+}

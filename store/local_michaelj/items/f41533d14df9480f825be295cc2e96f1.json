@@ -1,0 +1,34 @@
+{
+  "itemId": "f41533d14df9480f825be295cc2e96f1",
+  "sku": "pd3_emotes_request_armor",
+  "name": "Emote Request Armor",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Emote Request Armor"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-05-06T08:15:45.834Z",
+  "updatedAt": "2026-11-19T15:04:06.389Z"
+}

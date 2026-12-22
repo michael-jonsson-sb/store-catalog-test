@@ -1,0 +1,37 @@
+{
+  "itemId": "64126b1908e34b3ba57c6aea20c9757b",
+  "sku": "pd3_wpn_revolver_castigo44",
+  "name": "Revolver Castigo44",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Revolver Castigo44"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 75000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 75000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2021-11-01T08:52:08.284Z",
+  "updatedAt": "2026-11-19T15:03:58.21Z"
+}

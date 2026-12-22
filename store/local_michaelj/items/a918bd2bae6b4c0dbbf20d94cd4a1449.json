@@ -1,0 +1,43 @@
+{
+  "itemId": "a918bd2bae6b4c0dbbf20d94cd4a1449",
+  "sku": "pd3_epic_cosmetic_suit_premiumsuit1",
+  "name": "Premium Suit 1 Epic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumSuit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Compensation",
+    "Premium",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Suit 1 Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T09:29:17.77Z",
+        "discountPurchaseAt": "2024-06-10T09:29:17.77Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T09:29:17.642Z",
+  "updatedAt": "2026-05-29T13:10:43.52Z"
+}

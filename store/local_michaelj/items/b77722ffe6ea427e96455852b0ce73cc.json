@@ -1,0 +1,38 @@
+{
+  "itemId": "b77722ffe6ea427e96455852b0ce73cc",
+  "sku": "pd3_xbox_mod_barrelext_brutecompensator_vendor",
+  "name": "XBox MOD BarrelExt Brute Compensator Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox MOD BarrelExt Brute Compensator Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-06T12:24:52.596Z",
+  "updatedAt": "2026-11-05T13:15:26.923Z"
+}

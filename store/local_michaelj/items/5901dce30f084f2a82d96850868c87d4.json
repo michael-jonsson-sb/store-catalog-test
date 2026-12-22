@@ -1,0 +1,35 @@
+{
+  "itemId": "5901dce30f084f2a82d96850868c87d4",
+  "sku": "pd3_cosmetic_weapon_material10",
+  "name": "DEPRECATED Weapon Material 10",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/WeaponMaterial",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Material 10"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-25T08:43:20.319Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-25T08:43:20.002Z",
+  "updatedAt": "2024-09-25T12:20:09.085Z"
+}

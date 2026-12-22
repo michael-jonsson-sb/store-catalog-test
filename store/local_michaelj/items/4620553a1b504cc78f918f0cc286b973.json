@@ -1,0 +1,43 @@
+{
+  "itemId": "4620553a1b504cc78f918f0cc286b973",
+  "sku": "pd3_xbox_cosmetic_suit_frontier",
+  "name": "XBox Suit Frontier",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Suit Frontier"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 480000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 480000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 20
+  },
+  "createdAt": "2026-09-22T12:38:09.026Z",
+  "updatedAt": "2026-10-01T08:42:14.541Z"
+}

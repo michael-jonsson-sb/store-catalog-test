@@ -1,0 +1,56 @@
+{
+  "itemId": "b90fe3a91c0242cdbf5946e6a41a4f63",
+  "sku": "pd3_crimebond_crewcall_02_hacker",
+  "name": "Crew Call 02 Hacker",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "565c16024092468d93118d3426e8692f",
+    "24bf710f835542cea32db7de28c23e52",
+    "084202bef99c47c7a384a0106c7b6a2f",
+    "93bb597c961d463d81fbfea747622708",
+    "3b3533976a50486ba362bf19bbb2e97d",
+    "82001803384548cebf18c6fc0ca03319",
+    "608e2ed558594f4097694d8c8abedf8b",
+    "6970b39256314d829cbaeb14bca49edb"
+  ],
+  "itemQty": {
+    "084202bef99c47c7a384a0106c7b6a2f": 1,
+    "24bf710f835542cea32db7de28c23e52": 1,
+    "3b3533976a50486ba362bf19bbb2e97d": 1,
+    "565c16024092468d93118d3426e8692f": 1,
+    "608e2ed558594f4097694d8c8abedf8b": 1,
+    "6970b39256314d829cbaeb14bca49edb": 1,
+    "82001803384548cebf18c6fc0ca03319": 1,
+    "93bb597c961d463d81fbfea747622708": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Crew Call 02 Hacker"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-17T09:58:56.241Z",
+        "discountPurchaseAt": "2026-04-17T09:58:56.241Z"
+      }
+    ]
+  },
+  "createdAt": "2026-04-17T09:58:57.431Z",
+  "updatedAt": "2026-11-18T11:10:44.14Z"
+}

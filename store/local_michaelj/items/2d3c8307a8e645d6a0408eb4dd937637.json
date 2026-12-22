@@ -1,0 +1,41 @@
+{
+  "itemId": "2d3c8307a8e645d6a0408eb4dd937637",
+  "sku": "pd3_cosmetics_charm_dlc04_twitch_01",
+  "name": "DLC04 Twitch Drops Weapon Charm 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "DLC04 Twitch Drops Weapon Charm 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2024-08-04T17:48:29.947Z",
+  "updatedAt": "2026-11-19T15:26:32.559Z"
+}

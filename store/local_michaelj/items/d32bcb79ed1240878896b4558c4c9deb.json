@@ -1,0 +1,40 @@
+{
+  "itemId": "d32bcb79ed1240878896b4558c4c9deb",
+  "sku": "pd3_xbox_weapon_charm_Bacon_01",
+  "name": "Xbox DLCPP0002 weapon charm Bacon 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Xbox DLCPP0002 weapon charm Bacon 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-15T08:43:33.526Z",
+        "discountPurchaseAt": "2024-05-15T08:43:33.526Z"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:43:29.865Z",
+  "updatedAt": "2026-05-12T12:45:29.425Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "8bb1f09866c34b6fb6cdbd2c439490c2",
+  "sku": "pd3_cosmetic_levelup_reward_spct_camo_03",
+  "name": "SprayCan_LevelUp_DigitalCamo_03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PaintVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "SprayCan_LevelUp_DigitalCamo_03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-05-03T05:51:47.792Z",
+  "updatedAt": "2026-11-27T09:44:50.105Z"
+}

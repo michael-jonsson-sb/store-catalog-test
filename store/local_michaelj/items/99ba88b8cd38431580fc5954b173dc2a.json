@@ -1,0 +1,37 @@
+{
+  "itemId": "99ba88b8cd38431580fc5954b173dc2a",
+  "sku": "pd3_cosmetics_gloves_QUESTLINE002_01",
+  "name": "QUESTLINE002 High Society Gloves 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Challenge"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "QUESTLINE002 High Society Gloves 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-01-20T09:31:16.479Z",
+  "updatedAt": "2026-11-26T08:51:53.04Z"
+}

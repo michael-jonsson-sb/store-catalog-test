@@ -1,0 +1,40 @@
+{
+  "itemId": "89ca0413390149eda52f24f01111843d",
+  "sku": "pd3_steam_cosmetics_mask_CorazonMould",
+  "name": "Steam Corazon Mould Mask",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Corazon Mould Mask"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 450000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 450000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T10:04:10.598Z",
+  "updatedAt": "2026-11-19T15:04:02.63Z"
+}

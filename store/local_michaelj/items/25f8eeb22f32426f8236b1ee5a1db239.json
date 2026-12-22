@@ -1,0 +1,57 @@
+{
+  "itemId": "25f8eeb22f32426f8236b1ee5a1db239",
+  "sku": "pd3_steam_crimebond_walker",
+  "name": "Steam Crimebond Walker",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "77e389e34c2a4756be863c506d32dbff",
+    "ab9177befd11457695890fd34c4eb552",
+    "0cc7e36f66324d4bbc043232f4b4c25d",
+    "73b1d83feef84860906cf0494af6a923",
+    "92287186fb1e4f3b9c562cd512e12498",
+    "47cca20adc3d46c6bf4d24ac3936f73e",
+    "c5a5556b7fab491da5e9a5347b8e4c56",
+    "66c3ea7d43194ecd848e57b62fb961d8",
+    "6c4caaa8bace4bde93a40c7509fe0d59"
+  ],
+  "itemQty": {
+    "0cc7e36f66324d4bbc043232f4b4c25d": 1,
+    "47cca20adc3d46c6bf4d24ac3936f73e": 1,
+    "66c3ea7d43194ecd848e57b62fb961d8": 1,
+    "6c4caaa8bace4bde93a40c7509fe0d59": 1,
+    "73b1d83feef84860906cf0494af6a923": 1,
+    "77e389e34c2a4756be863c506d32dbff": 1,
+    "92287186fb1e4f3b9c562cd512e12498": 1,
+    "ab9177befd11457695890fd34c4eb552": 1,
+    "c5a5556b7fab491da5e9a5347b8e4c56": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Walker Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-02T08:57:00.642Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-02T08:57:27.944Z",
+  "updatedAt": "2026-10-19T09:01:26.785Z"
+}

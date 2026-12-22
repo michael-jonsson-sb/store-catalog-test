@@ -1,0 +1,38 @@
+{
+  "itemId": "903990eadf9240d3b7643101af49fece",
+  "sku": "pd3_cosmetic_spct_levelup_cloud_pattern_06",
+  "name": "SprayCan LevelUp Accented Cloud 06",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/SprayPaint",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PaintVendor",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "SprayCan LevelUp Accented Cloud 06"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-10-17T13:45:40.02Z",
+  "updatedAt": "2026-11-27T09:44:49.476Z"
+}

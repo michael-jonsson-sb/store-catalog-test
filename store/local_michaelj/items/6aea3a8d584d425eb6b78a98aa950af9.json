@@ -1,0 +1,56 @@
+{
+  "itemId": "6aea3a8d584d425eb6b78a98aa950af9",
+  "sku": "pd3_crimebond_crewcall_01_og",
+  "name": "Crew Call 01 OG",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "a9a0f8e060cf4be79aba8ce9ca95ae4c",
+    "f8bd84c650e04b42af101330e9d93b65",
+    "38983384c9074848aecb81bfb5c7a05a",
+    "f59ee45094f8470fb03430f648370a54",
+    "145c6ffde3eb454ca33a370d12caf4bc",
+    "953335cbfc844dfa9fcee3d0701f26e3",
+    "acb366ee4d554ab3b4831c743969855c",
+    "43cad24ae1824ec49ce92828c3655cc4"
+  ],
+  "itemQty": {
+    "145c6ffde3eb454ca33a370d12caf4bc": 1,
+    "38983384c9074848aecb81bfb5c7a05a": 1,
+    "43cad24ae1824ec49ce92828c3655cc4": 1,
+    "953335cbfc844dfa9fcee3d0701f26e3": 1,
+    "a9a0f8e060cf4be79aba8ce9ca95ae4c": 1,
+    "acb366ee4d554ab3b4831c743969855c": 1,
+    "f59ee45094f8470fb03430f648370a54": 1,
+    "f8bd84c650e04b42af101330e9d93b65": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Crew Call 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-16T08:23:40.286Z",
+        "discountPurchaseAt": "2026-04-16T08:23:40.286Z"
+      }
+    ]
+  },
+  "createdAt": "2026-04-16T08:23:41.279Z",
+  "updatedAt": "2026-11-18T12:27:15.229Z"
+}

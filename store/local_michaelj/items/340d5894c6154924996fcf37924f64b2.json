@@ -1,0 +1,40 @@
+{
+  "itemId": "340d5894c6154924996fcf37924f64b2",
+  "sku": "pd3_slot_primary3",
+  "name": "Primary Weapon Inventory Slot: Price Progression 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "PriceProgression3",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Primary Weapon Inventory Slot: Price Progression 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 250000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 250000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-01-02T13:04:01.431Z"
+      }
+    ]
+  },
+  "createdAt": "2023-01-02T13:04:01.261Z",
+  "updatedAt": "2024-09-25T12:20:10.082Z"
+}

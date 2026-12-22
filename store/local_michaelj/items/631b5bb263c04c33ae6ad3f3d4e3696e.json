@@ -1,0 +1,39 @@
+{
+  "itemId": "631b5bb263c04c33ae6ad3f3d4e3696e",
+  "sku": "pd3_playstation_cosmetic_mask_pd2promo",
+  "name": "Playstation PD2 Promo Mask",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "Compensation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation PD2 Promo Mask"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T06:44:03.353Z",
+  "updatedAt": "2026-11-19T15:03:58.738Z"
+}

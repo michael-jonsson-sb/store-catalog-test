@@ -1,0 +1,44 @@
+{
+  "itemId": "9c625b870527460d81c8662b7354d308",
+  "sku": "pd3_steam_mod_barrelext_waywardsilencer",
+  "name": "Steam MOD BarrelExt WaywardSilencer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD BarrelExt WaywardSilencer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 710000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 710000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 25
+  },
+  "createdAt": "2026-09-30T13:13:58.402Z",
+  "updatedAt": "2026-11-04T14:00:20.052Z"
+}

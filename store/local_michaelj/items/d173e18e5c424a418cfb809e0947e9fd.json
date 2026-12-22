@@ -1,0 +1,39 @@
+{
+  "itemId": "d173e18e5c424a418cfb809e0947e9fd",
+  "sku": "pd3_preplanning_one_4",
+  "name": "4 ONE Preplanning Asset ",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "4 ONE Preplanning Asset "
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-14T14:28:09.247Z",
+        "discountPurchaseAt": "2024-10-14T14:28:09.247Z"
+      }
+    ]
+  },
+  "createdAt": "2024-10-14T14:28:10.334Z",
+  "updatedAt": "2026-11-25T14:02:23.472Z"
+}

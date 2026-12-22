@@ -1,0 +1,41 @@
+{
+  "itemId": "d90367ab7df544b8a4d47f2d99f71fc5",
+  "sku": "pd3_preplanning_chus_4",
+  "name": "4 Chus Preplanning Asset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PreplanningAsset",
+    "Inexhaustible",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "4 Chus Preplanning Asset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-03-06T12:25:14.674Z",
+        "discountPurchaseAt": "2024-03-06T12:25:14.674Z"
+      }
+    ]
+  },
+  "createdAt": "2024-03-06T12:25:14.458Z",
+  "updatedAt": "2026-10-06T12:53:52.428Z"
+}

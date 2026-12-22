@@ -1,0 +1,41 @@
+{
+  "itemId": "baf66273a00a422eb8633c30a704553c",
+  "sku": "pd3_epic_mod_sight_slimwaywardoptic",
+  "name": "Epic MOD Sight SlimWaywardOptic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Sight",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic MOD Sight SlimWaywardOptic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 630000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 630000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-13T12:37:54.972Z",
+  "updatedAt": "2026-11-04T13:01:07.448Z"
+}

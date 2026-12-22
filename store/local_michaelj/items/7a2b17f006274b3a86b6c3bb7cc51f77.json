@@ -1,0 +1,38 @@
+{
+  "itemId": "7a2b17f006274b3a86b6c3bb7cc51f77",
+  "sku": "pd3_playstation_cosmetics_gloves_walker_vendor",
+  "name": "Playstation Gloves Walker Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Gloves Walker Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-13T14:03:54.982Z",
+  "updatedAt": "2026-11-02T15:36:37.001Z"
+}

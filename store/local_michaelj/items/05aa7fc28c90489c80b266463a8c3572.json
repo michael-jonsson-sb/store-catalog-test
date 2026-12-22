@@ -1,0 +1,42 @@
+{
+  "itemId": "05aa7fc28c90489c80b266463a8c3572",
+  "sku": "pd3_xbox_heist_chus",
+  "name": "Heist Courthouse XBox",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "ReportsTelemetry",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Courthouse XBox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-09T08:42:37.061Z",
+        "discountPurchaseAt": "2024-07-09T08:42:37.061Z"
+      }
+    ]
+  },
+  "createdAt": "2024-07-09T08:42:38.083Z",
+  "updatedAt": "2026-05-07T09:22:29.093Z"
+}

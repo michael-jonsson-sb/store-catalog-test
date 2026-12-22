@@ -1,0 +1,39 @@
+{
+  "itemId": "fb2a14b9cc0c4aa4a29c41ae7eabe37c",
+  "sku": "pd3_steam_cosmetic_weapon_charm_pd2promo5",
+  "name": "Steam PD2 Promo Charm 5",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Compensation",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam PD2 Promo Charm 5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T05:37:50.469Z",
+  "updatedAt": "2026-11-19T15:04:07.16Z"
+}

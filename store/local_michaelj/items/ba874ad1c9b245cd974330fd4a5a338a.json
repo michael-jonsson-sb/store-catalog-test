@@ -1,0 +1,38 @@
+{
+  "itemId": "ba874ad1c9b245cd974330fd4a5a338a",
+  "sku": "pd3_wpn_preset_p5",
+  "name": "Premium Preset 5",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Preset 5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 750,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 750,
+        "currencyCode": "CRED",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-01-17T14:23:30.552Z"
+      }
+    ]
+  },
+  "createdAt": "2023-01-17T14:23:30.423Z",
+  "updatedAt": "2024-09-25T12:20:00.938Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "aa5f6d8c16c64e21952739cf79f477ff",
+  "sku": "pd3_wpn_preset_star",
+  "name": "Star Preset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "DLC4Category"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Star Preset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-24T11:36:08.996Z",
+        "discountPurchaseAt": "2024-06-24T11:36:08.996Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-24T11:35:50.596Z",
+  "updatedAt": "2024-09-25T12:20:32.053Z"
+}

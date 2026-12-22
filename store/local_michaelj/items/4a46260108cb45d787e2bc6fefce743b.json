@@ -1,0 +1,38 @@
+{
+  "itemId": "4a46260108cb45d787e2bc6fefce743b",
+  "sku": "pd3_xbox_cosmetic_mask_premium_collectoredition",
+  "name": "XBox Premium Mask - Collector's Edition",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Premium Mask - Collector's Edition"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T13:41:13.106Z",
+  "updatedAt": "2026-11-23T10:34:14.481Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "2955cf3571b34af38d95d62c8c28602f",
+  "sku": "pd3_epic_cosmetics_mask_fool_vendor",
+  "name": "Epic Fool Mask Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Mask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Fool Mask Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-11-01T09:24:30.694Z",
+        "discountPurchaseAt": "2024-11-01T09:24:30.694Z"
+      }
+    ]
+  },
+  "createdAt": "2024-11-01T09:24:29.532Z",
+  "updatedAt": "2026-09-10T06:05:21.431Z"
+}

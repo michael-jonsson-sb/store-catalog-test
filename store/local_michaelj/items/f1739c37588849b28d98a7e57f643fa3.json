@@ -1,0 +1,42 @@
+{
+  "itemId": "f1739c37588849b28d98a7e57f643fa3",
+  "sku": "pd3_epic_cosmetic_accessory_gloves_pd2promo",
+  "name": "PD2 Epic Promo Gloves",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Gloves",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "RarityRare",
+    "Premium"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD2 Epic Promo Gloves"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-09-06T06:19:16.16Z",
+        "discountPurchaseAt": "2023-09-06T06:19:16.16Z"
+      }
+    ]
+  },
+  "createdAt": "2023-09-06T06:19:12.381Z",
+  "updatedAt": "2026-04-21T13:37:55.281Z"
+}

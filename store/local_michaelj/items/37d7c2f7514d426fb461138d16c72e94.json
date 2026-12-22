@@ -1,0 +1,53 @@
+{
+  "itemId": "37d7c2f7514d426fb461138d16c72e94",
+  "sku": "pd3_epic_dlcdema_heist_pack",
+  "name": "Epic DLCdema Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "Featured",
+    "MarketDealVendor",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "131987f13a8b423c9b07d568868bb2b6"
+  ],
+  "itemQty": {
+    "131987f13a8b423c9b07d568868bb2b6": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLCdema Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-10-23T11:49:17.615Z",
+        "discountPurchaseAt": "2025-10-23T11:49:17.615Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--shopping-spree-heist",
+    "FirstPartyProductId": "4f4c4db4dff5485097ee1929f950baf6"
+  },
+  "createdAt": "2025-10-23T11:49:24.769Z",
+  "updatedAt": "2026-05-08T06:44:45.914Z"
+}

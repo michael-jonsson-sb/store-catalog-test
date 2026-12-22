@@ -1,0 +1,40 @@
+{
+  "itemId": "e793713f10634a0b97f4d46f2409e5b8",
+  "sku": "pd3_epic_mask_pattern_Pignose_01",
+  "name": "Epic DLCPP0002 mask pattern Pignose 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLCPP0002 mask pattern Pignose 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-15T08:21:27.866Z",
+        "discountPurchaseAt": "2024-05-15T08:21:27.866Z"
+      }
+    ]
+  },
+  "createdAt": "2024-05-15T08:21:24.221Z",
+  "updatedAt": "2026-05-12T12:45:28.998Z"
+}

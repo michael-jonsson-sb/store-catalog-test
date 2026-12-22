@@ -1,0 +1,37 @@
+{
+  "itemId": "4f67bce6dfc0416e80b67a62dea12c79",
+  "sku": "pd3_wpn_marksman_a114",
+  "name": "Marksman A114",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Marksman A114"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 225000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 225000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-05-17T08:17:42.863Z",
+  "updatedAt": "2026-11-19T15:03:57.961Z"
+}

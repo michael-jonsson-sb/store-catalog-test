@@ -1,0 +1,55 @@
+{
+  "itemId": "fa9a2a227b64411d91f231961c2fdf95",
+  "sku": "pd3_xbox_dlc01_edition_compensation_bundle",
+  "name": "DLC01 Compensation Bundle XBox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "3ccd94b35ce044c591fc91b8dc99bb7c",
+    "0c7c02e5daa94ef08d48d09d348d1924",
+    "5f42ceb3a3614f97bdf0bd7180886864",
+    "a5388fa1d8ba440385d19c58a38cdae0",
+    "be29ce0f454846df93e0238b28451447"
+  ],
+  "itemQty": {
+    "0c7c02e5daa94ef08d48d09d348d1924": 1,
+    "3ccd94b35ce044c591fc91b8dc99bb7c": 1,
+    "5f42ceb3a3614f97bdf0bd7180886864": 1,
+    "a5388fa1d8ba440385d19c58a38cdae0": 1,
+    "be29ce0f454846df93e0238b28451447": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC01 Compensation Bundle XBox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T11:27:29.48Z",
+        "discountPurchaseAt": "2024-06-10T11:27:29.48Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T11:27:29.012Z",
+  "updatedAt": "2026-06-02T08:17:08.656Z"
+}

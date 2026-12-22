@@ -1,0 +1,39 @@
+{
+  "itemId": "f2ba09c7ca124697b5a51161a6abbc9c",
+  "sku": "pd3_cosmetics_charm_pp03_01",
+  "name": "Player Pack 03 Weapon Charm 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/WeaponCharm",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Player Pack 03 Weapon Charm 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 123,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 123,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-26T16:10:25.787Z",
+        "discountPurchaseAt": "2024-07-26T16:10:25.787Z"
+      }
+    ]
+  },
+  "createdAt": "2024-07-26T16:10:25.847Z",
+  "updatedAt": "2024-09-25T12:20:25.993Z"
+}

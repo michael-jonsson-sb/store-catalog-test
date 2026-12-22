@@ -1,0 +1,41 @@
+{
+  "itemId": "d29781a65aba46d992845258740f5799",
+  "sku": "secondaryslot7",
+  "name": "DEPRECATED Secondary Weapon Inventory Slot: Price Progression 7",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor",
+    "PriceProgression7",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "DEPRECATED Secondary Weapon Inventory Slot: Price Progression 7"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 750,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 750,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-07T15:38:12.042Z",
+        "discountPurchaseAt": "2022-11-07T15:38:12.042Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-07T15:38:11.714Z",
+  "updatedAt": "2024-09-25T12:20:02.592Z"
+}

@@ -1,0 +1,39 @@
+{
+  "itemId": "fac9506016924a20b137ee1896323091",
+  "sku": "pd3_emotes_thumbsup",
+  "name": "Emote Thumbs Up",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Emote Thumbs Up"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-05-04T11:58:17.989Z",
+        "discountPurchaseAt": "2026-05-04T11:58:17.989Z"
+      }
+    ]
+  },
+  "createdAt": "2026-05-04T11:58:17.837Z",
+  "updatedAt": "2026-08-12T08:17:11.176Z"
+}

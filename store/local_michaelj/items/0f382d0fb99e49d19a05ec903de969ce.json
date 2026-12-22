@@ -1,0 +1,40 @@
+{
+  "itemId": "0f382d0fb99e49d19a05ec903de969ce",
+  "sku": "pd3_playstation_gadgets_bolawrap",
+  "name": "Playstation Bolawrap",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Tools",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Bolawrap"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 820000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 820000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T09:32:57.593Z",
+  "updatedAt": "2026-11-19T15:03:58.577Z"
+}

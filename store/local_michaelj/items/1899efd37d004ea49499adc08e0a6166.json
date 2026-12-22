@@ -1,0 +1,38 @@
+{
+  "itemId": "1899efd37d004ea49499adc08e0a6166",
+  "sku": "pd3_xbox_wpn_assaultrifle_julius_vendor",
+  "name": "XBox AssaultRifle Julius Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox AssaultRifle Julius Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-04-02T08:14:12.343Z",
+  "updatedAt": "2026-11-19T15:03:56.44Z"
+}

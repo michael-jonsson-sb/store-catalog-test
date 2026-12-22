@@ -1,0 +1,75 @@
+{
+  "itemId": "cc49a6e2172b425b8756cfad54eb45e8",
+  "sku": "pd3_epic_bundle_fool_01",
+  "name": "Epic Bundle Fool  01",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Secondrow",
+    "PlatformOnly",
+    "epic",
+    "MarketDealVendor",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "1a977b69262342a792a256f058a7d205",
+    "803fc1abbb424c6ab2101dce91ae5f0f",
+    "6d5d4fe0f6fd4a91803277cfcb15926e",
+    "7bd7d7b4e41847639593eecaacd5bde8",
+    "2955cf3571b34af38d95d62c8c28602f",
+    "00aaea2d8638462e95ef8c89528a9b94",
+    "5213dae153be4fda9ad4f0ecb4db3bf0",
+    "e5074cfe2a3145949010c9ec0701111a",
+    "c2fc159e56c747249861a27666748cf3",
+    "eecb8423c13041609eb6b669c1343f3c",
+    "dcd2ea17e2da427fb5a6dc7a8e6f2f08",
+    "fda39832d6ae4beaa7f74b4d0feb964f"
+  ],
+  "itemQty": {
+    "00aaea2d8638462e95ef8c89528a9b94": 1,
+    "1a977b69262342a792a256f058a7d205": 1,
+    "2955cf3571b34af38d95d62c8c28602f": 1,
+    "5213dae153be4fda9ad4f0ecb4db3bf0": 1,
+    "6d5d4fe0f6fd4a91803277cfcb15926e": 1,
+    "7bd7d7b4e41847639593eecaacd5bde8": 1,
+    "803fc1abbb424c6ab2101dce91ae5f0f": 1,
+    "c2fc159e56c747249861a27666748cf3": 1,
+    "dcd2ea17e2da427fb5a6dc7a8e6f2f08": 1,
+    "e5074cfe2a3145949010c9ec0701111a": 1,
+    "eecb8423c13041609eb6b669c1343f3c": 1,
+    "fda39832d6ae4beaa7f74b4d0feb964f": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic Bundle Fool  01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-30T15:28:28.623Z",
+        "discountPurchaseAt": "2024-10-30T15:28:28.623Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--jacket-character-pack",
+    "FirstPartyProductId": "761d73e9dff24aa6875622935a88791b"
+  },
+  "createdAt": "2024-10-30T15:28:28.393Z",
+  "updatedAt": "2026-08-28T08:30:21.587Z"
+}

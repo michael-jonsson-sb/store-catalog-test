@@ -1,0 +1,38 @@
+{
+  "itemId": "6eb6ac89f9a4452d8208b7fc7d0f19cc",
+  "sku": "pd3_wpn_shotgun_justicar",
+  "name": "Shotgun Justicar",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Shotgun Justicar"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 190000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 190000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-02-18T09:41:53.988Z",
+  "updatedAt": "2026-11-19T15:03:58.28Z"
+}

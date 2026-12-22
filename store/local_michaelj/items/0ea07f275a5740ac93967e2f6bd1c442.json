@@ -1,0 +1,37 @@
+{
+  "itemId": "0ea07f275a5740ac93967e2f6bd1c442",
+  "sku": "pd3_mod_tas12_grip_diamondfriction",
+  "name": "MOD TAS12 Grip DiamondFriction",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD TAS12 Grip DiamondFriction"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T14:09:34.899Z",
+  "updatedAt": "2026-08-20T10:32:36.362Z"
+}

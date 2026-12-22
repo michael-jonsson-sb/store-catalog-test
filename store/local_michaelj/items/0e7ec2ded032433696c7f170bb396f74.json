@@ -1,0 +1,49 @@
+{
+  "itemId": "0e7ec2ded032433696c7f170bb396f74",
+  "sku": "pd3_epic_crimebond_saw",
+  "name": "Epic Crimebond Saw",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "2002e3629e084c7bb3128ece7b49b35a",
+    "5283407be03c4b34ab6a60ad770d79b7",
+    "c9b7c92523f94ee58f51f6d7bbbbffe8",
+    "b6117b8cea7c48f4817af9578fc3c8f9",
+    "a4e67c7cd2c74bf782b9ca7e52457bf1"
+  ],
+  "itemQty": {
+    "2002e3629e084c7bb3128ece7b49b35a": 1,
+    "5283407be03c4b34ab6a60ad770d79b7": 1,
+    "a4e67c7cd2c74bf782b9ca7e52457bf1": 1,
+    "b6117b8cea7c48f4817af9578fc3c8f9": 1,
+    "c9b7c92523f94ee58f51f6d7bbbbffe8": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic Crimebond Saw"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-01T12:56:00.601Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-01T12:56:56.582Z",
+  "updatedAt": "2026-09-01T12:59:56.58Z"
+}

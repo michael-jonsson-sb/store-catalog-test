@@ -1,0 +1,37 @@
+{
+  "itemId": "4aabe72d102b41cd9249bb77d6e0a704",
+  "sku": "pd3_cosmetic_mask_mould_remake_8",
+  "name": "Mask Mould Remake 8",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "RenownVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Mould Remake 8"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-10T05:51:54.718Z",
+  "updatedAt": "2026-11-27T09:44:48.354Z"
+}

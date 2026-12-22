@@ -1,0 +1,34 @@
+{
+  "itemId": "689f8954020d4bb28007bbe7dbc06c8f",
+  "sku": "pd3_spraycan_testcolor_3",
+  "name": "SprayCan TestColor 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "SprayCan TestColor 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 20,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 20,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T12:42:54.992Z",
+  "updatedAt": "2024-09-25T12:20:17.426Z"
+}

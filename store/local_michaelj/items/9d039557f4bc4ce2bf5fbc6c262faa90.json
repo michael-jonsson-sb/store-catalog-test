@@ -1,0 +1,59 @@
+{
+  "itemId": "9d039557f4bc4ce2bf5fbc6c262faa90",
+  "sku": "pd3_epic_crimebond_libertine",
+  "name": "Epic Crimebond Libertine",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "f902089fe4f24c29a87ac44893a8a45d",
+    "5401481c4e3d401d808f56789b3a4ae1",
+    "7e6ec7f8c60347f893936efbd38f81a9",
+    "6d11e9a748044b3bac48a25db662abe7",
+    "d58f224ef709494f8c8b812bf22f4ba1",
+    "8d492247c2134719ab08be5b21a52ec8",
+    "951433fd224d47a9b7dcd4ce14f039b7",
+    "a681cc0ee85e4afbae08f2bb7e260b72",
+    "28485a9efd7044b78053b1ea47c50608",
+    "61be5840157445d0893011f41a1451b2"
+  ],
+  "itemQty": {
+    "28485a9efd7044b78053b1ea47c50608": 1,
+    "5401481c4e3d401d808f56789b3a4ae1": 1,
+    "61be5840157445d0893011f41a1451b2": 1,
+    "6d11e9a748044b3bac48a25db662abe7": 1,
+    "7e6ec7f8c60347f893936efbd38f81a9": 1,
+    "8d492247c2134719ab08be5b21a52ec8": 1,
+    "951433fd224d47a9b7dcd4ce14f039b7": 1,
+    "a681cc0ee85e4afbae08f2bb7e260b72": 1,
+    "d58f224ef709494f8c8b812bf22f4ba1": 1,
+    "f902089fe4f24c29a87ac44893a8a45d": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic Crimebond Libertine"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-01T13:32:00.795Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-01T13:33:04.21Z",
+  "updatedAt": "2026-09-29T14:17:38.688Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "628cab3e75a64d139e57079e64a1fb90",
+  "sku": "pd3_epic_cosmetic_tailorpack_02_mask_03",
+  "name": "Epic Tailor pack 02 mask 03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Tailor pack 02 mask 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-03-06T10:39:57.785Z",
+  "updatedAt": "2026-11-19T15:04:01.681Z"
+}

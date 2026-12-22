@@ -1,0 +1,37 @@
+{
+  "itemId": "1379ec6871924d11926a5b1ea230fa0f",
+  "sku": "pd3_mod_se5_grip_sigmapane",
+  "name": "MOD SE5 Grip SigmaPane",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD SE5 Grip SigmaPane"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T13:45:47.114Z",
+  "updatedAt": "2026-08-20T10:32:36.267Z"
+}

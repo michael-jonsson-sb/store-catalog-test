@@ -1,0 +1,35 @@
+{
+  "itemId": "f487f0e3dea24e6da372bc00b9558a25",
+  "sku": "pd3_cosmetic_mask_material7",
+  "name": "DEPRECATED Mask Material 7",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/MaskMaterial",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Material 7"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 30000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 30000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-24T17:08:12.699Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-24T17:08:12.134Z",
+  "updatedAt": "2024-09-25T12:20:08.926Z"
+}

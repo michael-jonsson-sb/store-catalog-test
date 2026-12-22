@@ -1,0 +1,43 @@
+{
+  "itemId": "79fb7edfbf3d468dbb9154cdc94883a5",
+  "sku": "pd3_xbox_cosmetic_mask_gunslinger",
+  "name": "XBox Mask Gunslinger",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Mask Gunslinger"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 530000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 530000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 20
+  },
+  "createdAt": "2026-09-22T10:09:35.901Z",
+  "updatedAt": "2026-10-01T08:42:14.171Z"
+}

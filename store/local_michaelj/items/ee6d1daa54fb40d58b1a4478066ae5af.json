@@ -1,0 +1,50 @@
+{
+  "itemId": "ee6d1daa54fb40d58b1a4478066ae5af",
+  "sku": "pd3_cosmetics_twitch_drops_08_bundle_01",
+  "name": "Twitch Drops 08 Bundle01",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "3f4d3418ed9445b684c22a9bbd0954f5",
+    "010a9d2f78d94541ac6dac6233b45893",
+    "44e481a2cd1e49f9984abf11a803eab9",
+    "30199c9b17764545afbc56cd39f1564f",
+    "8d96476b6c254d4bb5088bebf571a9c8"
+  ],
+  "itemQty": {
+    "010a9d2f78d94541ac6dac6233b45893": 1,
+    "30199c9b17764545afbc56cd39f1564f": 1,
+    "3f4d3418ed9445b684c22a9bbd0954f5": 1,
+    "44e481a2cd1e49f9984abf11a803eab9": 1,
+    "8d96476b6c254d4bb5088bebf571a9c8": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Twitch Drops 08 Bundle01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 123,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 123,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-01-21T14:18:49.81Z",
+        "discountPurchaseAt": "2025-01-21T14:18:49.81Z"
+      }
+    ]
+  },
+  "createdAt": "2025-01-21T14:18:49.826Z",
+  "updatedAt": "2025-01-21T14:19:07.604Z"
+}

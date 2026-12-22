@@ -1,0 +1,37 @@
+{
+  "itemId": "a3f59bac11d640e7bb9c97db2039b2ee",
+  "sku": "pd3_weaponpattern_test_4",
+  "name": "WeaponPattern Test 4",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "WeaponPattern Test 4"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 20,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 20,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T13:40:24.416Z",
+  "updatedAt": "2024-09-25T12:20:02.208Z"
+}

@@ -1,0 +1,41 @@
+{
+  "itemId": "169724dd673740dc875bfaf0171d8eca",
+  "sku": "pd3_steam_western_collection_bundle_nitro",
+  "name": "Western collection Bundle Steam Nitro ",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "6eb6ac89f9a4452d8208b7fc7d0f19cc"
+  ],
+  "itemQty": {
+    "6eb6ac89f9a4452d8208b7fc7d0f19cc": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Western collection Bundle Steam Nitro "
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 696969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 696969,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-14T09:18:00.487Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-14T09:18:49.811Z",
+  "updatedAt": "2026-09-14T09:19:02.77Z"
+}

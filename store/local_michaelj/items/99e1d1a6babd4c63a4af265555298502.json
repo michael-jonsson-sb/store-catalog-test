@@ -1,0 +1,36 @@
+{
+  "itemId": "99e1d1a6babd4c63a4af265555298502",
+  "sku": "pd3_cosmetic_tailorpack_01_mask_03",
+  "name": "Tailor pack 01 mask 03",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/PremiumMask",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Tailor pack 01 mask 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-13T21:40:40.004Z",
+        "discountPurchaseAt": "2023-11-13T21:40:40.004Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-13T21:40:37.375Z",
+  "updatedAt": "2024-09-25T12:20:18.813Z"
+}

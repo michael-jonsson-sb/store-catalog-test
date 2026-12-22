@@ -1,0 +1,51 @@
+{
+  "itemId": "a438517cfff14ff69340c2052692c62f",
+  "sku": "pd3_steam_dlcdema_heist_pack",
+  "name": "Steam DLCdema Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "Featured",
+    "MarketDealVendor"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "b0ec6c5e15b947a79c1d60ca1ab4f719"
+  ],
+  "itemQty": {
+    "b0ec6c5e15b947a79c1d60ca1ab4f719": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam DLCdema Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-10-23T07:11:47.651Z",
+        "discountPurchaseAt": "2025-10-23T07:11:47.651Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "4129170"
+  },
+  "createdAt": "2025-10-23T07:11:54.531Z",
+  "updatedAt": "2026-04-01T11:05:46.143Z"
+}

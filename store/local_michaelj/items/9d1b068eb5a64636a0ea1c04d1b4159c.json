@@ -1,0 +1,39 @@
+{
+  "itemId": "9d1b068eb5a64636a0ea1c04d1b4159c",
+  "sku": "pd3_mod_foregrip_optimal",
+  "name": "MOD Foregrip Optimal",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Obsolete",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Foregrip Optimal"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-21T11:51:26.135Z",
+        "discountPurchaseAt": "2026-04-21T11:51:26.135Z"
+      }
+    ]
+  },
+  "createdAt": "2026-04-21T11:51:26.291Z",
+  "updatedAt": "2026-04-21T13:37:55.042Z"
+}

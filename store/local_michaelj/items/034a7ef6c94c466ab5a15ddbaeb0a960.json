@@ -1,0 +1,41 @@
+{
+  "itemId": "034a7ef6c94c466ab5a15ddbaeb0a960",
+  "sku": "pd3_playstation_character_star",
+  "name": "Playstation Character Star",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Character",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Character Star"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-28T13:47:22.171Z",
+        "discountPurchaseAt": "2024-08-28T13:47:22.171Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-28T13:47:20.749Z",
+  "updatedAt": "2026-05-07T09:22:33.141Z"
+}

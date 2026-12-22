@@ -1,0 +1,43 @@
+{
+  "itemId": "bf340fd0c94c44ed8f0addb227f9ddcf",
+  "sku": "pd3_playstation_cosmetics_suit_Corazon",
+  "name": "Playstation Suit Corazon",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Suit Corazon"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 370000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 370000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 15
+  },
+  "createdAt": "2026-11-12T09:36:02.419Z",
+  "updatedAt": "2026-11-19T15:04:03.563Z"
+}

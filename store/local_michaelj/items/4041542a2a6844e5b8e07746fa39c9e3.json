@@ -1,0 +1,66 @@
+{
+  "itemId": "4041542a2a6844e5b8e07746fa39c9e3",
+  "sku": "pd3_xbox_dlc03_weapon_pack",
+  "name": "XBox DLC03 Weapon pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "MarketDealVendor",
+    "ReportsTelemetry",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "cbe35ef9d5824baab371cc5195cb77d3",
+    "d12658538dae49beb6f842720491bbe7",
+    "c962424434064d0baa4a55a5663d1da7",
+    "7b12258d79fd4ff397072338f2330c9a",
+    "47a8bbc1729844f0809903c8d375422b",
+    "a5c31ea393c24182a6060e248bb60d1c",
+    "9017a168e3504f58ad450db1bf28515d",
+    "cc2ddb1b6788430cb318a03410d799a5"
+  ],
+  "itemQty": {
+    "47a8bbc1729844f0809903c8d375422b": 1,
+    "7b12258d79fd4ff397072338f2330c9a": 1,
+    "9017a168e3504f58ad450db1bf28515d": 1,
+    "a5c31ea393c24182a6060e248bb60d1c": 1,
+    "c962424434064d0baa4a55a5663d1da7": 1,
+    "cbe35ef9d5824baab371cc5195cb77d3": 1,
+    "cc2ddb1b6788430cb318a03410d799a5": 1,
+    "d12658538dae49beb6f842720491bbe7": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox DLC03 Weapon pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-01T12:21:08.321Z",
+        "discountPurchaseAt": "2024-07-01T12:21:08.321Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9NSQVWZ9RP8F"
+  },
+  "createdAt": "2024-07-01T12:20:39.501Z",
+  "updatedAt": "2026-08-27T14:58:01.636Z"
+}

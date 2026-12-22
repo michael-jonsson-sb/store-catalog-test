@@ -1,0 +1,37 @@
+{
+  "itemId": "9f5f304d079d4f3d999d36ddeb6c0274",
+  "sku": "pd3_mod_justicar_barrel_long",
+  "name": "MOD Justicar Barrel BigGame",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Justicar Barrel BigGame"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-12-09T11:25:36.049Z",
+  "updatedAt": "2026-08-20T10:32:36.496Z"
+}

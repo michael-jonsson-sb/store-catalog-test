@@ -1,0 +1,40 @@
+{
+  "itemId": "b5179102795e4f4284ce792e3c475e7b",
+  "sku": "pd3_slot_suit10",
+  "name": "Suit Inventory Slot: Price Progression 10",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PriceProgression10",
+    "TailorVendor",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit Inventory Slot: Price Progression 10"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 5,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 5,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-14T12:31:12.97Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-14T12:31:12.897Z",
+  "updatedAt": "2024-09-25T12:20:16.272Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "2cff487aad654158a48e6d01db5f9b66",
+  "sku": "pd3_xbox_cosmetic_mask_pattern_lemuerte_vendor",
+  "name": "XBox Mask Pattern Le Muerte Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Mask Pattern Le Muerte Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T21:21:25.484Z",
+  "updatedAt": "2026-10-01T11:19:16.08Z"
+}

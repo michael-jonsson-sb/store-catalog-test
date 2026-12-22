@@ -1,0 +1,37 @@
+{
+  "itemId": "4833aa6292044e258d1e4d5c0dda1d77",
+  "sku": "pd3_cosmetics_sticker_PATCH3_5_02",
+  "name": "PATCH3_5 Apocalypse Sticker 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "PATCH3_5 Apocalypse Sticker 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-04-07T13:31:47.174Z",
+  "updatedAt": "2026-11-23T10:34:17.222Z"
+}

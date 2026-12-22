@@ -1,0 +1,37 @@
+{
+  "itemId": "b5c8809b86e94f92bda29f6261833ba9",
+  "sku": "pd3_coin_goldmedium_reward1",
+  "name": "Gold Medium Reward",
+  "itemType": "COINS",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 25,
+  "stackable": true,
+  "categoryPath": "/Coin",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "targetCurrencyCode": "GOLD",
+  "localizations": {
+    "en-US": {
+      "title": "Gold Medium Reward"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 25,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 25,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-10-31T12:14:54.874Z",
+        "discountPurchaseAt": "2023-10-31T12:14:54.874Z"
+      }
+    ]
+  },
+  "createdAt": "2023-10-31T12:14:59.082Z",
+  "updatedAt": "2024-09-25T12:20:16.046Z"
+}

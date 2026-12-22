@@ -1,0 +1,41 @@
+{
+  "itemId": "d200bab30dfa44c48cc933d96344d3ea",
+  "sku": "secondaryslot3",
+  "name": "DEPRECATED Secondary Weapon Inventory Slot: Price Progression 3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor",
+    "PriceProgression3",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "DEPRECATED Secondary Weapon Inventory Slot: Price Progression 3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-07T15:31:54.339Z",
+        "discountPurchaseAt": "2022-11-07T15:31:54.339Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-07T15:31:54.016Z",
+  "updatedAt": "2024-09-25T12:20:02.626Z"
+}

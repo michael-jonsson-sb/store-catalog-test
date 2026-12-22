@@ -1,0 +1,37 @@
+{
+  "itemId": "7e4f058a2cc941a59add7c4c59657aef",
+  "sku": "pd3_mod_spearfish_grip_artisan",
+  "name": "MOD Spearfish Grip Artisan",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Grip",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Spearfish Grip Artisan"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-03-10T13:24:47.964Z",
+  "updatedAt": "2026-08-20T10:32:36.408Z"
+}

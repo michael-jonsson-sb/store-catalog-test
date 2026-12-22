@@ -1,0 +1,39 @@
+{
+  "itemId": "02ab3950ed6449778b5da04b6088c396",
+  "sku": "pd3_cosmetic_weapon_charm_dlc1",
+  "name": "Weapon Charm DLC1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/WeaponCharm",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Charm DLC1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 420,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 420,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-10-19T13:31:07.233Z",
+        "discountPurchaseAt": "2023-10-19T13:31:07.233Z"
+      }
+    ]
+  },
+  "createdAt": "2023-10-19T13:31:07.415Z",
+  "updatedAt": "2024-09-25T12:20:16.931Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "53686516071c4bdfafac19796e120ed0",
+  "sku": "pd3_xbox_cosmetics_suit_gunslinger",
+  "name": "XBox Suit Gunslinger",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Suit Gunslinger"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 390000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 390000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-21T20:46:01.132Z",
+  "updatedAt": "2026-09-30T19:34:08.545Z"
+}

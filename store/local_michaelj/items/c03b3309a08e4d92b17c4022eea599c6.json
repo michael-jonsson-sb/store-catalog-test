@@ -1,0 +1,40 @@
+{
+  "itemId": "c03b3309a08e4d92b17c4022eea599c6",
+  "sku": "pd3_playstation_cosmetic_mask_regulator",
+  "name": "Playstation Mask Regulator",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Mask Regulator"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 530000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 530000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-28T15:47:00.936Z",
+  "updatedAt": "2026-09-30T19:34:08.935Z"
+}

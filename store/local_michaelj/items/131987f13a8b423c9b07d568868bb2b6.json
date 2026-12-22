@@ -1,0 +1,42 @@
+{
+  "itemId": "131987f13a8b423c9b07d568868bb2b6",
+  "sku": "pd3_epic_heist_dema",
+  "name": "Heist DEMA Epic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "ReportingTelemetry",
+    "Epic",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist DEMA Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-10-23T11:43:44.387Z",
+        "discountPurchaseAt": "2025-10-23T11:43:44.387Z"
+      }
+    ]
+  },
+  "createdAt": "2025-10-23T11:43:51.506Z",
+  "updatedAt": "2026-05-07T09:22:29.563Z"
+}

@@ -1,0 +1,65 @@
+{
+  "itemId": "becda44ce4b64e699000e0396ab0375c",
+  "sku": "pd3_xbox_dlc01_weapon_pack",
+  "name": "XBox DLC01 Weapon pack ",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "d7c05809456a4b59862daf93bee918d5",
+    "b1ad1cc7397f40538f753d1974e5f4b2",
+    "288a5b2b80f9473596adc054d1c1e036",
+    "6a52497dd3d4478a84fcac39f2a74fa9",
+    "557cf775c0c5410bb984058a9b0bcbc9",
+    "47c03593c3b34b70a3406c26b751138b",
+    "bee4f3c0c90e47af9db5baa8093945ea",
+    "2f2e33a211414656944f60564124485d"
+  ],
+  "itemQty": {
+    "288a5b2b80f9473596adc054d1c1e036": 1,
+    "2f2e33a211414656944f60564124485d": 1,
+    "47c03593c3b34b70a3406c26b751138b": 1,
+    "557cf775c0c5410bb984058a9b0bcbc9": 1,
+    "6a52497dd3d4478a84fcac39f2a74fa9": 1,
+    "b1ad1cc7397f40538f753d1974e5f4b2": 1,
+    "bee4f3c0c90e47af9db5baa8093945ea": 1,
+    "d7c05809456a4b59862daf93bee918d5": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox DLC01 Weapon pack "
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-10T13:24:16.02Z",
+        "discountPurchaseAt": "2023-11-10T13:24:16.02Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9NWT03PQ7Z9F"
+  },
+  "createdAt": "2023-11-10T13:24:11.231Z",
+  "updatedAt": "2026-08-27T14:58:01.585Z"
+}

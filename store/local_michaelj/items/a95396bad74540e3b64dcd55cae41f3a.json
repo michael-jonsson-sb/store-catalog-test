@@ -1,0 +1,39 @@
+{
+  "itemId": "a95396bad74540e3b64dcd55cae41f3a",
+  "sku": "pd3_playstation_cosmetic_weapon_charm_dlc1",
+  "name": "Playstation Weapon Charm DLC1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Weapon Charm DLC1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-10T14:20:05.079Z",
+  "updatedAt": "2026-11-23T10:34:17.383Z"
+}

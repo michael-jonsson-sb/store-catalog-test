@@ -1,0 +1,37 @@
+{
+  "itemId": "d9ca61b7d4f8471fbd4c02aeff36c7bc",
+  "sku": "pd3_mod_barrelext_pipedsilencer_high",
+  "name": "MOD BarrelExt PipedSilencer High",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/BarrelExt",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD BarrelExt PipedSilencer High"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-25T14:27:02.515Z",
+  "updatedAt": "2026-08-20T10:32:37.15Z"
+}

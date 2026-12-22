@@ -1,0 +1,45 @@
+{
+  "itemId": "443db08580da4374ac728155cb62974d",
+  "sku": "pd3_playstation_heist_shiya",
+  "name": "Heist SHIYA Playstation",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "MarketDealVendor",
+    "Playstation",
+    "ReportsTelemetry",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist SHIYA Playstation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-07-04T09:10:33.899Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "PD3SHIYA000000EU"
+  },
+  "createdAt": "2025-07-04T09:10:34.2Z",
+  "updatedAt": "2026-05-07T09:22:29.479Z"
+}

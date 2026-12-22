@@ -1,0 +1,44 @@
+{
+  "itemId": "9d2ac6a77660425b948b314c4049f054",
+  "sku": "pd3_steam_character_star",
+  "name": "Steam Character Star",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Character",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Character Star"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-28T13:45:35.169Z",
+        "discountPurchaseAt": "2024-08-28T13:45:35.169Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrl": "https://store.steampowered.com/app/3214920/PAYDAY_3_Houston_Character_Pack/"
+  },
+  "createdAt": "2024-08-28T13:45:33.973Z",
+  "updatedAt": "2026-05-07T09:22:33.785Z"
+}

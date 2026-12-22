@@ -1,0 +1,44 @@
+{
+  "itemId": "0dfbf28b08594ccca6605d081feee94f",
+  "sku": "pd3_epic_mod_saw_barrel_silent",
+  "name": "Epic MOD SAW Barrel Silent",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk/SAW",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic MOD SAW Barrel Silent"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 500000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 500000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 5
+  },
+  "createdAt": "2026-08-27T12:23:08.917Z",
+  "updatedAt": "2026-10-01T08:34:00.325Z"
+}

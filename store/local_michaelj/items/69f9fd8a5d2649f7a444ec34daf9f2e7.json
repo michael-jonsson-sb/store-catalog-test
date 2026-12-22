@@ -1,0 +1,80 @@
+{
+  "itemId": "69f9fd8a5d2649f7a444ec34daf9f2e7",
+  "sku": "qa_dlc01_epic",
+  "name": "QA - DLC01 Epic",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "93857e9d9afa42fd8125e606aafa29dd",
+    "3e72bca3f6e84e328613586fb79d0645",
+    "ec89f45e1525406186418a8f7c5dac9d",
+    "e291495569d54a57805f2d969c8a37ef",
+    "b6ddf9fa98d6414cb0c4c7aba525a658",
+    "113a3c2236764f5e860340e8a458d6af",
+    "c6f35565a7544ebfa8ded930f947fa7a",
+    "73d53ca45b4d435f9c30064375617f9b",
+    "87199b170c76477a94c0c0a4155c91fe",
+    "d54bc18058ad4bd39bcf9dadf55cc41b",
+    "ef7b4ba798a546629b612c66491a143b",
+    "91464fb46e5540b1882764448d932496",
+    "155fe12535c44cfe8d722050e4c0344c",
+    "f402a493d4ba4580b8729bc7cecf1573",
+    "6e3d405c69284da2b3e737a61e1bd774",
+    "9fb63428d3ab4e5d88149a17e5b3d907",
+    "4d67941287824a959340924ba12510ad",
+    "7977fb93a881485c8ecf3f30928a2f65"
+  ],
+  "itemQty": {
+    "113a3c2236764f5e860340e8a458d6af": 1,
+    "155fe12535c44cfe8d722050e4c0344c": 1,
+    "3e72bca3f6e84e328613586fb79d0645": 1,
+    "4d67941287824a959340924ba12510ad": 1,
+    "6e3d405c69284da2b3e737a61e1bd774": 1,
+    "73d53ca45b4d435f9c30064375617f9b": 1,
+    "7977fb93a881485c8ecf3f30928a2f65": 1,
+    "87199b170c76477a94c0c0a4155c91fe": 1,
+    "91464fb46e5540b1882764448d932496": 1,
+    "93857e9d9afa42fd8125e606aafa29dd": 1,
+    "9fb63428d3ab4e5d88149a17e5b3d907": 1,
+    "b6ddf9fa98d6414cb0c4c7aba525a658": 1,
+    "c6f35565a7544ebfa8ded930f947fa7a": 1,
+    "d54bc18058ad4bd39bcf9dadf55cc41b": 1,
+    "e291495569d54a57805f2d969c8a37ef": 1,
+    "ec89f45e1525406186418a8f7c5dac9d": 1,
+    "ef7b4ba798a546629b612c66491a143b": 1,
+    "f402a493d4ba4580b8729bc7cecf1573": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "QA - DLC01 Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-23T11:51:25.539Z",
+        "discountPurchaseAt": "2024-08-23T11:51:25.539Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-23T11:51:25.575Z",
+  "updatedAt": "2026-06-02T08:17:08.441Z"
+}

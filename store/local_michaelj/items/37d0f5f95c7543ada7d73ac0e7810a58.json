@@ -1,0 +1,42 @@
+{
+  "itemId": "37d0f5f95c7543ada7d73ac0e7810a58",
+  "sku": "pd3_cosmetic_weapon_sticker_stpatch_05_twitch_drops_02",
+  "name": "Weapon Sticker STPatch 05 Twitch Drops 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "Inexhaustible",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Sticker STPatch 05 Twitch Drops 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2024-10-18T15:32:52.125Z",
+  "updatedAt": "2026-11-23T10:34:16.92Z"
+}

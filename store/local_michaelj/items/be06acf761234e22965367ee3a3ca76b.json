@@ -1,0 +1,52 @@
+{
+  "itemId": "be06acf761234e22965367ee3a3ca76b",
+  "sku": "pd3_twitch_drops_bundle_03",
+  "name": "Twitch drops set 03",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "dd254a19c8814ae2b0666760fb0421e9",
+    "2d3c8307a8e645d6a0408eb4dd937637",
+    "f0112f16c9e548a08f6c414db42ec666",
+    "638406e4edcf482197c9b276d1fd006a",
+    "a3ffd1873ff9499ba6af92a3694315d6",
+    "1994c9bca6d04b4d9baee6b88e47adad"
+  ],
+  "itemQty": {
+    "1994c9bca6d04b4d9baee6b88e47adad": 1,
+    "2d3c8307a8e645d6a0408eb4dd937637": 1,
+    "638406e4edcf482197c9b276d1fd006a": 1,
+    "a3ffd1873ff9499ba6af92a3694315d6": 1,
+    "dd254a19c8814ae2b0666760fb0421e9": 1,
+    "f0112f16c9e548a08f6c414db42ec666": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Twitch drops set 03"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 123,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 123,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-07T19:43:20.862Z",
+        "discountPurchaseAt": "2024-08-07T19:43:20.862Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-07T19:43:20.918Z",
+  "updatedAt": "2024-09-25T12:20:25.659Z"
+}

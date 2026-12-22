@@ -1,0 +1,59 @@
+{
+  "itemId": "e16d2e4620f24ff889b887012275053e",
+  "sku": "pd3_xbox_crimebond_master_thief",
+  "name": "XBox Crimebond Master Thief",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "ece8a8b9b2324d14a437faa86c9c3428",
+    "d26c3798b52241a6bd61c4f38dd305b1",
+    "8c0393d684054320a615873ed218ae95",
+    "33eba7a767b54477b3e7513a5d5bebaf",
+    "bf20c2e29de44a13aa769dc931d833cb",
+    "f5669f6adb7547f8b27ade5d11f42dfc",
+    "05dd3794fc824753beb45934f3f4bec2",
+    "2d3fbfcae0e9424ea0bb25cd7342fdba",
+    "6394964d63d745d3abb82b7326dc6f66",
+    "74ce585b67e34ed7bc3d8f7f794d66f2"
+  ],
+  "itemQty": {
+    "05dd3794fc824753beb45934f3f4bec2": 1,
+    "2d3fbfcae0e9424ea0bb25cd7342fdba": 1,
+    "33eba7a767b54477b3e7513a5d5bebaf": 1,
+    "6394964d63d745d3abb82b7326dc6f66": 1,
+    "74ce585b67e34ed7bc3d8f7f794d66f2": 1,
+    "8c0393d684054320a615873ed218ae95": 1,
+    "bf20c2e29de44a13aa769dc931d833cb": 1,
+    "d26c3798b52241a6bd61c4f38dd305b1": 1,
+    "ece8a8b9b2324d14a437faa86c9c3428": 1,
+    "f5669f6adb7547f8b27ade5d11f42dfc": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox Crimebond Master Thief"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-01T13:22:00.918Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-01T13:22:35.933Z",
+  "updatedAt": "2026-09-29T14:14:52.548Z"
+}

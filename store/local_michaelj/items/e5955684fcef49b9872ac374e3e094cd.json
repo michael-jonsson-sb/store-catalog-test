@@ -1,0 +1,40 @@
+{
+  "itemId": "e5955684fcef49b9872ac374e3e094cd",
+  "sku": "pd3_xbox_cosmetic_emote_321go",
+  "name": "XBox Emote 321 Go",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Emote 321 Go"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 740000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 740000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-19T08:54:15.345Z",
+  "updatedAt": "2026-11-04T13:01:07.868Z"
+}

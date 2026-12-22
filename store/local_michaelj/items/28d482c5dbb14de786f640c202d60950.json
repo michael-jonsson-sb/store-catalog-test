@@ -1,0 +1,42 @@
+{
+  "itemId": "28d482c5dbb14de786f640c202d60950",
+  "sku": "pd3_cosmetic_weapon_charm_pd2promo6",
+  "name": "PD2 Promo Charm 6",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "RarityEpic",
+    "PD2Promo",
+    "Premium",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD2 Promo Charm 6"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-22T14:37:28.832Z",
+        "discountPurchaseAt": "2023-02-22T14:37:28.832Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-22T14:37:28.793Z",
+  "updatedAt": "2026-09-02T14:46:13.193Z"
+}

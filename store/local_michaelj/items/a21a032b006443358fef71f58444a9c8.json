@@ -1,0 +1,40 @@
+{
+  "itemId": "a21a032b006443358fef71f58444a9c8",
+  "sku": "pd3_slot_mask4",
+  "name": "Mask Inventory Slot: Price Progression 4",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor",
+    "PriceProgression4",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Inventory Slot: Price Progression 4"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-14T10:02:39.719Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-14T10:02:39.712Z",
+  "updatedAt": "2024-09-25T12:20:10.338Z"
+}

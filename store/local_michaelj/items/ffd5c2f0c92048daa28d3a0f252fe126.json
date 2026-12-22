@@ -1,0 +1,44 @@
+{
+  "itemId": "ffd5c2f0c92048daa28d3a0f252fe126",
+  "sku": "pd3_steam_wpn_dual_grimshot",
+  "name": "Steam Dual Grimshot",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Dual Grimshot"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1450000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1450000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 55
+  },
+  "createdAt": "2026-09-17T15:33:36.639Z",
+  "updatedAt": "2026-10-01T11:38:46.965Z"
+}

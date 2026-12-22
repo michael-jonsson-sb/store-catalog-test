@@ -1,0 +1,42 @@
+{
+  "itemId": "d773dcdc16e348e3b3e3eca201adcc99",
+  "sku": "pd3_xbox_heist_data_center",
+  "name": "Heist Data Center Xbox",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "ReportsTelemetry",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Data Center Xbox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-02T12:35:48.073Z",
+        "discountPurchaseAt": "2023-11-02T12:35:48.073Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-02T12:35:47.654Z",
+  "updatedAt": "2026-05-07T09:22:29.137Z"
+}

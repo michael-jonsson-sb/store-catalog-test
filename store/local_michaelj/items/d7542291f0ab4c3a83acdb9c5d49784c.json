@@ -1,0 +1,77 @@
+{
+  "itemId": "d7542291f0ab4c3a83acdb9c5d49784c",
+  "sku": "pd3_epic_dlc09_weapon_pack",
+  "name": "DLC09 Weapon Pack Epic",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "61c2cf57caa74079a30faa2e15d81e0c",
+    "3d8fd95f48de49509f7016046a21548d",
+    "2675ac59f82447cdbc72e3c0ba6c91ea",
+    "6e9ceb6412bc4d11869cd48db51241eb",
+    "bd98b3c2788a47d5828464915f728267",
+    "5829b228717d4b6fb8aaff6861a9d27b",
+    "b74e8146ed1241b7aa14b48613633c9a",
+    "e6d20864061745b189d48ee700b9044d",
+    "4acc5d28c9074b8f9438b5cd00019b12",
+    "d611e35167f94fb480961206c35e7ae2",
+    "2f235a75e5b1437783d740deb2246a81",
+    "efe3c57b1ab149e0be293db981ab6ae2",
+    "9bd28e5e79bd4500ba968a32b252ba4a",
+    "d7b25398b4f24b4d8e5d2eb45db25b3b",
+    "d18c74c8debe4415ba0fd5ee6ca88e3f"
+  ],
+  "itemQty": {
+    "2675ac59f82447cdbc72e3c0ba6c91ea": 1,
+    "2f235a75e5b1437783d740deb2246a81": 1,
+    "3d8fd95f48de49509f7016046a21548d": 1,
+    "4acc5d28c9074b8f9438b5cd00019b12": 1,
+    "5829b228717d4b6fb8aaff6861a9d27b": 1,
+    "61c2cf57caa74079a30faa2e15d81e0c": 1,
+    "6e9ceb6412bc4d11869cd48db51241eb": 1,
+    "9bd28e5e79bd4500ba968a32b252ba4a": 1,
+    "b74e8146ed1241b7aa14b48613633c9a": 1,
+    "bd98b3c2788a47d5828464915f728267": 1,
+    "d18c74c8debe4415ba0fd5ee6ca88e3f": 1,
+    "d611e35167f94fb480961206c35e7ae2": 1,
+    "d7b25398b4f24b4d8e5d2eb45db25b3b": 1,
+    "e6d20864061745b189d48ee700b9044d": 1,
+    "efe3c57b1ab149e0be293db981ab6ae2": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC09 Weapon Pack Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-04-02T11:13:14.46Z",
+        "discountPurchaseAt": "2026-04-02T11:13:14.46Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "2b719414895d4de295e6f66b8e2b4b86"
+  },
+  "createdAt": "2026-04-02T11:13:15.15Z",
+  "updatedAt": "2026-08-28T08:30:21.98Z"
+}

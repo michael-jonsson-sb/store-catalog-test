@@ -1,0 +1,37 @@
+{
+  "itemId": "4ffb858730b5479884e463243ce15b08",
+  "sku": "pd3_cosmetic_weapon_charm5",
+  "name": "Weapon Charm 5",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Weapon Charm 5"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 3000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 3000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-11-24T19:40:06.633Z",
+  "updatedAt": "2026-11-27T09:44:48.553Z"
+}

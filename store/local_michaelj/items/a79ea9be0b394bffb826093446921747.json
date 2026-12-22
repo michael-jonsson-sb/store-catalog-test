@@ -1,0 +1,50 @@
+{
+  "itemId": "a79ea9be0b394bffb826093446921747",
+  "sku": "pd3_stpatch_05_twitch_drops_bundle",
+  "name": "STPatch 05 Twitch Drops Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "fa2deae8742b4b48b704932dd4645046",
+    "57b2985124404e8bb56844ecab813480",
+    "d80e590bd90a42149452f18e789f5481",
+    "37d0f5f95c7543ada7d73ac0e7810a58",
+    "7a30abbf0dec4c6c832fc8ad2f3baf86"
+  ],
+  "itemQty": {
+    "37d0f5f95c7543ada7d73ac0e7810a58": 1,
+    "57b2985124404e8bb56844ecab813480": 1,
+    "7a30abbf0dec4c6c832fc8ad2f3baf86": 1,
+    "d80e590bd90a42149452f18e789f5481": 1,
+    "fa2deae8742b4b48b704932dd4645046": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "STPatch 05 Twitch Drops Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-18T15:36:09.292Z",
+        "discountPurchaseAt": "2024-10-18T15:36:09.292Z"
+      }
+    ]
+  },
+  "createdAt": "2024-10-18T15:36:08.466Z",
+  "updatedAt": "2024-10-18T15:36:16.465Z"
+}

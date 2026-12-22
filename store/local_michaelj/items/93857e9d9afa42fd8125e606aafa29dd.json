@@ -1,0 +1,42 @@
+{
+  "itemId": "93857e9d9afa42fd8125e606aafa29dd",
+  "sku": "pd3_epic_heist_data_center",
+  "name": "Heist Data Center Epic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "ReportsTelemetry",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Data Center Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-02T12:36:25.872Z",
+        "discountPurchaseAt": "2023-11-02T12:36:25.872Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-02T12:36:25.444Z",
+  "updatedAt": "2026-05-07T09:22:28.753Z"
+}

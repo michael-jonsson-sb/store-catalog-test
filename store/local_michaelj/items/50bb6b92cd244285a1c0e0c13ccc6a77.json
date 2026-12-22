@@ -1,0 +1,57 @@
+{
+  "itemId": "50bb6b92cd244285a1c0e0c13ccc6a77",
+  "sku": "pd3_steam_character_bundle_star",
+  "name": "Steam Star Character Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Character",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "9d2ac6a77660425b948b314c4049f054",
+    "297a736004004feabd43016ca3eee58e",
+    "7f9e39ffb0a445f59458aae5c4d08f2c",
+    "951b3ebe825046d5a514f89071bbd960",
+    "0aa441a5b86f4db9ae407accc007520b"
+  ],
+  "itemQty": {
+    "0aa441a5b86f4db9ae407accc007520b": 1,
+    "297a736004004feabd43016ca3eee58e": 1,
+    "7f9e39ffb0a445f59458aae5c4d08f2c": 1,
+    "951b3ebe825046d5a514f89071bbd960": 1,
+    "9d2ac6a77660425b948b314c4049f054": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Star Character Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 993,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 993,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-26T14:10:15.376Z",
+        "discountPurchaseAt": "2024-08-26T14:10:15.376Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "3214920"
+  },
+  "createdAt": "2024-08-26T14:10:14.375Z",
+  "updatedAt": "2026-03-09T16:48:11.637Z"
+}

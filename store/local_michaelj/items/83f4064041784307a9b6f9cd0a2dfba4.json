@@ -1,0 +1,40 @@
+{
+  "itemId": "83f4064041784307a9b6f9cd0a2dfba4",
+  "sku": "pd3_slot_secondary2",
+  "name": "Secondary Weapon Inventory Slot: Price Progression 2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor",
+    "PriceProgression2",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Secondary Weapon Inventory Slot: Price Progression 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-01-02T13:27:51.629Z"
+      }
+    ]
+  },
+  "createdAt": "2023-01-02T13:27:51.405Z",
+  "updatedAt": "2024-09-25T12:20:09.643Z"
+}

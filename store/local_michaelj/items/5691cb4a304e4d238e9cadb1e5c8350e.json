@@ -1,0 +1,59 @@
+{
+  "itemId": "5691cb4a304e4d238e9cadb1e5c8350e",
+  "sku": "pd3_epic_crimebond_punk",
+  "name": "Epic Crimebond Punk",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "ee788766e376450f8538335c7688e68f",
+    "d0842a2c01494f02a304a16d799c09b2",
+    "97890e91637d4358a1f1f8cfbacfcf3b",
+    "37189de2b1594c208dfc1d9ea44b967a",
+    "986625ddea294af7aa2cc9d90b14bb17",
+    "3c6454d3dfa54150832da1f44741ab54",
+    "b7cf7dd08cdd4d5e9b8a9d6046b25ef7",
+    "56d3f68803bd4110b74d872bfc4fafbe",
+    "aab24204fab2417f921fea304abe5909",
+    "ab50145e0eb74dec888b647ff348c285"
+  ],
+  "itemQty": {
+    "37189de2b1594c208dfc1d9ea44b967a": 1,
+    "3c6454d3dfa54150832da1f44741ab54": 1,
+    "56d3f68803bd4110b74d872bfc4fafbe": 1,
+    "97890e91637d4358a1f1f8cfbacfcf3b": 1,
+    "986625ddea294af7aa2cc9d90b14bb17": 1,
+    "aab24204fab2417f921fea304abe5909": 1,
+    "ab50145e0eb74dec888b647ff348c285": 1,
+    "b7cf7dd08cdd4d5e9b8a9d6046b25ef7": 1,
+    "d0842a2c01494f02a304a16d799c09b2": 1,
+    "ee788766e376450f8538335c7688e68f": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic Crimebond Punk"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-01T13:44:00.117Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-01T13:44:10.424Z",
+  "updatedAt": "2026-09-29T14:17:38.589Z"
+}

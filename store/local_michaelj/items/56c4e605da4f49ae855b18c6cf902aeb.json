@@ -1,0 +1,40 @@
+{
+  "itemId": "56c4e605da4f49ae855b18c6cf902aeb",
+  "sku": "pd3_playstation_cosmetic_emote_321go",
+  "name": "Playstation Emote 321 Go",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PlayerEmote",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Emote 321 Go"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 740000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 740000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-19T08:54:15.02Z",
+  "updatedAt": "2026-11-04T13:01:07.852Z"
+}

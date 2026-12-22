@@ -1,0 +1,37 @@
+{
+  "itemId": "a88a58f6d8bd41679f212c27d9a1141d",
+  "sku": "pd3_mod_pflk_stock_adaptable",
+  "name": "MOD PFLK Stock Adaptable",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Stock",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD PFLK Stock Adaptable"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-04-10T09:09:58.609Z",
+  "updatedAt": "2026-08-20T10:32:35.128Z"
+}

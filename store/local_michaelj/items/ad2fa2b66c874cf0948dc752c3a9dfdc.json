@@ -1,0 +1,68 @@
+{
+  "itemId": "ad2fa2b66c874cf0948dc752c3a9dfdc",
+  "sku": "pd3_playstation_dlc04_weapon_pack",
+  "name": "PlayStation DLC04 Weapon pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "75d66277d7184cf3a4d0afcf39372b9e",
+    "374fdc6e50f9489987fc57a7c9b10058",
+    "b7021ba731b34d529faacb018d3bcac6",
+    "8bf26d0f703a47c19c53ca14213c0571",
+    "84c0662b00c746fc89346c63e131f1f9",
+    "d621d05a02a64396a5b9dea209eaf60f",
+    "c3734b25b1f149e2975185bce29a051c",
+    "4fcb1715057b4eabb134232814502fba"
+  ],
+  "itemQty": {
+    "374fdc6e50f9489987fc57a7c9b10058": 1,
+    "4fcb1715057b4eabb134232814502fba": 1,
+    "75d66277d7184cf3a4d0afcf39372b9e": 1,
+    "84c0662b00c746fc89346c63e131f1f9": 1,
+    "8bf26d0f703a47c19c53ca14213c0571": 1,
+    "b7021ba731b34d529faacb018d3bcac6": 1,
+    "c3734b25b1f149e2975185bce29a051c": 1,
+    "d621d05a02a64396a5b9dea209eaf60f": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "PlayStation DLC04 Weapon pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-25T12:13:48.013Z",
+        "discountPurchaseAt": "2024-07-25T12:13:48.013Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PD3WEAPONCHAP4AS",
+    "FirstPartyProductId-EU": "PD3WEAPONCHAP4EU",
+    "FirstPartyProductId-JP": "PD3WEAPONCHAP4JP",
+    "FirstPartyProductId-US": "PD3WEAPONCHAP4US"
+  },
+  "createdAt": "2024-07-25T12:13:13.846Z",
+  "updatedAt": "2026-08-27T15:08:18.718Z"
+}

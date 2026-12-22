@@ -1,0 +1,37 @@
+{
+  "itemId": "9a288aecb75443239505f9c8cac8c7d4",
+  "sku": "pd3_weaponcharm_hardcore_shark",
+  "name": "Loan Sharke",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "Challenge"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Loan Sharke"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-06T04:51:34.228Z",
+  "updatedAt": "2026-11-26T08:53:46.052Z"
+}

@@ -1,0 +1,42 @@
+{
+  "itemId": "1994c9bca6d04b4d9baee6b88e47adad",
+  "sku": "pd3_cosmetics_pattern_dlc04_twitch_02",
+  "name": "DLC04 Twitch Drops Mask Pattern 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/MaskPattern",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "Inexhaustible",
+    "RenownVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "DLC04 Twitch Drops Mask Pattern 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 10
+  },
+  "createdAt": "2024-08-04T17:58:46.431Z",
+  "updatedAt": "2026-11-27T09:44:49.331Z"
+}

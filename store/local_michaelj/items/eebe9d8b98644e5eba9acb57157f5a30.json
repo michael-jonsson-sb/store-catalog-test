@@ -1,0 +1,40 @@
+{
+  "itemId": "eebe9d8b98644e5eba9acb57157f5a30",
+  "sku": "pd3_steam_wpn_preset_wild",
+  "name": "Steam Wild Preset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Wild Preset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-02T07:21:43.823Z",
+  "updatedAt": "2026-11-04T13:01:07.122Z"
+}

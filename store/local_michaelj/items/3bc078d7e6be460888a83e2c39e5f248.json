@@ -1,0 +1,34 @@
+{
+  "itemId": "3bc078d7e6be460888a83e2c39e5f248",
+  "sku": "pd3_cosmetic_dlc_01_premiummask_02",
+  "name": "Premium Mask Almir",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Premium Mask Almir"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-11-13T21:47:19.631Z",
+  "updatedAt": "2026-11-23T10:34:14.695Z"
+}

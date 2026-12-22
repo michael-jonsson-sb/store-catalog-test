@@ -1,0 +1,38 @@
+{
+  "itemId": "c8cb556b24834c7da9dd6247aa43fecb",
+  "sku": "pd3_xbox_cosmetic_mask_premium_preorder",
+  "name": "XBox Premium Mask - Preorder",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Premium Mask - Preorder"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-09-07T16:36:45.618Z",
+  "updatedAt": "2026-11-23T10:34:14.531Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "b361476205fc4e94a7fe9ccd16d4586e",
+  "sku": "pd3_wpn_assaultrifle_car4",
+  "name": "AssaultRifle CAR4",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "AssaultRifle CAR4"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 225000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 225000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2021-11-01T08:55:29.927Z",
+  "updatedAt": "2026-11-19T15:03:55.95Z"
+}

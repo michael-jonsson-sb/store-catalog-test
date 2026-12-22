@@ -1,0 +1,39 @@
+{
+  "itemId": "92cc3661ef3a40629d2060919005efb2",
+  "sku": "pd3_epic_weapon_charm_GoldCoin_01",
+  "name": "Epic DLC02 PP02 Weapon Charm GoldCoin 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLC02 PP02 Weapon Charm GoldCoin 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-05-14T15:08:46.569Z",
+  "updatedAt": "2026-11-19T15:26:32.675Z"
+}

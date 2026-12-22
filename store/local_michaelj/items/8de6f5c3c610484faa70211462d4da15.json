@@ -1,0 +1,35 @@
+{
+  "itemId": "8de6f5c3c610484faa70211462d4da15",
+  "sku": "pd3_cosmetic_mask_material9",
+  "name": "DEPRECATED Mask Material 9",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/MaskMaterial",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Material 9"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-24T17:09:27.77Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-24T17:09:27.207Z",
+  "updatedAt": "2024-09-25T12:20:08.89Z"
+}

@@ -1,0 +1,43 @@
+{
+  "itemId": "94913ba9c3224e568ad81f6be868f68b",
+  "sku": "pd3_steam_throwable_marker",
+  "name": "Steam Marker Drone",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Throwables",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Marker Drone"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 660000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 660000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 25
+  },
+  "createdAt": "2026-11-11T21:08:52.676Z",
+  "updatedAt": "2026-11-19T15:03:58.376Z"
+}

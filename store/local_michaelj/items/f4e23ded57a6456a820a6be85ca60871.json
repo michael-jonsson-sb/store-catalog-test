@@ -1,0 +1,57 @@
+{
+  "itemId": "f4e23ded57a6456a820a6be85ca60871",
+  "sku": "pd3_playstation_crimebond_sheriff",
+  "name": "Playstation Crimebond Sheriff",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "90a711461d2d4ef0bf18bfd679edb1f4",
+    "33e2402c738243f5837b9d8ec069f774",
+    "6773507c85b04caaab8ecd858a0c8f21",
+    "0161a9ec7922456185a2884a2562019f",
+    "04f4fb915af344b1ab5f45f44ab1a55c",
+    "c4ad54c4fcbb4774a304266b59503b31",
+    "e3e88627168648acab0274a86bae67ed",
+    "25709bcec9904f01b2773fbed3c2af87",
+    "cfd34c7c7fc14fdaaba019ed1d238c08"
+  ],
+  "itemQty": {
+    "0161a9ec7922456185a2884a2562019f": 1,
+    "04f4fb915af344b1ab5f45f44ab1a55c": 1,
+    "25709bcec9904f01b2773fbed3c2af87": 1,
+    "33e2402c738243f5837b9d8ec069f774": 1,
+    "6773507c85b04caaab8ecd858a0c8f21": 1,
+    "90a711461d2d4ef0bf18bfd679edb1f4": 1,
+    "c4ad54c4fcbb4774a304266b59503b31": 1,
+    "cfd34c7c7fc14fdaaba019ed1d238c08": 1,
+    "e3e88627168648acab0274a86bae67ed": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Crimebond Sheriff"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:34:00.813Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-01T09:35:09.134Z",
+  "updatedAt": "2026-10-07T07:49:51.56Z"
+}

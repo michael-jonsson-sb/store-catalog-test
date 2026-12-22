@@ -1,0 +1,40 @@
+{
+  "itemId": "f851b22d0e78487ba93974f9cb2d29a8",
+  "sku": "pd3_cosmetic_almir_mask_01",
+  "name": "Cosmetic Mask Almir",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Cosmetic Mask Almir"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 20
+  },
+  "createdAt": "2024-01-10T15:01:48.09Z",
+  "updatedAt": "2026-10-21T13:01:56.652Z"
+}

@@ -1,0 +1,40 @@
+{
+  "itemId": "b49bb739e4fe45c69f28ff50d81afe20",
+  "sku": "pd3_steam_placeable_support",
+  "name": "Steam Support Drone",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Placeable",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Support Drone"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 790000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 790000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T09:33:40.617Z",
+  "updatedAt": "2026-11-19T15:03:58.504Z"
+}

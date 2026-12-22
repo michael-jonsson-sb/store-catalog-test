@@ -1,0 +1,40 @@
+{
+  "itemId": "40d58111f6574c2a9a8d5972a8a525c0",
+  "sku": "pd3_epic_wpn_preset_wild",
+  "name": "Epic Wild Preset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Wild Preset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-02T07:21:43.522Z",
+  "updatedAt": "2026-11-04T13:01:07.105Z"
+}

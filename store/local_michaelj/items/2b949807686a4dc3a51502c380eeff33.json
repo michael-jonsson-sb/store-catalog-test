@@ -1,0 +1,38 @@
+{
+  "itemId": "2b949807686a4dc3a51502c380eeff33",
+  "sku": "pd3_weapon_charm_GoldCoin_01",
+  "name": "DLC02 PP02 Weapon Charm GoldCoin 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/WeaponCharm",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "DLC02 PP02 Weapon Charm GoldCoin 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-03T12:56:53.794Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-03T12:56:53.802Z",
+  "updatedAt": "2024-09-25T12:20:22.402Z"
+}

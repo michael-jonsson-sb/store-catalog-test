@@ -1,0 +1,43 @@
+{
+  "itemId": "adf96303d36b4b0f83781de5ba1e301c",
+  "sku": "pd3_xbox_wpn_assaultrifle_chs3",
+  "name": "XBox AssaultRifle CHS3",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox AssaultRifle CHS3"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrl": "https://www.xbox.com/sv-SE/games/store/payday-3-houston-breakout-weapon-pack/9NSQVWZ9RP8F/0010/"
+  },
+  "createdAt": "2024-06-24T13:09:01.093Z",
+  "updatedAt": "2026-11-19T15:03:56.301Z"
+}

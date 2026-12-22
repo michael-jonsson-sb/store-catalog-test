@@ -1,0 +1,45 @@
+{
+  "itemId": "87a7fa3d1d3d4e48be16d898b519d95e",
+  "sku": "pd3_xbox_wpn_preset_westwood",
+  "name": "XBox Westwood Preset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "XBox",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "XBox Westwood Preset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-06-15T13:52:17.693Z",
+        "discountPurchaseAt": "2026-06-15T13:52:17.693Z"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-06-15T13:52:30.398Z",
+  "updatedAt": "2026-08-31T13:52:11.937Z"
+}

@@ -1,0 +1,38 @@
+{
+  "itemId": "9213f1aa23e84cd5b47650c4350d2f25",
+  "sku": "pd3_epic_cosmetic_tailorpack_02_suit_04",
+  "name": "Epic Tailor pack 02 suit 04",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumSuit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Tailor pack 02 suit 04"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-03-06T13:24:49.128Z",
+  "updatedAt": "2026-11-19T15:04:04.52Z"
+}

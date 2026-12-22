@@ -1,0 +1,59 @@
+{
+  "itemId": "d6082bd270cd457fab3b30106a668c22",
+  "sku": "pd3_steam_crimebond_master_thief",
+  "name": "Steam Crimebond Master Thief",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "48edbabc7e5d439e8b539fa9bccf569e",
+    "822e9c9707474012aaeb08947067d3fe",
+    "24917632b5904ead976e99b873011a1e",
+    "c7ba800a1ab14a519f39cbe1bac3a40c",
+    "1dbd100fabea49df96888d61d34ec25b",
+    "ad5b2cb9b9e64fd18bd8aa79756a7169",
+    "43e365b632fc433f93c4c76a611003a8",
+    "fd1f692d80e1471d8af37882bdccb6c9",
+    "7b5547e6a09e4d9e834994354233e186",
+    "4c6d9703dfa04d21bc49a158cc055fc0"
+  ],
+  "itemQty": {
+    "1dbd100fabea49df96888d61d34ec25b": 1,
+    "24917632b5904ead976e99b873011a1e": 1,
+    "43e365b632fc433f93c4c76a611003a8": 1,
+    "48edbabc7e5d439e8b539fa9bccf569e": 1,
+    "4c6d9703dfa04d21bc49a158cc055fc0": 1,
+    "7b5547e6a09e4d9e834994354233e186": 1,
+    "822e9c9707474012aaeb08947067d3fe": 1,
+    "ad5b2cb9b9e64fd18bd8aa79756a7169": 1,
+    "c7ba800a1ab14a519f39cbe1bac3a40c": 1,
+    "fd1f692d80e1471d8af37882bdccb6c9": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Crimebond Master Thief"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-07-14T14:18:00.323Z"
+      }
+    ]
+  },
+  "createdAt": "2026-07-14T14:19:08.4Z",
+  "updatedAt": "2026-09-29T14:14:52.574Z"
+}

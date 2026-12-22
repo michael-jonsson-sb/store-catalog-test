@@ -1,0 +1,54 @@
+{
+  "itemId": "3ec3fecdeba44bcd98479f0bfed953cc",
+  "sku": "pd3_playstation_dlc02_heist_pack",
+  "name": "PlayStation DLC02 Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "d3a0fcbcd0ec4617af8b76d119616c95"
+  ],
+  "itemQty": {
+    "d3a0fcbcd0ec4617af8b76d119616c95": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "PlayStation DLC02 Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-05-21T13:19:21.653Z",
+        "discountPurchaseAt": "2024-05-21T13:19:21.653Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PD3HEISTCHAPT2AS",
+    "FirstPartyProductId-EU": "PD3HEISTCHAPT2EU",
+    "FirstPartyProductId-JP": "PD3HEISTCHAPT2JP",
+    "FirstPartyProductId-US": "PD3HEISTCHAPT2US"
+  },
+  "createdAt": "2024-05-21T13:19:21.193Z",
+  "updatedAt": "2025-11-12T08:58:04.233Z"
+}

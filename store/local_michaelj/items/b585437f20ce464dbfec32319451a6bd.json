@@ -1,0 +1,37 @@
+{
+  "itemId": "b585437f20ce464dbfec32319451a6bd",
+  "sku": "pd3_mod_chs3_barrel_cqc",
+  "name": "MOD CHS3 Barrel CQC",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD CHS3 Barrel CQC"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-06-24T13:31:31.287Z",
+  "updatedAt": "2026-08-20T10:32:35.718Z"
+}

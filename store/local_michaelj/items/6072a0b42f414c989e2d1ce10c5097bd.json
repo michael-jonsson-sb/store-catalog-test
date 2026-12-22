@@ -1,0 +1,49 @@
+{
+  "itemId": "6072a0b42f414c989e2d1ce10c5097bd",
+  "sku": "pd3_steam_gold_edition_compensation_bundle",
+  "name": "Gold Edition Compensation Bundle Steam",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "28653cc8a675401ba23f37046704ad2c",
+    "b8fd11212db945fa80888d20f095cc0d"
+  ],
+  "itemQty": {
+    "28653cc8a675401ba23f37046704ad2c": 1,
+    "b8fd11212db945fa80888d20f095cc0d": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Gold Edition Compensation Bundle Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T11:15:36.75Z",
+        "discountPurchaseAt": "2024-06-10T11:15:36.75Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T11:15:36.319Z",
+  "updatedAt": "2026-06-02T08:17:08.754Z"
+}

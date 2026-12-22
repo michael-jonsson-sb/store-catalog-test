@@ -1,0 +1,49 @@
+{
+  "itemId": "ec0ba1567c604477969a944a8b3e507b",
+  "sku": "pd3_steam_silver_edition_compensation_bundle",
+  "name": "Silver Edition Compensation Bundle Steam",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "812c8b00844141f3868a793347867da4",
+    "9787ad507f544303a20d8c7e33e1f308"
+  ],
+  "itemQty": {
+    "812c8b00844141f3868a793347867da4": 1,
+    "9787ad507f544303a20d8c7e33e1f308": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Silver Edition Compensation Bundle Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T11:23:53.942Z",
+        "discountPurchaseAt": "2024-06-10T11:23:53.942Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T11:23:53.485Z",
+  "updatedAt": "2026-06-02T08:17:08.704Z"
+}

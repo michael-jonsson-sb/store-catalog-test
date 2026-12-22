@@ -1,0 +1,57 @@
+{
+  "itemId": "5a09cbcd27f042579c70e14208fc85e3",
+  "sku": "pd3_epic_crimebond_desperado",
+  "name": "Epic Crimebond Desperado",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "fc8006603dac46fc9b5658477b52f210",
+    "ddf42230dd534907b7dca2a854bee8b6",
+    "9431d5f53ea6456fb681636092c0af8f",
+    "062b2d7dd498459ca302dd860be92a25",
+    "8efd4d2863634ca48662e826fc13de4b",
+    "5278f8c402bc4fcb92fb849550090cd4",
+    "799d0ca433bd40fd965ac313b320509e",
+    "953bddae05bb4c19b186d3b9d678614c",
+    "815c278fd1a54165886fe396306fac5a"
+  ],
+  "itemQty": {
+    "062b2d7dd498459ca302dd860be92a25": 1,
+    "5278f8c402bc4fcb92fb849550090cd4": 1,
+    "799d0ca433bd40fd965ac313b320509e": 1,
+    "815c278fd1a54165886fe396306fac5a": 1,
+    "8efd4d2863634ca48662e826fc13de4b": 1,
+    "9431d5f53ea6456fb681636092c0af8f": 1,
+    "953bddae05bb4c19b186d3b9d678614c": 1,
+    "ddf42230dd534907b7dca2a854bee8b6": 1,
+    "fc8006603dac46fc9b5658477b52f210": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic Crimebond Desperado"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:22:00.818Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-01T09:22:44.808Z",
+  "updatedAt": "2026-10-01T09:23:14.538Z"
+}

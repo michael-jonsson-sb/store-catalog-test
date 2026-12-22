@@ -1,0 +1,37 @@
+{
+  "itemId": "40481736dd9a4a2cab180d3af1216201",
+  "sku": "pd3_preplanning_armoredtransport_1_consumer",
+  "name": "Garbage Chute Armored Transport Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Garbage Chute Armored Transport Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 13,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 13,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:17.516Z",
+  "updatedAt": "2026-11-25T14:02:24.249Z"
+}

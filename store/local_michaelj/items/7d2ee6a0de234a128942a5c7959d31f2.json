@@ -1,0 +1,37 @@
+{
+  "itemId": "7d2ee6a0de234a128942a5c7959d31f2",
+  "sku": "pd3_mask_mould_test_legendary",
+  "name": "Mask Mould Test Legendary",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Mask Mould Test Legendary"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 700,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 700,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-28T10:11:28.312Z",
+  "updatedAt": "2024-09-25T12:20:01.593Z"
+}

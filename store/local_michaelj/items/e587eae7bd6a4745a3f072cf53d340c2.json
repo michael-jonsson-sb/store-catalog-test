@@ -1,0 +1,40 @@
+{
+  "itemId": "e587eae7bd6a4745a3f072cf53d340c2",
+  "sku": "pd3_playstation_cosmetics_mask_CorazonMould",
+  "name": "Playstation Corazon Mould Mask",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Corazon Mould Mask"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 450000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 450000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T10:04:09.813Z",
+  "updatedAt": "2026-11-19T15:04:02.599Z"
+}

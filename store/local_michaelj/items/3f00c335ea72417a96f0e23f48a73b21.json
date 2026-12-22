@@ -1,0 +1,59 @@
+{
+  "itemId": "3f00c335ea72417a96f0e23f48a73b21",
+  "sku": "pd3_xbox_crimebond_libertine",
+  "name": "XBox Crimebond Libertine",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "f3e691bcac834baba6750e731f61edaa",
+    "b4177205c90642e4a731f8634b6badde",
+    "a5ee4242551c4fb48f1936afc6a64e3d",
+    "2e3a593f5be64d5ab542cb703208c3d8",
+    "82983fa658f5475ca2c926819ac418b5",
+    "c21ed0a99d4640d0986c53da962b812d",
+    "75e64cc909d842ebb4100cbacae21f27",
+    "367a3f21e6aa4cf3814714ed13905ce5",
+    "bfb87177ed9a42578534df8bddf46be5",
+    "9a20a78f718b4e96973f323aef75aa11"
+  ],
+  "itemQty": {
+    "2e3a593f5be64d5ab542cb703208c3d8": 1,
+    "367a3f21e6aa4cf3814714ed13905ce5": 1,
+    "75e64cc909d842ebb4100cbacae21f27": 1,
+    "82983fa658f5475ca2c926819ac418b5": 1,
+    "9a20a78f718b4e96973f323aef75aa11": 1,
+    "a5ee4242551c4fb48f1936afc6a64e3d": 1,
+    "b4177205c90642e4a731f8634b6badde": 1,
+    "bfb87177ed9a42578534df8bddf46be5": 1,
+    "c21ed0a99d4640d0986c53da962b812d": 1,
+    "f3e691bcac834baba6750e731f61edaa": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "XBox Crimebond Libertine"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-09-01T13:37:00.987Z"
+      }
+    ]
+  },
+  "createdAt": "2026-09-01T13:37:38.858Z",
+  "updatedAt": "2026-09-29T14:17:38.74Z"
+}

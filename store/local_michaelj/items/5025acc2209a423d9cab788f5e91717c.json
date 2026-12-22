@@ -1,0 +1,55 @@
+{
+  "itemId": "5025acc2209a423d9cab788f5e91717c",
+  "sku": "pd3_playstation_dlcshiya_heist_pack",
+  "name": "Playstation DLCshiya Heist pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Secondrow",
+    "PlatformOnly",
+    "MarketDealVendor",
+    "Playstation",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "443db08580da4374ac728155cb62974d"
+  ],
+  "itemQty": {
+    "443db08580da4374ac728155cb62974d": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Playstation DLCshiya Heist pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-08-07T14:02:59.392Z",
+        "discountPurchaseAt": "2025-08-07T14:02:59.392Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PD3SHIYA000000AS",
+    "FirstPartyProductId-EU": "PD3SHIYA000000EU",
+    "FirstPartyProductId-JP": "PD3SHIYA000000JP",
+    "FirstPartyProductId-US": "PD3SHIYA000000US"
+  },
+  "createdAt": "2025-08-07T14:02:59.312Z",
+  "updatedAt": "2026-05-07T09:22:29.369Z"
+}

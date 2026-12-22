@@ -1,0 +1,37 @@
+{
+  "itemId": "b4ab53c6f97a4668b80ce29df2453f8c",
+  "sku": "pd3_preplanning_artgallery_1_consumer",
+  "name": "Additional Loot Secure Point Art Gallery Preplanning asset Consumer",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/PreplanningAssets",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "FavorsConsumptionDummyItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Additional Loot Secure Point Art Gallery Preplanning asset Consumer"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 11,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 11,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-15T14:04:11.578Z",
+  "updatedAt": "2026-11-25T14:02:24.124Z"
+}

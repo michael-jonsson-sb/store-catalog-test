@@ -1,0 +1,43 @@
+{
+  "itemId": "cd4765bdfc4f4a2ca7fb3b9a569a0dd3",
+  "sku": "pd3_steam_mod_car4_mag_compact",
+  "name": "Steam MOD CAR4 Mag Compact",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Mag",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "Steam",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD CAR4 Mag Compact"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-08-05T07:14:15.882Z",
+        "discountPurchaseAt": "2026-08-05T07:14:15.882Z"
+      }
+    ]
+  },
+  "createdAt": "2026-08-05T07:14:15.468Z",
+  "updatedAt": "2026-08-21T08:11:39.901Z"
+}

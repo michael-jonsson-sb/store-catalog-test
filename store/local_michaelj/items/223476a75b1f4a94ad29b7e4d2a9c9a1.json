@@ -1,0 +1,49 @@
+{
+  "itemId": "223476a75b1f4a94ad29b7e4d2a9c9a1",
+  "sku": "pd3_xbox_silver_edition_compensation_bundle",
+  "name": "Silver Edition Compensation Bundle XBox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": -1,
+  "itemIds": [
+    "fa57987dadc14a8397062a64f05e8e92",
+    "3278639026d642da8206d422f42ed918"
+  ],
+  "itemQty": {
+    "3278639026d642da8206d422f42ed918": 1,
+    "fa57987dadc14a8397062a64f05e8e92": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Silver Edition Compensation Bundle XBox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-06-10T11:20:07.627Z",
+        "discountPurchaseAt": "2024-06-10T11:20:07.627Z"
+      }
+    ]
+  },
+  "createdAt": "2024-06-10T11:20:07.199Z",
+  "updatedAt": "2026-06-02T08:17:08.671Z"
+}

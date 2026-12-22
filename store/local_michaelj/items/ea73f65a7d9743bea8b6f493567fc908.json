@@ -1,0 +1,49 @@
+{
+  "itemId": "ea73f65a7d9743bea8b6f493567fc908",
+  "sku": "pd3_steam_crimebond_saw",
+  "name": "Steam Crimebond Saw",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "6fd667349b494ea5bba41a812d2c573c",
+    "53f5cb8cdf974db2a933f033fa149370",
+    "d6b1b503d19e4cfbb8aa5829279ecec2",
+    "467a0a7492294cad90c3a59b93d7fbab",
+    "07d46d76699e4e088458b5d45725306e"
+  ],
+  "itemQty": {
+    "07d46d76699e4e088458b5d45725306e": 1,
+    "467a0a7492294cad90c3a59b93d7fbab": 1,
+    "53f5cb8cdf974db2a933f033fa149370": 1,
+    "6fd667349b494ea5bba41a812d2c573c": 1,
+    "d6b1b503d19e4cfbb8aa5829279ecec2": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Crimebond Saw"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-07-17T11:33:00.111Z"
+      }
+    ]
+  },
+  "createdAt": "2026-07-17T11:33:38.671Z",
+  "updatedAt": "2026-09-30T17:50:07.951Z"
+}

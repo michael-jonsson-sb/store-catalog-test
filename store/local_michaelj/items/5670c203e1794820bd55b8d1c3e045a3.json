@@ -1,0 +1,37 @@
+{
+  "itemId": "5670c203e1794820bd55b8d1c3e045a3",
+  "sku": "pd3_wpn_preset_b9",
+  "name": "Base Preset 9",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Base Preset 9"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 20000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 20000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-17T15:24:19.416Z",
+  "updatedAt": "2026-11-19T15:03:56.237Z"
+}

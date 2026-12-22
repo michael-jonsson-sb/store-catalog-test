@@ -1,0 +1,44 @@
+{
+  "itemId": "bfa99aa040804cb49b47b4715091ec48",
+  "sku": "pd3_steam_mod_perk_trickshot",
+  "name": "Steam MOD Perk Trickshot",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Perk/Generic",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart",
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD Perk Trickshot"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1050000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1050000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 20
+  },
+  "createdAt": "2026-09-30T09:37:41.541Z",
+  "updatedAt": "2026-10-01T08:42:14.193Z"
+}

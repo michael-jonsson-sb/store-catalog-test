@@ -1,0 +1,41 @@
+{
+  "itemId": "1adf5205150740e586dc3a5b97dc6afa",
+  "sku": "pd3_cosmetic_suit_suit4_variant4",
+  "name": "Suit 4: Variant 4",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "RarityEpic",
+    "TailorVendor",
+    "InfamyLevel135"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit 4: Variant 4"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 300000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 300000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-05-29T09:05:16.707Z",
+        "discountPurchaseAt": "2023-05-29T09:05:16.707Z"
+      }
+    ]
+  },
+  "createdAt": "2023-05-29T09:05:16.664Z",
+  "updatedAt": "2024-09-25T12:20:00.101Z"
+}

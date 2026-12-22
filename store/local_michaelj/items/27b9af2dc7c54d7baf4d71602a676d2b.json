@@ -1,0 +1,38 @@
+{
+  "itemId": "27b9af2dc7c54d7baf4d71602a676d2b",
+  "sku": "pd3_playstation_mod_perk_pelletpopper_vendor",
+  "name": "Playstation MOD Perk PelletPopper Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation MOD Perk PelletPopper Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-09-30T09:37:37.186Z",
+  "updatedAt": "2026-10-01T11:19:16.404Z"
+}

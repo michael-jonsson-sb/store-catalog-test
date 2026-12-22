@@ -1,0 +1,47 @@
+{
+  "itemId": "4addf0bdbebd4ff694c1ef3f01726e37",
+  "sku": "pd3_bundle_goldedition",
+  "name": "Gold Edition Bundle",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "f30a96c01c54492fb648f130106160da",
+    "8c874bff3f474a1faaffb5ef8db9a69d"
+  ],
+  "itemQty": {
+    "8c874bff3f474a1faaffb5ef8db9a69d": 1,
+    "f30a96c01c54492fb648f130106160da": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Gold Edition Bundle"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-11-09T16:32:29.93Z",
+        "discountPurchaseAt": "2023-11-09T16:32:29.93Z"
+      }
+    ]
+  },
+  "createdAt": "2023-11-09T16:32:29.846Z",
+  "updatedAt": "2024-09-25T12:20:18.432Z"
+}

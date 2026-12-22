@@ -1,0 +1,43 @@
+{
+  "itemId": "8e121998f32b472c85da8598970220f2",
+  "sku": "pd3_epic_throwable_brick",
+  "name": "Epic Throwable Brick",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Throwables",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Throwable Brick"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 920000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 920000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 35
+  },
+  "createdAt": "2026-09-10T13:46:41.485Z",
+  "updatedAt": "2026-11-04T13:32:06.999Z"
+}

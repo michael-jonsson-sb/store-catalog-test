@@ -1,0 +1,37 @@
+{
+  "itemId": "851dd4fa5a134f0b9c07f4364176fa0a",
+  "sku": "pd3_cosmetics_mask_pdstore_10",
+  "name": "PD Store Master Plan Mask 10",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD Store Master Plan Mask 10"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 4000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 4000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-08-12T12:03:39.109Z",
+  "updatedAt": "2026-11-19T15:03:59.745Z"
+}

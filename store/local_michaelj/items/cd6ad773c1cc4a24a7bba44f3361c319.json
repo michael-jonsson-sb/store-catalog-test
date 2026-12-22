@@ -1,0 +1,34 @@
+{
+  "itemId": "cd6ad773c1cc4a24a7bba44f3361c319",
+  "sku": "pd3_dallas_test_mould",
+  "name": "Dallas Test Mould",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Obsolete",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Dallas Test Mould"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-14T12:20:40.849Z",
+  "updatedAt": "2024-09-25T12:20:02.689Z"
+}

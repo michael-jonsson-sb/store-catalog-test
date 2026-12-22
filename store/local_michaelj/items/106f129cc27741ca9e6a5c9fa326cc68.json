@@ -1,0 +1,38 @@
+{
+  "itemId": "106f129cc27741ca9e6a5c9fa326cc68",
+  "sku": "pd3_steam_mod_arges_perk_burgundy_vendor",
+  "name": "Steam MOD ARGES Perk Burgundy Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem/WeaponMod",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam MOD ARGES Perk Burgundy Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-08-27T12:23:05.196Z",
+  "updatedAt": "2026-08-27T14:15:45.563Z"
+}

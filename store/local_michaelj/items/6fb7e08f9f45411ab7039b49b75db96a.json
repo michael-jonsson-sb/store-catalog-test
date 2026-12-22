@@ -1,0 +1,34 @@
+{
+  "itemId": "6fb7e08f9f45411ab7039b49b75db96a",
+  "sku": "pd3_skill_line_cqc_specialist",
+  "name": "CQC Specialist Skill Line",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Skills",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "CQC Specialist Skill Line"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2022-09-09T07:29:54.481Z",
+  "updatedAt": "2024-09-25T12:20:01.338Z"
+}

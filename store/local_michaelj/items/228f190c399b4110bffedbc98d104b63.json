@@ -1,0 +1,60 @@
+{
+  "itemId": "228f190c399b4110bffedbc98d104b63",
+  "sku": "pd3_playstation_dlc08_tailor_pack",
+  "name": "DLC08 Tailor Pack Playstation",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Playstation"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "16d470644c814563be893e4b41157f9c",
+    "e24b48b813fc47c28db401b6ca8907df",
+    "2485e549c45f4cd48317660b0a1a7ce2",
+    "c2b4107e22cd418a89c1697f451b2480",
+    "c9f207bbe4174b759c6a57106aa7a4c7"
+  ],
+  "itemQty": {
+    "16d470644c814563be893e4b41157f9c": 1,
+    "2485e549c45f4cd48317660b0a1a7ce2": 1,
+    "c2b4107e22cd418a89c1697f451b2480": 1,
+    "c9f207bbe4174b759c6a57106aa7a4c7": 1,
+    "e24b48b813fc47c28db401b6ca8907df": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC08 Tailor Pack Playstation"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 5,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 5,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-03-18T14:51:49.149Z",
+        "discountPurchaseAt": "2026-03-18T14:51:49.149Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId-AS": "PAYDAY3DLC0800AS",
+    "FirstPartyProductId-EU": "PAYDAY3DLC0800EU",
+    "FirstPartyProductId-JP": "PAYDAY3DLC0800JP",
+    "FirstPartyProductId-US": "PAYDAY3DLC0800NA"
+  },
+  "createdAt": "2026-03-18T14:51:49.145Z",
+  "updatedAt": "2026-05-05T09:03:53.227Z"
+}

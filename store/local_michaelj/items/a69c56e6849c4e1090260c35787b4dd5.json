@@ -1,0 +1,40 @@
+{
+  "itemId": "a69c56e6849c4e1090260c35787b4dd5",
+  "sku": "pd3_playstation_placeable_support",
+  "name": "Playstation Support Drone",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Placeable",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Support Drone"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 790000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 790000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T09:33:39.608Z",
+  "updatedAt": "2026-11-19T15:03:58.47Z"
+}

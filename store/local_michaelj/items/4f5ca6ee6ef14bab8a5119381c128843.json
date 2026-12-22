@@ -1,0 +1,42 @@
+{
+  "itemId": "4f5ca6ee6ef14bab8a5119381c128843",
+  "sku": "pd3_epic_heist_chus",
+  "name": "Heist Courthouse Epic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "ReportsTelemetry",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Courthouse Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-07-09T08:32:56.858Z",
+        "discountPurchaseAt": "2024-07-09T08:32:56.858Z"
+      }
+    ]
+  },
+  "createdAt": "2024-07-09T08:32:57.875Z",
+  "updatedAt": "2026-05-07T09:22:28.639Z"
+}

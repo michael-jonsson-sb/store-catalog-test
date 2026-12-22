@@ -1,0 +1,44 @@
+{
+  "itemId": "0910a411eb03451ea3fedaebef184bd1",
+  "sku": "pd3_steam_wpn_smg_war45",
+  "name": "Steam SMG WAR45",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "Steam",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam SMG WAR45"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPlatformPurchaseUrl": "https://store.steampowered.com/app/2450691/PAYDAY_3_Syntax_Error_Weapon_Pack/"
+  },
+  "createdAt": "2023-11-06T16:35:42.023Z",
+  "updatedAt": "2026-11-23T10:34:13.585Z"
+}

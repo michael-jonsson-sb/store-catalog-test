@@ -1,0 +1,44 @@
+{
+  "itemId": "bd09c734a5c54fafa4f0304b0154ea79",
+  "sku": "pd3_playstation_wpn_marksman_osiris",
+  "name": "Playstation Marksman Osiris",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Weapon",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired",
+    "Weapon"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Marksman Osiris"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1210000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1210000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 45
+  },
+  "createdAt": "2026-09-11T14:29:11.621Z",
+  "updatedAt": "2026-11-04T13:43:33.552Z"
+}

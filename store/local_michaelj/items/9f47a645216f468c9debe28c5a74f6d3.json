@@ -1,0 +1,40 @@
+{
+  "itemId": "9f47a645216f468c9debe28c5a74f6d3",
+  "sku": "pd3_steam_wpn_preset_break",
+  "name": "Steam Break Preset",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Break Preset"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1130000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1130000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-02T07:21:48.643Z",
+  "updatedAt": "2026-11-04T13:01:07.187Z"
+}

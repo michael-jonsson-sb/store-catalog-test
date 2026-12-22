@@ -1,0 +1,40 @@
+{
+  "itemId": "14098c676d6748fe9d8338e77c6a56d9",
+  "sku": "pd3_epic_placeable_support",
+  "name": "Epic Support Drone",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Placeable",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Support Drone"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 790000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 790000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T09:33:40.338Z",
+  "updatedAt": "2026-11-19T15:03:58.493Z"
+}

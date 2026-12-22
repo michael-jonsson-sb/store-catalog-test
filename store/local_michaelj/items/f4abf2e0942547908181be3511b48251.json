@@ -1,0 +1,40 @@
+{
+  "itemId": "f4abf2e0942547908181be3511b48251",
+  "sku": "pd3_steam_cosmetic_weapon_sticker_helmetpop",
+  "name": "Steam Weapon Sticker HelmetPop",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CombatEquipmentVendor",
+    "Inexhaustible",
+    "Steam"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Weapon Sticker HelmetPop"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 50000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 50000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-03-19T16:43:12.354Z",
+  "updatedAt": "2026-11-23T10:34:17.185Z"
+}

@@ -1,0 +1,101 @@
+{
+  "itemId": "ede0d6b4f9044ec7895b3c9c4ec59c51",
+  "sku": "pd3_epic_western_frost_bundle",
+  "name": "Western Bundle Frost Epic",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "d833a5839d894807853a8dac8f99866c",
+    "f6583cabf16f4b7594b71e933160b7f5",
+    "ccfb613487e24f7293d14cca650f2f6a",
+    "9431d5f53ea6456fb681636092c0af8f",
+    "ddf42230dd534907b7dca2a854bee8b6",
+    "5278f8c402bc4fcb92fb849550090cd4",
+    "78c5b115bc2446b9b937c07668c91573",
+    "05fafa40d05f46c48d0c308c19f5cc51",
+    "953bddae05bb4c19b186d3b9d678614c",
+    "552a9672de374b628dad634c8d1f50e4",
+    "69077bd684a54dd1a40c86fdcd281c57",
+    "8efd4d2863634ca48662e826fc13de4b",
+    "f70d4eb6fa464b828729e867c48da159",
+    "56e691550d0e4070950d90e565417bb5",
+    "8c74b784b68a4de69ab0ce338edcfeed",
+    "6439b31ec0c148acb8943a31383af6b2",
+    "7684de34bab641b28fc5fac97538ed2a",
+    "399c4624b7934d3aaccbce4e1a3950ea",
+    "815c278fd1a54165886fe396306fac5a",
+    "fc8006603dac46fc9b5658477b52f210",
+    "062b2d7dd498459ca302dd860be92a25",
+    "2d07a313689b4f4e9f482d69f4154430",
+    "0a7ced0a51c14489bf6aa92eb9704f13",
+    "f8ffa6cca42b49a592d9a22d3a821e9e",
+    "799d0ca433bd40fd965ac313b320509e",
+    "4510e4245bfa40f4ae24dbc321d675aa",
+    "bdad9138fc85466b86eb0773258f44f3"
+  ],
+  "itemQty": {
+    "05fafa40d05f46c48d0c308c19f5cc51": 1,
+    "062b2d7dd498459ca302dd860be92a25": 1,
+    "0a7ced0a51c14489bf6aa92eb9704f13": 1,
+    "2d07a313689b4f4e9f482d69f4154430": 1,
+    "399c4624b7934d3aaccbce4e1a3950ea": 1,
+    "4510e4245bfa40f4ae24dbc321d675aa": 1,
+    "5278f8c402bc4fcb92fb849550090cd4": 1,
+    "552a9672de374b628dad634c8d1f50e4": 1,
+    "56e691550d0e4070950d90e565417bb5": 1,
+    "6439b31ec0c148acb8943a31383af6b2": 1,
+    "69077bd684a54dd1a40c86fdcd281c57": 1,
+    "7684de34bab641b28fc5fac97538ed2a": 1,
+    "78c5b115bc2446b9b937c07668c91573": 1,
+    "799d0ca433bd40fd965ac313b320509e": 1,
+    "815c278fd1a54165886fe396306fac5a": 1,
+    "8c74b784b68a4de69ab0ce338edcfeed": 1,
+    "8efd4d2863634ca48662e826fc13de4b": 1,
+    "9431d5f53ea6456fb681636092c0af8f": 1,
+    "953bddae05bb4c19b186d3b9d678614c": 1,
+    "bdad9138fc85466b86eb0773258f44f3": 1,
+    "ccfb613487e24f7293d14cca650f2f6a": 1,
+    "d833a5839d894807853a8dac8f99866c": 1,
+    "ddf42230dd534907b7dca2a854bee8b6": 1,
+    "f6583cabf16f4b7594b71e933160b7f5": 1,
+    "f70d4eb6fa464b828729e867c48da159": 1,
+    "f8ffa6cca42b49a592d9a22d3a821e9e": 1,
+    "fc8006603dac46fc9b5658477b52f210": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Western Bundle Frost Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 696969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 696969,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:16:00.696Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3-payday-3-guns-blazin-crimebond-51764b",
+    "FirstPartyProductId": "d0bb7c7d974749cc81720a9be4b9613a"
+  },
+  "createdAt": "2026-10-01T11:18:28.912Z",
+  "updatedAt": "2026-11-05T13:23:44.133Z"
+}

@@ -1,0 +1,37 @@
+{
+  "itemId": "ed46ccad8d8f4056955b1e8ef8665f6d",
+  "sku": "pd3_mod_justicar_barrel_short",
+  "name": "MOD Justicar Barrel 12GSnub",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponMod/Barrel",
+  "status": "INACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "WeaponPart"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "MOD Justicar Barrel 12GSnub"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-07-25T14:04:59.911Z",
+  "updatedAt": "2026-08-20T10:32:36.507Z"
+}

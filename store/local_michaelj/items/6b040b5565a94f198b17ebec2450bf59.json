@@ -1,0 +1,94 @@
+{
+  "itemId": "6b040b5565a94f198b17ebec2450bf59",
+  "sku": "pd3_steam_dlc01_complete_pack",
+  "name": "DLC01 Complete Pack Steam",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam",
+    "ReportsTelemetry"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "446dc1524f53432bb2500d273e9ed212",
+    "4f48bda7d5a744d699c0f7e34d6eb618",
+    "01e9aa86745c466087b4e557b602fa69",
+    "9d9da8e5abd14f8b82e28582a9f95906",
+    "fa08f5a1bcdb4a6eb8c9be4c9e69ae01",
+    "9ad937653a9b49b595da8157b7e34fba",
+    "61091eeaeeda440f93e3b8ea55150548",
+    "dba22481dc7d46e4b91de80f8714bb4e",
+    "e2fc214e73d8413290521ece964789ec",
+    "bc5c20c8f18941168f462b3f15687639",
+    "c635e3cc653f477cb21edd8608d6b70e",
+    "b371bde428fa4d64adccabe1bd1704cb",
+    "81d98a1841b74afb95cdb1a7d16b49ba",
+    "94b8f9a6227d4ac0875fa9af3041372b",
+    "3ce979435d454197bf6d293324815edc",
+    "29c3adcb32a343e79befabea51690146",
+    "a4bb63f7cf1a47f99306c68fdc379b06",
+    "9f1b251df8724a52b9e25eec9e660f43",
+    "64f109545d0243018c318d394da15a90",
+    "7dcaa65ee8514726866f3abdfdbdb566",
+    "9b7b789b1ea248c48016993883ad48fa",
+    "140384fd9c774f3d90baadffcf9c2ce2",
+    "c953c68178be4407a702ce3bcf9de71e"
+  ],
+  "itemQty": {
+    "01e9aa86745c466087b4e557b602fa69": 1,
+    "140384fd9c774f3d90baadffcf9c2ce2": 1,
+    "29c3adcb32a343e79befabea51690146": 1,
+    "3ce979435d454197bf6d293324815edc": 1,
+    "446dc1524f53432bb2500d273e9ed212": 1,
+    "4f48bda7d5a744d699c0f7e34d6eb618": 1,
+    "61091eeaeeda440f93e3b8ea55150548": 1,
+    "64f109545d0243018c318d394da15a90": 1,
+    "7dcaa65ee8514726866f3abdfdbdb566": 1,
+    "81d98a1841b74afb95cdb1a7d16b49ba": 1,
+    "94b8f9a6227d4ac0875fa9af3041372b": 1,
+    "9ad937653a9b49b595da8157b7e34fba": 1,
+    "9b7b789b1ea248c48016993883ad48fa": 1,
+    "9d9da8e5abd14f8b82e28582a9f95906": 1,
+    "9f1b251df8724a52b9e25eec9e660f43": 1,
+    "a4bb63f7cf1a47f99306c68fdc379b06": 1,
+    "b371bde428fa4d64adccabe1bd1704cb": 1,
+    "bc5c20c8f18941168f462b3f15687639": 1,
+    "c635e3cc653f477cb21edd8608d6b70e": 1,
+    "c953c68178be4407a702ce3bcf9de71e": 1,
+    "dba22481dc7d46e4b91de80f8714bb4e": 1,
+    "e2fc214e73d8413290521ece964789ec": 1,
+    "fa08f5a1bcdb4a6eb8c9be4c9e69ae01": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "DLC01 Complete Pack Steam"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2025-12-17T11:07:48.5Z",
+        "discountPurchaseAt": "2025-12-17T11:07:48.5Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "2713010"
+  },
+  "createdAt": "2025-12-17T11:07:48.513Z",
+  "updatedAt": "2026-08-19T09:46:14.873Z"
+}

@@ -1,0 +1,57 @@
+{
+  "itemId": "fbd132adaf70489fb6429bcf74550f96",
+  "sku": "pd3_epic_crimebond_gunslinger",
+  "name": "Epic Crimebond Gunslinger",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "ccfb613487e24f7293d14cca650f2f6a",
+    "d833a5839d894807853a8dac8f99866c",
+    "56e691550d0e4070950d90e565417bb5",
+    "f6583cabf16f4b7594b71e933160b7f5",
+    "7684de34bab641b28fc5fac97538ed2a",
+    "0a7ced0a51c14489bf6aa92eb9704f13",
+    "f8ffa6cca42b49a592d9a22d3a821e9e",
+    "552a9672de374b628dad634c8d1f50e4",
+    "bdad9138fc85466b86eb0773258f44f3"
+  ],
+  "itemQty": {
+    "0a7ced0a51c14489bf6aa92eb9704f13": 1,
+    "552a9672de374b628dad634c8d1f50e4": 1,
+    "56e691550d0e4070950d90e565417bb5": 1,
+    "7684de34bab641b28fc5fac97538ed2a": 1,
+    "bdad9138fc85466b86eb0773258f44f3": 1,
+    "ccfb613487e24f7293d14cca650f2f6a": 1,
+    "d833a5839d894807853a8dac8f99866c": 1,
+    "f6583cabf16f4b7594b71e933160b7f5": 1,
+    "f8ffa6cca42b49a592d9a22d3a821e9e": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic Crimebond Gunslinge"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T08:54:00.698Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-01T08:54:54.212Z",
+  "updatedAt": "2026-10-07T07:51:58.258Z"
+}

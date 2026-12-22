@@ -1,0 +1,38 @@
+{
+  "itemId": "7f9e39ffb0a445f59458aae5c4d08f2c",
+  "sku": "pd3_steam_cosmetics_mould_pp03_01_vendor",
+  "name": "Steam Player Pack 03 Mask Mould 01 Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Steam"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Player Pack 03 Mask Mould 01 Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-08-27T08:24:03.325Z",
+  "updatedAt": "2026-11-23T10:34:14.891Z"
+}

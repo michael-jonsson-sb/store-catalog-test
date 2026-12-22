@@ -1,0 +1,35 @@
+{
+  "itemId": "7bb91c59d47b445abb02b2d876d387aa",
+  "sku": "pd3_cosmetic_suit_pattern1",
+  "name": "Suit Pattern 1",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": true,
+  "categoryPath": "/SuitPattern",
+  "status": "INACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit Pattern 1"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-26T15:37:29.657Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-26T15:37:29.712Z",
+  "updatedAt": "2024-09-25T12:20:02.952Z"
+}

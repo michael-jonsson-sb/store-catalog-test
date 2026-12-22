@@ -1,0 +1,74 @@
+{
+  "itemId": "989104ad0d70431f888d4d90333be13c",
+  "sku": "pd3_steam_bundle_fool_01",
+  "name": "Steam Bundle Fool  01",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Secondrow",
+    "PlatformOnly",
+    "steam",
+    "MarketDealVendor",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "3952ded689f747a584fdc97b424ffcfe",
+    "cdff366afe6346d3b46f46208f321ba0",
+    "82e8f12ecc3c4ccd9102146540b1b04b",
+    "62767658337047ee8b5e825a5acc0d95",
+    "5c413a47cc3f4ba1a2b81650a23e2f7d",
+    "42998496ed0d4b0ea7c55f3ff3f3264a",
+    "cf0003d0e4804d70a7e4c8f5f9181ecc",
+    "c9236c1d9c0e472f9d1860869258fe60",
+    "65dd671b8ab14a759e3c94e0d22ea3b3",
+    "a0aded41b0c94247a8ad5f746fa5fb91",
+    "1cd53f72efba415fa53e3394d794669d",
+    "9b3b4f94d2d1493f9a4475c5fe50dbca"
+  ],
+  "itemQty": {
+    "1cd53f72efba415fa53e3394d794669d": 1,
+    "3952ded689f747a584fdc97b424ffcfe": 1,
+    "42998496ed0d4b0ea7c55f3ff3f3264a": 1,
+    "5c413a47cc3f4ba1a2b81650a23e2f7d": 1,
+    "62767658337047ee8b5e825a5acc0d95": 1,
+    "65dd671b8ab14a759e3c94e0d22ea3b3": 1,
+    "82e8f12ecc3c4ccd9102146540b1b04b": 1,
+    "9b3b4f94d2d1493f9a4475c5fe50dbca": 1,
+    "a0aded41b0c94247a8ad5f746fa5fb91": 1,
+    "c9236c1d9c0e472f9d1860869258fe60": 1,
+    "cdff366afe6346d3b46f46208f321ba0": 1,
+    "cf0003d0e4804d70a7e4c8f5f9181ecc": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Bundle Fool  01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-10-30T15:26:25.272Z",
+        "discountPurchaseAt": "2024-10-30T15:26:25.272Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "3450550"
+  },
+  "createdAt": "2024-10-30T15:26:25.074Z",
+  "updatedAt": "2026-08-28T08:30:21.502Z"
+}

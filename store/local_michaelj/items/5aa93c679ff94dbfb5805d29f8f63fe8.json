@@ -1,0 +1,37 @@
+{
+  "itemId": "5aa93c679ff94dbfb5805d29f8f63fe8",
+  "sku": "pd3_wpn_preset_b11",
+  "name": "Base Preset 11",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponPreset",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CombatEquipmentVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Base Preset 11"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 10000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 10000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-01-17T15:26:03.082Z",
+  "updatedAt": "2026-11-19T15:03:56.035Z"
+}

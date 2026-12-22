@@ -1,0 +1,38 @@
+{
+  "itemId": "43bdc8e5f90848f7aaf2d807749474b9",
+  "sku": "pd3_cosmetics_twitch_drops_09_weapon_sticker_02",
+  "name": "Twitch Drops 09 Weapon Sticker 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/WeaponSticker",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "TwitchDrop",
+    "Inexhaustible"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Twitch Drops 09 Weapon Sticker 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2025-02-27T10:31:46.004Z",
+  "updatedAt": "2026-11-27T10:11:46.513Z"
+}

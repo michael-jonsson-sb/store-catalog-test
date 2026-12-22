@@ -1,0 +1,41 @@
+{
+  "itemId": "83d40d83e285457687404f4e2a711388",
+  "sku": "pd3_epic_heist_stonk",
+  "name": "Heist Stock Exchange Epic",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Heist",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Heist Stock Exchange Epic"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-23T09:10:57.181Z",
+        "discountPurchaseAt": "2024-08-23T09:10:57.181Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-23T09:10:57.277Z",
+  "updatedAt": "2026-05-07T09:22:28.312Z"
+}

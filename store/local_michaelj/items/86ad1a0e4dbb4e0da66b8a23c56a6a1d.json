@@ -1,0 +1,38 @@
+{
+  "itemId": "86ad1a0e4dbb4e0da66b8a23c56a6a1d",
+  "sku": "pd3_epic_cosmetic_spraycan_rattlecamo_vendor",
+  "name": "Epic Ghost Spray Paint Can Rattle Camo Vendor Item",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/VendorItem",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic Ghost Spray Paint Can Rattle Camo Vendor Item"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-10-16T13:00:41.806Z",
+  "updatedAt": "2026-11-02T15:36:36.064Z"
+}

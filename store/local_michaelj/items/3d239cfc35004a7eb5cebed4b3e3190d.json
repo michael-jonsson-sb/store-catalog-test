@@ -1,0 +1,37 @@
+{
+  "itemId": "3d239cfc35004a7eb5cebed4b3e3190d",
+  "sku": "pd3_cosmetic_mask_pdstore2",
+  "name": "PD Store Premium Mask 2",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "PD Store Premium Mask 2"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 4000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 4000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2024-03-27T07:43:29.607Z",
+  "updatedAt": "2026-11-19T15:03:59.828Z"
+}

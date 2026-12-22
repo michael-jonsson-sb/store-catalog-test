@@ -1,0 +1,37 @@
+{
+  "itemId": "5b3775fb32934ac982d4278701889bee",
+  "sku": "pd3_cosmetic_mask_halloween23",
+  "name": "Halloween Mask 2023",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Halloween Mask 2023"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-10-17T13:44:27.569Z",
+  "updatedAt": "2026-11-19T15:04:01.747Z"
+}

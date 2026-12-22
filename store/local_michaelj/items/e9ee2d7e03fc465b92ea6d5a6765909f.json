@@ -1,0 +1,37 @@
+{
+  "itemId": "e9ee2d7e03fc465b92ea6d5a6765909f",
+  "sku": "pd3_cosmetics_mask_QUESTLINE002_01",
+  "name": "QUESTLINE002 High Society Mask 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskMould",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "Contract"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "QUESTLINE002 High Society Mask 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-01-09T14:05:20.804Z",
+  "updatedAt": "2026-11-27T09:44:49.241Z"
+}

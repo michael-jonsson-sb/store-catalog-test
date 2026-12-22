@@ -1,0 +1,59 @@
+{
+  "itemId": "904b57ab8c084341a95e08cccf60e0c9",
+  "sku": "pd3_steam_crimebond_libertine",
+  "name": "Steam Crimebond Libertine",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "8acd09baa3d946c0ba789924452b98ba",
+    "955bcdba851c45159151e29fc913e740",
+    "cb368e843a914b639e34b32cbf73a456",
+    "b42b1ac89d654a54adf4b4061bed1e2d",
+    "08aed0ae46e74017b25bb8fb85e0ee32",
+    "d51d1ff9aa4a4fa59b63bff327b33b4f",
+    "d68050cfe0a448dfbdef37399935effb",
+    "4f0bdb8c5ed34ca19550a4b57be037e5",
+    "8f69cddf574641ccabbd7e823c3a5920",
+    "91210136f5ad40a7b419e6b064639dc8"
+  ],
+  "itemQty": {
+    "08aed0ae46e74017b25bb8fb85e0ee32": 1,
+    "4f0bdb8c5ed34ca19550a4b57be037e5": 1,
+    "8acd09baa3d946c0ba789924452b98ba": 1,
+    "8f69cddf574641ccabbd7e823c3a5920": 1,
+    "91210136f5ad40a7b419e6b064639dc8": 1,
+    "955bcdba851c45159151e29fc913e740": 1,
+    "b42b1ac89d654a54adf4b4061bed1e2d": 1,
+    "cb368e843a914b639e34b32cbf73a456": 1,
+    "d51d1ff9aa4a4fa59b63bff327b33b4f": 1,
+    "d68050cfe0a448dfbdef37399935effb": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Crimebond Libertine"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-08-14T09:43:00.151Z"
+      }
+    ]
+  },
+  "createdAt": "2026-08-14T09:43:47.271Z",
+  "updatedAt": "2026-09-29T14:17:38.664Z"
+}

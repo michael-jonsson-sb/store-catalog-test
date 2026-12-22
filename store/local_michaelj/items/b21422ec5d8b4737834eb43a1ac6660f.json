@@ -1,0 +1,41 @@
+{
+  "itemId": "b21422ec5d8b4737834eb43a1ac6660f",
+  "sku": "pd3_xbox_character_star",
+  "name": "Xbox Character Star",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Character",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox",
+    "DLCRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Xbox Character Star"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-08-28T13:48:15.274Z",
+        "discountPurchaseAt": "2024-08-28T13:48:15.274Z"
+      }
+    ]
+  },
+  "createdAt": "2024-08-28T13:48:13.833Z",
+  "updatedAt": "2026-05-07T09:22:33.6Z"
+}

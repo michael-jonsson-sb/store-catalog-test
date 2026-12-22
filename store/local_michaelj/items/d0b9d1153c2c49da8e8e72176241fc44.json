@@ -1,0 +1,45 @@
+{
+  "itemId": "d0b9d1153c2c49da8e8e72176241fc44",
+  "sku": "pd3_steam_crimebond_corazon",
+  "name": "Steam Crimebond Corazon",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "8c08233048e245a08eb634ab4d6e38b2",
+    "05977e8a421948d3b15a8bb6491c7b42",
+    "cea576e172074855aeede9d8abe2da55"
+  ],
+  "itemQty": {
+    "05977e8a421948d3b15a8bb6491c7b42": 1,
+    "8c08233048e245a08eb634ab4d6e38b2": 1,
+    "cea576e172074855aeede9d8abe2da55": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Steam Crimebond Corazon"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1,
+        "currencyCode": "USD",
+        "currencyType": "REAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-11-06T14:05:00.624Z"
+      }
+    ]
+  },
+  "createdAt": "2026-11-06T14:05:48.422Z",
+  "updatedAt": "2026-11-16T09:07:47.654Z"
+}

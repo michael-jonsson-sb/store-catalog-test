@@ -1,0 +1,41 @@
+{
+  "itemId": "e5056a8abc2c40abb817d4c7165f1168",
+  "sku": "primaryslot9",
+  "name": "DEPRECATED Primary Weapon Inventory Slot: Price Progression 9",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Slots",
+  "status": "ACTIVE",
+  "purchasable": false,
+  "listable": false,
+  "tags": [
+    "CombatEquipmentVendor",
+    "PriceProgression9",
+    "InitialItem"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "DEPRECATED Primary Weapon Inventory Slot: Price Progression 9"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 3000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 3000,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2022-11-07T14:12:29.849Z",
+        "discountPurchaseAt": "2022-11-07T14:12:29.849Z"
+      }
+    ]
+  },
+  "createdAt": "2022-11-07T14:12:29.593Z",
+  "updatedAt": "2024-09-25T12:20:02.252Z"
+}

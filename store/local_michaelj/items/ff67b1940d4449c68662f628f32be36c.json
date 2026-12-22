@@ -1,0 +1,36 @@
+{
+  "itemId": "ff67b1940d4449c68662f628f32be36c",
+  "sku": "pd3_risk_senturian",
+  "name": "Risk Senturian",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Risk",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Risk Senturian"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 100000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 100000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-06T14:48:40.819Z",
+        "discountPurchaseAt": "2026-10-06T14:48:40.819Z"
+      }
+    ]
+  },
+  "createdAt": "2026-10-06T14:48:45.065Z",
+  "updatedAt": "2026-11-12T08:18:25.924Z"
+}

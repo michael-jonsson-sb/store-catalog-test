@@ -1,0 +1,44 @@
+{
+  "itemId": "7f1d79cd36f7491ba87ee8d1f164cddf",
+  "sku": "pd3_playstation_skill_role_maverick",
+  "name": "Playstation Skill Role Maverick",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Skills/Role",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlayerSkill",
+    "PlatformOnly",
+    "PlayStation",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": -1,
+  "localizations": {
+    "en-US": {
+      "title": "Playstation Skill Role Maverick"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 1130000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 1130000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 40
+  },
+  "createdAt": "2026-11-16T08:51:25.666Z",
+  "updatedAt": "2026-11-19T15:04:07.447Z"
+}

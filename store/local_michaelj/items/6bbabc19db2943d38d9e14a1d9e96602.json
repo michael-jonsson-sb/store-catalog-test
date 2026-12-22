@@ -1,0 +1,36 @@
+{
+  "itemId": "6bbabc19db2943d38d9e14a1d9e96602",
+  "sku": "cosmetic_tailorpack_02_mask_02",
+  "name": "Tailor pack 02 mask 02",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumMask",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Tailor pack 02 mask 02"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-02-16T17:06:04.467Z",
+        "discountPurchaseAt": "2024-02-16T17:06:04.467Z"
+      }
+    ]
+  },
+  "createdAt": "2024-02-16T17:06:03.787Z",
+  "updatedAt": "2024-09-25T12:20:20.652Z"
+}

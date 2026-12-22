@@ -1,0 +1,41 @@
+{
+  "itemId": "538c32c03831451b9f8bcbbae909fd21",
+  "sku": "pd3_cosmetic_suit_suit2_base",
+  "name": "Suit 2: Base",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "CONSUMABLE",
+  "useCount": 1,
+  "stackable": false,
+  "categoryPath": "/Suit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "RarityUncommon",
+    "TailorVendor",
+    "InfamyLevel3"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Suit 2: Base"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 300000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 300000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2023-02-08T08:54:36.911Z",
+        "discountPurchaseAt": "2023-02-08T08:54:36.911Z"
+      }
+    ]
+  },
+  "createdAt": "2023-02-08T08:54:36.777Z",
+  "updatedAt": "2024-09-25T12:20:05.405Z"
+}

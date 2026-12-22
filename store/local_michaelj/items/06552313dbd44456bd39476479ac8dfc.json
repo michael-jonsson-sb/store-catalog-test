@@ -1,0 +1,40 @@
+{
+  "itemId": "06552313dbd44456bd39476479ac8dfc",
+  "sku": "pd3_steam_gadgets_bolawrap",
+  "name": "Steam Bolawrap",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Tools",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "CrimeBondDlcItem",
+    "Steam",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Steam Bolawrap"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 820000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 820000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2026-11-12T09:32:58.418Z",
+  "updatedAt": "2026-11-19T15:03:58.615Z"
+}

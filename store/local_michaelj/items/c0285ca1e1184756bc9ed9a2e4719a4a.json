@@ -1,0 +1,43 @@
+{
+  "itemId": "c0285ca1e1184756bc9ed9a2e4719a4a",
+  "sku": "pd3_epic_wpn_ovk_saw",
+  "name": "Epic OVK SAW",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Overkill",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "CrimeBondDlcItem",
+    "VendorEntitlementRequired"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Epic OVK SAW"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 2400000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 2400000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "ext": {
+    "RenownStealCost": 85
+  },
+  "createdAt": "2026-06-18T12:32:28.469Z",
+  "updatedAt": "2026-10-01T08:34:00.22Z"
+}

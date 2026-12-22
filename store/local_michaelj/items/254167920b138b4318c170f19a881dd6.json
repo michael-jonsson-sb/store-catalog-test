@@ -1,0 +1,31 @@
+{
+  "itemId": "254167920b138b4318c170f19a881dd6",
+  "sku": "test_michaelj_mask",
+  "name": "Test MichaelJ Mask",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/",
+  "status": "ACTIVE",
+  "maxCountPerUser": 0,
+  "localizations": {
+    "en-US": {
+      "title": ""
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL"
+      }
+    ]
+  },
+  "createdAt": "2026-12-22T08:44:23.227Z",
+  "updatedAt": "2026-12-22T08:44:23.227Z"
+}

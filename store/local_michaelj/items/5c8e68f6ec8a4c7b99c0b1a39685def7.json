@@ -1,0 +1,74 @@
+{
+  "itemId": "5c8e68f6ec8a4c7b99c0b1a39685def7",
+  "sku": "pd3_epic_dlc02_tailor_pack",
+  "name": "Epic DLC02 Tailor pack",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "Epic",
+    "MarketDealVendor",
+    "Thirdrow"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "53e2c6794469426883e4e2ddd4e4a0db",
+    "12792c45878e469db2862f0d27917a84",
+    "aa91edcb2970408d905ba8be01c59faa",
+    "bbd618243c9e4f849cf79e342e7d1ad4",
+    "b30df37d106142dcba0899c37726c7fc",
+    "f26497215bc243d69692197d8e63218c",
+    "628cab3e75a64d139e57079e64a1fb90",
+    "a6b3f1b0cf724e889c6cdd6b937ece2d",
+    "3a1305f3c3b143ffae01140f3f0ea576",
+    "4866b9b0d4c641d5b66b7509f6ede93c",
+    "c0a8cafafaf04f11852e4aec53691b00",
+    "9213f1aa23e84cd5b47650c4350d2f25"
+  ],
+  "itemQty": {
+    "12792c45878e469db2862f0d27917a84": 1,
+    "3a1305f3c3b143ffae01140f3f0ea576": 1,
+    "4866b9b0d4c641d5b66b7509f6ede93c": 1,
+    "53e2c6794469426883e4e2ddd4e4a0db": 1,
+    "628cab3e75a64d139e57079e64a1fb90": 1,
+    "9213f1aa23e84cd5b47650c4350d2f25": 1,
+    "a6b3f1b0cf724e889c6cdd6b937ece2d": 1,
+    "aa91edcb2970408d905ba8be01c59faa": 1,
+    "b30df37d106142dcba0899c37726c7fc": 1,
+    "bbd618243c9e4f849cf79e342e7d1ad4": 1,
+    "c0a8cafafaf04f11852e4aec53691b00": 1,
+    "f26497215bc243d69692197d8e63218c": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "Epic DLC02 Tailor pack"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 0,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 0,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-03-06T14:10:44.665Z",
+        "discountPurchaseAt": "2024-03-06T14:10:44.665Z"
+      }
+    ]
+  },
+  "ext": {
+    "EpicStoreProductId": "payday-3--boys-in-blue-tailor-pack",
+    "FirstPartyProductId": "cfede4a6ce304a71bc0764a92312dc08"
+  },
+  "createdAt": "2024-03-06T14:10:44.962Z",
+  "updatedAt": "2026-05-08T06:44:46.163Z"
+}

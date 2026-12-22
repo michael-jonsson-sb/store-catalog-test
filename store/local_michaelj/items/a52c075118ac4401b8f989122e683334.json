@@ -1,0 +1,37 @@
+{
+  "itemId": "a52c075118ac4401b8f989122e683334",
+  "sku": "pd3_cosmetic_mask_prebundled8",
+  "name": "Pre-Bundled Mask 8",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/MaskPreconfig",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "CharacterVendor"
+  ],
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Pre-Bundled Mask 8"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 3000000,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 3000000,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3"
+      }
+    ]
+  },
+  "createdAt": "2023-05-29T08:36:07.879Z",
+  "updatedAt": "2026-11-19T15:03:59.038Z"
+}

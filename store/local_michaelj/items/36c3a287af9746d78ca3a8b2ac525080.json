@@ -1,0 +1,36 @@
+{
+  "itemId": "36c3a287af9746d78ca3a8b2ac525080",
+  "sku": "cosmetic_tailorpack_02_suit_01",
+  "name": "Tailor pack 02 suit 01",
+  "itemType": "INGAMEITEM",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/PremiumSuit",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "maxCountPerUser": 1,
+  "localizations": {
+    "en-US": {
+      "title": "Tailor pack 02 suit 01"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 999,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 999,
+        "currencyCode": "CASH",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2024-02-16T16:48:22.639Z",
+        "discountPurchaseAt": "2024-02-16T16:48:22.639Z"
+      }
+    ]
+  },
+  "createdAt": "2024-02-16T16:48:22.017Z",
+  "updatedAt": "2024-09-25T12:20:20.413Z"
+}

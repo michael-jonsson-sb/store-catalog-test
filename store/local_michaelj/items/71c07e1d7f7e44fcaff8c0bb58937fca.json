@@ -1,0 +1,102 @@
+{
+  "itemId": "71c07e1d7f7e44fcaff8c0bb58937fca",
+  "sku": "pd3_xbox_ghostrecon_crimebond_nitro_bundle",
+  "name": "GhostRecon Crimebond Nitro Xbox",
+  "itemType": "BUNDLE",
+  "entitlementType": "DURABLE",
+  "useCount": 0,
+  "stackable": false,
+  "categoryPath": "/Bundle",
+  "status": "ACTIVE",
+  "purchasable": true,
+  "listable": true,
+  "tags": [
+    "PlatformOnly",
+    "XBox"
+  ],
+  "maxCountPerUser": 1,
+  "itemIds": [
+    "1c3b5e241ae04a0bb2f53dc10f8439bf",
+    "70bec571757149319dd359be3b547cd9",
+    "4781bebf32b74edb965edb17c7ad4f70",
+    "5a9786dc0da9432cab8f3494a9da1205",
+    "e7bb349510a343548e4b10278887404e",
+    "10e10f5ee35c4af588fa10038306bd4c",
+    "c1088e76901e4325b13d8d217f4d89a3",
+    "b97d7d41cb5b46ea81fbbd2ece4b5d9a",
+    "64e8b790d24443228f874d9b9c66e36a",
+    "0897018d358247bca9b2be4826742fd5",
+    "768379fbc9d048238db809b8739040ae",
+    "b1509033436646b4bb120faa995dfbea",
+    "4916cb914e514459b0920c564c8ab0d7",
+    "3e82a3b7cb634ebd8c3169a5c60fa4bc",
+    "f414aaeaf779448da3c5ef46443b22ff",
+    "4599c1b5d91a468a913d5b0ce834c153",
+    "da875dcffd7d41709211864cb18fcf48",
+    "dba53b151db64cd08a25aa20a2969c7f",
+    "938b0ece0c264ee2a99920435a2e8ab3",
+    "34e6fdb7ae6f4f01aff22b09a1309e56",
+    "3e5bd8ffc3dd479eade64d51797845f0",
+    "a5179a65789a41b7aaac8062dc5132a7",
+    "83cb4d6b42f24494815f505cfc9de1e2",
+    "e1ee56c641b94c7d953cb0917530dd95",
+    "1244ed2cdeb446f29edfa8bcfb776527",
+    "6537ca5b3e1b4a96976577419675fa26",
+    "ef8511a47ce446e0b8f7593a987b5bf1",
+    "f3562aa24736428cba5da356f5a930b4"
+  ],
+  "itemQty": {
+    "0897018d358247bca9b2be4826742fd5": 1,
+    "10e10f5ee35c4af588fa10038306bd4c": 1,
+    "1244ed2cdeb446f29edfa8bcfb776527": 1,
+    "1c3b5e241ae04a0bb2f53dc10f8439bf": 1,
+    "34e6fdb7ae6f4f01aff22b09a1309e56": 1,
+    "3e5bd8ffc3dd479eade64d51797845f0": 1,
+    "3e82a3b7cb634ebd8c3169a5c60fa4bc": 1,
+    "4599c1b5d91a468a913d5b0ce834c153": 1,
+    "4781bebf32b74edb965edb17c7ad4f70": 1,
+    "4916cb914e514459b0920c564c8ab0d7": 1,
+    "5a9786dc0da9432cab8f3494a9da1205": 1,
+    "64e8b790d24443228f874d9b9c66e36a": 1,
+    "6537ca5b3e1b4a96976577419675fa26": 1,
+    "70bec571757149319dd359be3b547cd9": 1,
+    "768379fbc9d048238db809b8739040ae": 1,
+    "83cb4d6b42f24494815f505cfc9de1e2": 1,
+    "938b0ece0c264ee2a99920435a2e8ab3": 1,
+    "a5179a65789a41b7aaac8062dc5132a7": 1,
+    "b1509033436646b4bb120faa995dfbea": 1,
+    "b97d7d41cb5b46ea81fbbd2ece4b5d9a": 1,
+    "c1088e76901e4325b13d8d217f4d89a3": 1,
+    "da875dcffd7d41709211864cb18fcf48": 1,
+    "dba53b151db64cd08a25aa20a2969c7f": 1,
+    "e1ee56c641b94c7d953cb0917530dd95": 1,
+    "e7bb349510a343548e4b10278887404e": 1,
+    "ef8511a47ce446e0b8f7593a987b5bf1": 1,
+    "f3562aa24736428cba5da356f5a930b4": 1,
+    "f414aaeaf779448da3c5ef46443b22ff": 1
+  },
+  "localizations": {
+    "en-US": {
+      "title": "GhostRecon Crimebond Nitro Xbox"
+    }
+  },
+  "regionData": {
+    "SE": [
+      {
+        "price": 696969,
+        "discountPercentage": 0,
+        "discountAmount": 0,
+        "discountedPrice": 696969,
+        "currencyCode": "GOLD",
+        "currencyType": "VIRTUAL",
+        "currencyNamespace": "pd3",
+        "purchaseAt": "2026-10-01T09:16:00.696Z"
+      }
+    ]
+  },
+  "ext": {
+    "FirstPartyProductId": "9P7FZKKT0LK8"
+  },
+  "createdAt": "2026-11-02T15:16:48.937Z",
+  "updatedAt": "2026-11-03T12:33:25.148Z"
+}
